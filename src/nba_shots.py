@@ -97,8 +97,6 @@ def chart(data, path, mobile=False):
     height = 690 if mobile else 720
     s = SVG(width, height, 'Where Boston shot: 2023–24 regular season',
             'Six-foot court bins; circle area shows attempts and color shows field-goal percentage versus the rest of the league in the same location and shot-value bin. Zone counts and rates appear in the page table.')
-    s.text(18, 30, 'Boston’s shot locations', 24, weight=700)
-    s.text(18, 58, '82 games · 7,396 field-goal attempts', 18, MUTED)
     scale = 7 if mobile else 12
     left, top = (25, 90) if mobile else (32, 90)
     def point(x, y): return left + (x+25)*scale, top + (y+5.25)*scale
@@ -131,6 +129,7 @@ def chart(data, path, mobile=False):
     s.text(lx,ly+161,'Counts labeled at ≥400 attempts',14,MUTED)
     s.text(18,height-49,f'{data["off_chart_attempts"]["team"]} attempts beyond this half-court view',16,MUTED)
     s.text(18,height-22,'Counts include misses. Free throws are excluded.',16,MUTED)
+    s.shift(60)
     s.save(path)
 
 

@@ -1,127 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 694" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 642" role="img" aria-labelledby="title desc">
 <title id="title">TSK bowling workload by phase — MLC 2026, ten innings</title><desc id="desc">Alphabetical bowlers; cell shading and percentages show shares of TSK legal balls in each phase. Second line gives legal-ball sample. Asterisk means fewer than 24 legal balls. Performance is in the linked table.</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect width="940" height="694" fill="#fff"/>
-<text x="28" y="30" font-size="27" fill="#142c3c" font-weight="700" text-anchor="start">Who bowled which phase?</text>
-<text x="28" y="61" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Share of TSK legal balls · 10 innings</text>
-<text x="355.0" y="99" font-size="20" fill="#142c3c" font-weight="700" text-anchor="middle">Powerplay</text>
-<text x="355.0" y="126" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">360 balls</text>
-<text x="573.0" y="99" font-size="20" fill="#142c3c" font-weight="700" text-anchor="middle">Middle</text>
-<text x="573.0" y="126" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">540 balls</text>
-<text x="791.0" y="99" font-size="20" fill="#142c3c" font-weight="700" text-anchor="middle">Death</text>
-<text x="791.0" y="126" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">244 balls</text>
-<text x="28" y="166" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">AF Milne</text>
-<rect x="248" y="140" width="213" height="38" rx="4" fill="#08766c"/>
-<text x="355.0" y="159" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">26.7%</text>
-<text x="355.0" y="176" font-size="15" fill="#fff" font-weight="400" text-anchor="middle">96 b</text>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="940" height="642" fill="#fff"/>
+<g transform="translate(0,-52)">
+<text x="355.0" y="99" font-size="16.8" fill="#1f2328" font-weight="600" text-anchor="middle">Powerplay</text>
+<text x="355.0" y="126" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="middle">360 balls</text>
+<text x="573.0" y="99" font-size="16.8" fill="#1f2328" font-weight="600" text-anchor="middle">Middle</text>
+<text x="573.0" y="126" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="middle">540 balls</text>
+<text x="791.0" y="99" font-size="16.8" fill="#1f2328" font-weight="600" text-anchor="middle">Death</text>
+<text x="791.0" y="126" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="middle">244 balls</text>
+<text x="28" y="166" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">AF Milne</text>
+<rect x="248" y="140" width="213" height="38" rx="4" fill="#0f766e"/>
+<text x="355.0" y="159" font-size="16.0" fill="#fff" font-weight="600" text-anchor="middle">26.7%</text>
+<text x="355.0" y="176" font-size="12.6" fill="#fff" font-weight="400" text-anchor="middle">96 b</text>
 <rect x="466" y="140" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="159" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">3.3%</text>
-<text x="573.0" y="176" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">18 b*</text>
-<rect x="684" y="140" width="213" height="38" rx="4" fill="#08766c"/>
-<text x="791.0" y="159" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">27.0%</text>
-<text x="791.0" y="176" font-size="15" fill="#fff" font-weight="400" text-anchor="middle">66 b</text>
-<text x="28" y="208" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">AJ Hosein</text>
+<text x="573.0" y="159" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">3.3%</text>
+<text x="573.0" y="176" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">18 b*</text>
+<rect x="684" y="140" width="213" height="38" rx="4" fill="#0f766e"/>
+<text x="791.0" y="159" font-size="16.0" fill="#fff" font-weight="600" text-anchor="middle">27.0%</text>
+<text x="791.0" y="176" font-size="12.6" fill="#fff" font-weight="400" text-anchor="middle">66 b</text>
+<text x="28" y="208" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">AJ Hosein</text>
 <rect x="248" y="182" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="355.0" y="201" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">10.0%</text>
-<text x="355.0" y="218" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">36 b</text>
+<text x="355.0" y="201" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">10.0%</text>
+<text x="355.0" y="218" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">36 b</text>
 <rect x="466" y="182" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="201" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">8.9%</text>
-<text x="573.0" y="218" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">48 b</text>
+<text x="573.0" y="201" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">8.9%</text>
+<text x="573.0" y="218" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">48 b</text>
 <rect x="684" y="182" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="201" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">2.5%</text>
-<text x="791.0" y="218" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">6 b*</text>
-<text x="28" y="250" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">AR Lamba</text>
+<text x="791.0" y="201" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">2.5%</text>
+<text x="791.0" y="218" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">6 b*</text>
+<text x="28" y="250" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">AR Lamba</text>
 <rect x="248" y="224" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="355.0" y="243" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">13.3%</text>
-<text x="355.0" y="260" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">48 b</text>
+<text x="355.0" y="243" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">13.3%</text>
+<text x="355.0" y="260" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">48 b</text>
 <rect x="466" y="224" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="573.0" y="243" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">16.7%</text>
-<text x="573.0" y="260" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">90 b</text>
+<text x="573.0" y="243" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">16.7%</text>
+<text x="573.0" y="260" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">90 b</text>
 <rect x="684" y="224" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="243" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">7.4%</text>
-<text x="791.0" y="260" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">18 b*</text>
-<text x="28" y="292" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">Amshi de Silva</text>
+<text x="791.0" y="243" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">7.4%</text>
+<text x="791.0" y="260" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">18 b*</text>
+<text x="28" y="292" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">Amshi de Silva</text>
 <rect x="248" y="266" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="355.0" y="285" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">18.3%</text>
-<text x="355.0" y="302" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">66 b</text>
+<text x="355.0" y="285" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">18.3%</text>
+<text x="355.0" y="302" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">66 b</text>
 <rect x="466" y="266" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="573.0" y="285" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">15.6%</text>
-<text x="573.0" y="302" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">84 b</text>
-<rect x="684" y="266" width="213" height="38" rx="4" fill="#08766c"/>
-<text x="791.0" y="285" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">25.0%</text>
-<text x="791.0" y="302" font-size="15" fill="#fff" font-weight="400" text-anchor="middle">61 b</text>
-<text x="28" y="334" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">D Ferreira</text>
+<text x="573.0" y="285" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">15.6%</text>
+<text x="573.0" y="302" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">84 b</text>
+<rect x="684" y="266" width="213" height="38" rx="4" fill="#0f766e"/>
+<text x="791.0" y="285" font-size="16.0" fill="#fff" font-weight="600" text-anchor="middle">25.0%</text>
+<text x="791.0" y="302" font-size="12.6" fill="#fff" font-weight="400" text-anchor="middle">61 b</text>
+<text x="28" y="334" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">D Ferreira</text>
 <rect x="248" y="308" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="327" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">8.3%</text>
-<text x="355.0" y="344" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">30 b</text>
+<text x="355.0" y="327" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">8.3%</text>
+<text x="355.0" y="344" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">30 b</text>
 <rect x="466" y="308" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="573.0" y="327" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">15.6%</text>
-<text x="573.0" y="344" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">84 b</text>
+<text x="573.0" y="327" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">15.6%</text>
+<text x="573.0" y="344" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">84 b</text>
 <rect x="684" y="308" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="327" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
-<text x="28" y="376" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">D Forrester</text>
+<text x="791.0" y="327" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
+<text x="28" y="376" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">D Forrester</text>
 <rect x="248" y="350" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="369" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
+<text x="355.0" y="369" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
 <rect x="466" y="350" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="573.0" y="369" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">11.1%</text>
-<text x="573.0" y="386" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">60 b</text>
+<text x="573.0" y="369" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">11.1%</text>
+<text x="573.0" y="386" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">60 b</text>
 <rect x="684" y="350" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="369" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">7.4%</text>
-<text x="791.0" y="386" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">18 b*</text>
-<text x="28" y="418" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">GC Viljoen</text>
+<text x="791.0" y="369" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">7.4%</text>
+<text x="791.0" y="386" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">18 b*</text>
+<text x="28" y="418" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">GC Viljoen</text>
 <rect x="248" y="392" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="411" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">8.3%</text>
-<text x="355.0" y="428" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">30 b</text>
+<text x="355.0" y="411" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">8.3%</text>
+<text x="355.0" y="428" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">30 b</text>
 <rect x="466" y="392" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="411" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">7.8%</text>
-<text x="573.0" y="428" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">42 b</text>
+<text x="573.0" y="411" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">7.8%</text>
+<text x="573.0" y="428" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">42 b</text>
 <rect x="684" y="392" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="411" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">7.8%</text>
-<text x="791.0" y="428" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">19 b*</text>
-<text x="28" y="460" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">Milind Kumar</text>
+<text x="791.0" y="411" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">7.8%</text>
+<text x="791.0" y="428" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">19 b*</text>
+<text x="28" y="460" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">Milind Kumar</text>
 <rect x="248" y="434" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="453" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
+<text x="355.0" y="453" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
 <rect x="466" y="434" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="453" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
+<text x="573.0" y="453" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
 <rect x="684" y="434" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="453" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">2.0%</text>
-<text x="791.0" y="470" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">5 b*</text>
-<text x="28" y="502" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">Mohammad Mohsin</text>
+<text x="791.0" y="453" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">2.0%</text>
+<text x="791.0" y="470" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">5 b*</text>
+<text x="28" y="502" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">Mohammad Mohsin</text>
 <rect x="248" y="476" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="495" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
+<text x="355.0" y="495" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
 <rect x="466" y="476" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="495" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">5.6%</text>
-<text x="573.0" y="512" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">30 b</text>
+<text x="573.0" y="495" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">5.6%</text>
+<text x="573.0" y="512" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">30 b</text>
 <rect x="684" y="476" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="495" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">2.5%</text>
-<text x="791.0" y="512" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">6 b*</text>
-<text x="28" y="544" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">N Burger</text>
+<text x="791.0" y="495" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">2.5%</text>
+<text x="791.0" y="512" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">6 b*</text>
+<text x="28" y="544" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">N Burger</text>
 <rect x="248" y="518" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="537" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">6.7%</text>
-<text x="355.0" y="554" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">24 b</text>
+<text x="355.0" y="537" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">6.7%</text>
+<text x="355.0" y="554" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">24 b</text>
 <rect x="466" y="518" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="537" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">1.1%</text>
-<text x="573.0" y="554" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">6 b*</text>
+<text x="573.0" y="537" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">1.1%</text>
+<text x="573.0" y="554" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">6 b*</text>
 <rect x="684" y="518" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="537" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">2.5%</text>
-<text x="791.0" y="554" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">6 b*</text>
-<text x="28" y="586" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">PWA Mulder</text>
+<text x="791.0" y="537" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">2.5%</text>
+<text x="791.0" y="554" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">6 b*</text>
+<text x="28" y="586" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">PWA Mulder</text>
 <rect x="248" y="560" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="579" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">8.3%</text>
-<text x="355.0" y="596" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">30 b</text>
+<text x="355.0" y="579" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">8.3%</text>
+<text x="355.0" y="596" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">30 b</text>
 <rect x="466" y="560" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="573.0" y="579" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">12.2%</text>
-<text x="573.0" y="596" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">66 b</text>
+<text x="573.0" y="579" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">12.2%</text>
+<text x="573.0" y="596" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">66 b</text>
 <rect x="684" y="560" width="213" height="38" rx="4" fill="#b5dcd5"/>
-<text x="791.0" y="579" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">16.0%</text>
-<text x="791.0" y="596" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">39 b</text>
-<text x="28" y="628" font-size="19" fill="#142c3c" font-weight="500" text-anchor="start">Shubham Ranjane</text>
+<text x="791.0" y="579" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">16.0%</text>
+<text x="791.0" y="596" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">39 b</text>
+<text x="28" y="628" font-size="16.0" fill="#1f2328" font-weight="500" text-anchor="start">Shubham Ranjane</text>
 <rect x="248" y="602" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="355.0" y="621" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
+<text x="355.0" y="621" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
 <rect x="466" y="602" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="573.0" y="621" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">2.2%</text>
-<text x="573.0" y="638" font-size="15" fill="#142c3c" font-weight="400" text-anchor="middle">12 b*</text>
+<text x="573.0" y="621" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">2.2%</text>
+<text x="573.0" y="638" font-size="12.6" fill="#1f2328" font-weight="400" text-anchor="middle">12 b*</text>
 <rect x="684" y="602" width="213" height="38" rx="4" fill="#edf4f3"/>
-<text x="791.0" y="621" font-size="19" fill="#142c3c" font-weight="700" text-anchor="middle">—</text>
-<text x="28" y="665" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">* &lt;24 legal balls; small sample. b = legal balls.</text>
+<text x="791.0" y="621" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="middle">—</text>
+<text x="28" y="665" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="start">* &lt;24 legal balls; small sample. b = legal balls.</text>
+</g>
 </svg>

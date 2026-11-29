@@ -163,7 +163,6 @@ def chart(data, mobile=False):
     s = SVG(400 if mobile else 940, 560 if mobile else 455, 'Baltimore early-down designed-run rate, 2024',
             'Baltimore versus the rest of the league standardized to Baltimore’s down, distance, pre-play score and clock situations. Sacks and scrambles are dropbacks.')
     left = 16 if mobile else 28
-    s.text(left,32,'Designed-run share · matched states',21 if mobile else 27,weight=700)
     s.rect(left,53,12,12,TEAL); s.text(left+20,65,'Baltimore',17)
     s.rect(left,80,12,12,BLUE); s.text(left+20,92,'Rest of league, reweighted',17)
     for i, r in enumerate(data['downs']):
@@ -178,6 +177,7 @@ def chart(data, mobile=False):
             s.text(start+width+8,top+20+j*35,f'{r[key]:.1%}',19,weight=700)
         s.text(left,y+111 if mobile else y+79,f'n={r["matched"]} Baltimore · Δ {r["gap"]*100:+.1f} pp',17,MUTED)
     s.text(left,535 if mobile else 428,'Run + dropback = 100% · regulation only',17,MUTED)
+    s.shift(24)
     s.save(ASSETS/('nfl-early-downs-mobile.svg' if mobile else 'nfl-early-downs.svg'))
 
 

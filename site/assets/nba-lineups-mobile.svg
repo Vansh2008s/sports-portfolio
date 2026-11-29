@@ -1,60 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1050" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 998" role="img" aria-labelledby="title desc">
 <title id="title">Boston’s five most-used lineups and quarter usage</title><desc id="desc">Bars split independently reconstructed playing time by quarter. The page table contains published minutes, possessions and observed ratings. This is not a causal lineup ranking.</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect width="400" height="1050" fill="#fff"/>
-<text x="18" y="30" font-size="24" fill="#142c3c" font-weight="700" text-anchor="start">When the main units played</text>
-<text x="18" y="59" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">Boston · 2023–24 · all 82 games</text>
-<rect x="18" y="80" width="12" height="12" rx="0" fill="#08766c"/>
-<text x="36" y="92" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Q1</text>
-<rect x="90" y="80" width="12" height="12" rx="0" fill="#4965a1"/>
-<text x="108" y="92" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Q2</text>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="998" fill="#fff"/>
+<g transform="translate(0,-52)">
+<rect x="18" y="80" width="12" height="12" rx="0" fill="#0f766e"/>
+<text x="36" y="92" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Q1</text>
+<rect x="90" y="80" width="12" height="12" rx="0" fill="#3f5f9e"/>
+<text x="108" y="92" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Q2</text>
 <rect x="162" y="80" width="12" height="12" rx="0" fill="#b26726"/>
-<text x="180" y="92" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Q3</text>
+<text x="180" y="92" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Q3</text>
 <rect x="234" y="80" width="12" height="12" rx="0" fill="#81709c"/>
-<text x="252" y="92" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Q4</text>
+<text x="252" y="92" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Q4</text>
 <rect x="306" y="80" width="12" height="12" rx="0" fill="#9babb0"/>
-<text x="324" y="92" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">OT</text>
-<text x="18" y="140" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">J. Holiday · K. Porzingis · J. Brown</text>
-<text x="18" y="164" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">J. Tatum · D. White</text>
-<rect x="18" y="182" width="122.5224143451809" height="24" rx="0" fill="#08766c"/>
-<rect x="140.5224143451809" y="182" width="45.146226918561204" height="24" rx="0" fill="#4965a1"/>
+<text x="324" y="92" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">OT</text>
+<text x="18" y="140" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">J. Holiday · K. Porzingis · J. Brown</text>
+<text x="18" y="164" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<rect x="18" y="182" width="122.5224143451809" height="24" rx="0" fill="#0f766e"/>
+<rect x="140.5224143451809" y="182" width="45.146226918561204" height="24" rx="0" fill="#3f5f9e"/>
 <rect x="185.6686412637421" y="182" width="122.47571779272066" height="24" rx="0" fill="#b26726"/>
 <rect x="308.14435905646275" y="182" width="57.05384779592272" height="24" rx="0" fill="#81709c"/>
 <rect x="365.19820685238545" y="182" width="2.801793147614473" height="24" rx="0" fill="#9babb0"/>
-<text x="18" y="231" font-size="15" fill="#4c6270" font-weight="400" text-anchor="start">624.6 reconstructed min · 37 games</text>
-<text x="18" y="306" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">A. Horford · J. Holiday · J. Brown</text>
-<text x="18" y="330" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">J. Tatum · D. White</text>
-<rect x="18" y="348" width="41.335788237805524" height="24" rx="0" fill="#08766c"/>
-<rect x="59.335788237805524" y="348" width="27.298804568257015" height="24" rx="0" fill="#4965a1"/>
+<text x="18" y="231" font-size="14" fill="#57606a" font-weight="400" text-anchor="start">624.6 reconstructed min · 37 games</text>
+<text x="18" y="306" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Brown</text>
+<text x="18" y="330" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<rect x="18" y="348" width="41.335788237805524" height="24" rx="0" fill="#0f766e"/>
+<rect x="59.335788237805524" y="348" width="27.298804568257015" height="24" rx="0" fill="#3f5f9e"/>
 <rect x="86.63459280606254" y="348" width="54.943163624719816" height="24" rx="0" fill="#b26726"/>
 <rect x="141.57775643078236" y="348" width="44.13758138542" height="24" rx="0" fill="#81709c"/>
 <rect x="185.71533781620235" y="348" width="5.603586295228946" height="24" rx="0" fill="#9babb0"/>
-<text x="18" y="397" font-size="15" fill="#4c6270" font-weight="400" text-anchor="start">309.3 reconstructed min · 32 games</text>
-<text x="18" y="472" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">A. Horford · K. Porzingis · J. Brown</text>
-<text x="18" y="496" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">J. Tatum · D. White</text>
-<rect x="18" y="514" width="14.51328850464297" height="24" rx="0" fill="#08766c"/>
-<rect x="32.51328850464297" y="514" width="25.617728679688334" height="24" rx="0" fill="#4965a1"/>
+<text x="18" y="397" font-size="14" fill="#57606a" font-weight="400" text-anchor="start">309.3 reconstructed min · 32 games</text>
+<text x="18" y="472" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · K. Porzingis · J. Brown</text>
+<text x="18" y="496" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<rect x="18" y="514" width="14.51328850464297" height="24" rx="0" fill="#0f766e"/>
+<rect x="32.51328850464297" y="514" width="25.617728679688334" height="24" rx="0" fill="#3f5f9e"/>
 <rect x="58.131017184331306" y="514" width="16.726705091258406" height="24" rx="0" fill="#b26726"/>
 <rect x="74.85772227558971" y="514" width="8.750933931049204" height="24" rx="0" fill="#81709c"/>
 <rect x="83.60865620663891" y="514" width="0.0" height="24" rx="0" fill="#9babb0"/>
-<text x="18" y="563" font-size="15" fill="#4c6270" font-weight="400" text-anchor="start">117.1 reconstructed min · 20 games</text>
-<text x="18" y="638" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">A. Horford · J. Holiday · J. Tatum</text>
-<text x="18" y="662" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">P. Pritchard · S. Hauser</text>
-<rect x="18" y="680" width="20.695912050378904" height="24" rx="0" fill="#08766c"/>
-<rect x="38.69591205037891" y="680" width="21.835307930408796" height="24" rx="0" fill="#4965a1"/>
+<text x="18" y="563" font-size="14" fill="#57606a" font-weight="400" text-anchor="start">117.1 reconstructed min · 20 games</text>
+<text x="18" y="638" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Tatum</text>
+<text x="18" y="662" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
+<rect x="18" y="680" width="20.695912050378904" height="24" rx="0" fill="#0f766e"/>
+<rect x="38.69591205037891" y="680" width="21.835307930408796" height="24" rx="0" fill="#3f5f9e"/>
 <rect x="60.531219980787704" y="680" width="10.618796029458853" height="24" rx="0" fill="#b26726"/>
 <rect x="71.15001601024656" y="680" width="5.893104920482442" height="24" rx="0" fill="#81709c"/>
 <rect x="77.043120930729" y="680" width="0.0" height="24" rx="0" fill="#9babb0"/>
-<text x="18" y="729" font-size="15" fill="#4c6270" font-weight="400" text-anchor="start">105.4 reconstructed min · 32 games</text>
-<text x="18" y="804" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">J. Holiday · J. Tatum · L. Kornet</text>
-<text x="18" y="828" font-size="15" fill="#142c3c" font-weight="700" text-anchor="start">P. Pritchard · S. Hauser</text>
-<rect x="18" y="846" width="13.364553314121038" height="24" rx="0" fill="#08766c"/>
-<rect x="31.36455331412104" y="846" width="26.663731454797738" height="24" rx="0" fill="#4965a1"/>
+<text x="18" y="729" font-size="14" fill="#57606a" font-weight="400" text-anchor="start">105.4 reconstructed min · 32 games</text>
+<text x="18" y="804" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">J. Holiday · J. Tatum · L. Kornet</text>
+<text x="18" y="828" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
+<rect x="18" y="846" width="13.364553314121038" height="24" rx="0" fill="#0f766e"/>
+<rect x="31.36455331412104" y="846" width="26.663731454797738" height="24" rx="0" fill="#3f5f9e"/>
 <rect x="58.02828476891878" y="846" width="7.882378055288718" height="24" rx="0" fill="#b26726"/>
 <rect x="65.91066282420749" y="846" width="6.089230440815455" height="24" rx="0" fill="#81709c"/>
 <rect x="71.99989326502295" y="846" width="0.0" height="24" rx="0" fill="#9babb0"/>
-<text x="18" y="895" font-size="15" fill="#4c6270" font-weight="400" text-anchor="start">96.4 reconstructed min · 22 games</text>
-<text x="18" y="985" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Timing = clock differences between recorded events.</text>
-<text x="18" y="1011" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">12 seconds are unassigned; no lineup was guessed.</text>
-<text x="18" y="1037" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Published minutes and ratings are shown separately.</text>
+<text x="18" y="895" font-size="14" fill="#57606a" font-weight="400" text-anchor="start">96.4 reconstructed min · 22 games</text>
+<text x="18" y="985" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Timing = clock differences between recorded events.</text>
+<text x="18" y="1011" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">12 seconds are unassigned; no lineup was guessed.</text>
+<text x="18" y="1037" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Published minutes and ratings are shown separately.</text>
+</g>
 </svg>

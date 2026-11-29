@@ -13,9 +13,9 @@ def build_extensions():
         if lineup_path.exists():
             lineup_page(read_json(lineup_path))
         projects = [p for p in PROJECTS if p[0].startswith('nba-')]
-        body = intro('SPORTS ANALYTICS / NBA', 'A closer look<br>at the possession.',
-                     'Completed NBA projects with explicit samples, comparisons and limitations.')
-        body += '<section class="wrap section"><div class="card-grid">' + ''.join(card(p) for p in projects) + '</div>'
+        body = intro('', 'NBA analytics',
+                     'Boston Celtics shot selection, shot-making and rotations, with explicit samples, comparisons and limitations.')
+        body += '<section class="wrap section"><div class="entry-list">' + ''.join(card(p) for p in projects) + '</div>'
         body += links([('analytics.html','All Sports Analytics')]) + '</section>'
         save('nba.html', 'NBA Analytics', body, section='analytics')
     recovery=ROOT/'results/sports/powerplay-recovery.json'
@@ -25,8 +25,8 @@ def build_extensions():
     if early.exists():
         early_page(read_json(early))
         projects=[p for p in PROJECTS if p[0] in ('nfl','nfl-early')]
-        body=intro('SPORTS ANALYTICS / NFL','The choice before<br>the result.','Completed NFL projects on play calling, game situations and observed outcomes.')
-        body+='<section class="wrap section"><div class="card-grid">'+''.join(card(p) for p in projects)+'</div>'+links([('analytics.html','All Sports Analytics')])+'</section>'
+        body=intro('','NFL analytics','Fourth-down decisions and Baltimore early-down play calling, with the denominators and situations behind each rate.')
+        body+='<section class="wrap section"><div class="entry-list">'+''.join(card(p) for p in projects)+'</div>'+links([('analytics.html','All Sports Analytics')])+'</section>'
         save('nfl-analytics.html','NFL Analytics',body,section='analytics')
 
 
@@ -45,6 +45,8 @@ def shot_page(data):
                'Boston Celtics, 2023–24 regular season. Compare shot selection and shot-making with the other 29 teams.',
                f'82 / 82 games · {a["attempts"]:,} Boston attempts · 1,230 / 1,230 league games')
     body+=f'''<section class="wrap section"><div class="finding"><p class="eyebrow">THE THREE-POINT COMMITMENT</p><h2>{a['three_attempts']/a['attempts']:.1%} of Boston’s shots were threes.</h2><p>The rest of the league took {b['three_attempts']/b['attempts']:.1%} of its shots from three. Boston made {a['three_made']:,}/{a['three_attempts']:,} ({a['three_made']/a['three_attempts']:.1%}), versus {b['three_made']/b['three_attempts']:.1%} for the comparator. Its profile combined more threes with better observed three-point accuracy.</p></div>
+<dl class="stat-row"><div><dt>Points-per-attempt gap</dt><dd>{data['pps_gap']:+.3f}</dd><small>Boston {a['points']/a['attempts']:.3f} vs rest of league {b['points']/b['attempts']:.3f}</small></div><div><dt>From shot selection</dt><dd>{data['selection_pps']:+.3f}</dd><small>Boston’s zone mix at rest-of-league scoring rates</small></div><div><dt>From shot-making</dt><dd>{data['making_pps']:+.3f}</dd><small>Within-zone scoring differences at Boston’s zone mix</small></div></dl>
+<p class="fine">Descriptive decomposition of observed shots: the two terms sum to the gap. It does not measure causal shot quality; personnel and shot difficulty differ within each zone.</p>
 <figure><picture><source media="(max-width:800px)" srcset="assets/nba-shot-profile-mobile.svg"><img src="assets/nba-shot-profile.svg" alt="Boston’s six-foot shot-location bins: circle area shows attempt counts, teal and rust compare field-goal accuracy with the rest of the league"></picture><figcaption>Attempt counts include misses. The court shows {a['attempts']-data['off_chart_attempts']['team']:,} attempts; {data['off_chart_attempts']['team']} attempts outside this half-court view remain in all season and zone totals. Location colors require at least 20 Boston and 50 comparator attempts; other bins are gray.</figcaption></figure>
 <div class="two-up"><div><h2>Selection: where shots came from.</h2><p>Frequency is zone attempts divided by every field-goal attempt. It describes the mix of locations, independently of whether the shots went in. Compare the two share columns below.</p></div><div><h2>Shot-making: what went in.</h2><p>Accuracy is makes divided by attempts within the same zone. Points per attempt also respects the two- or three-point value. It excludes free throws, turnovers and offensive rebounds; it is not points per possession.</p></div></div>
 {table(rows,[('zone','Zone'),('count','Boston made / attempted'),('share','Boston shot share'),('rest_share','Rest shot share'),('fg','Boston FG%'),('rest_fg','Rest FG%'),('pps','Boston points / attempt'),('rest_pps','Rest points / attempt')],'Shot selection and shot-making · all field-goal attempts')}

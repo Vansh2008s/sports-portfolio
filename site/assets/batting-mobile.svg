@@ -1,29 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 612" role="img" aria-labelledby="title desc">
 <title id="title">TSK scoring by innings phase — MLC 2026</title><desc id="desc">Pooled team runs per six legal balls; TSK versus all other eligible teams. Powerplay: 8.73 versus 8.55. Middle: 7.02 versus 8.13. Death: 10.12 versus 9.86. </desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect width="400" height="640" fill="#fff"/>
-<text x="16" y="30" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">Runs per over · pooled</text>
-<rect x="16" y="49" width="14" height="14" rx="0" fill="#08766c"/>
-<text x="38" y="63" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">TSK</text>
-<rect x="124" y="49" width="14" height="14" rx="0" fill="#4965a1"/>
-<text x="146" y="63" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">Other teams</text>
-<text x="16" y="110" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">Powerplay · overs 1–6</text>
-<rect x="16" y="126" width="209.6" height="25" rx="3" fill="#08766c"/>
-<text x="234.6" y="146" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">8.73</text>
-<rect x="16" y="163" width="205.08333333333334" height="25" rx="3" fill="#4965a1"/>
-<text x="230.08333333333334" y="183" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">8.55</text>
-<text x="16" y="221" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Δ +0.19 R/over · n=10 / 48</text>
-<text x="16" y="276" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">Middle · overs 7–15</text>
-<rect x="16" y="292" width="168.53333333333333" height="25" rx="3" fill="#08766c"/>
-<text x="193.53333333333333" y="312" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">7.02</text>
-<rect x="16" y="329" width="195.05555555555554" height="25" rx="3" fill="#4965a1"/>
-<text x="220.05555555555554" y="349" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">8.13</text>
-<text x="16" y="387" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Δ -1.11 R/over · n=10 / 48</text>
-<text x="16" y="442" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">Death · overs 16–20</text>
-<rect x="16" y="458" width="242.90391459074735" height="25" rx="3" fill="#08766c"/>
-<text x="267.9039145907474" y="478" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">10.12</text>
-<rect x="16" y="495" width="236.615649183147" height="25" rx="3" fill="#4965a1"/>
-<text x="261.615649183147" y="515" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">9.86</text>
-<text x="16" y="553" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Δ +0.26 R/over · n=10 / 48</text>
-<text x="16" y="621" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">n = innings reaching each phase</text>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="612" fill="#fff"/>
+<g transform="translate(0,-28)">
+<rect x="16" y="49" width="14" height="14" rx="0" fill="#0f766e"/>
+<text x="38" y="63" font-size="18.4" fill="#1f2328" font-weight="400" text-anchor="start">TSK</text>
+<rect x="124" y="49" width="14" height="14" rx="0" fill="#3f5f9e"/>
+<text x="146" y="63" font-size="18.4" fill="#1f2328" font-weight="400" text-anchor="start">Other teams</text>
+<text x="16" y="110" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Powerplay · overs 1–6</text>
+<rect x="16" y="126" width="209.6" height="25" rx="3" fill="#0f766e"/>
+<text x="234.6" y="146" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.73</text>
+<rect x="16" y="163" width="205.08333333333334" height="25" rx="3" fill="#3f5f9e"/>
+<text x="230.08333333333334" y="183" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.55</text>
+<text x="16" y="221" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ +0.19 R/over · n=10 / 48</text>
+<text x="16" y="276" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Middle · overs 7–15</text>
+<rect x="16" y="292" width="168.53333333333333" height="25" rx="3" fill="#0f766e"/>
+<text x="193.53333333333333" y="312" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">7.02</text>
+<rect x="16" y="329" width="195.05555555555554" height="25" rx="3" fill="#3f5f9e"/>
+<text x="220.05555555555554" y="349" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.13</text>
+<text x="16" y="387" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ -1.11 R/over · n=10 / 48</text>
+<text x="16" y="442" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Death · overs 16–20</text>
+<rect x="16" y="458" width="242.90391459074735" height="25" rx="3" fill="#0f766e"/>
+<text x="267.9039145907474" y="478" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">10.12</text>
+<rect x="16" y="495" width="236.615649183147" height="25" rx="3" fill="#3f5f9e"/>
+<text x="261.615649183147" y="515" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">9.86</text>
+<text x="16" y="553" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ +0.26 R/over · n=10 / 48</text>
+<text x="16" y="621" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">n = innings reaching each phase</text>
+</g>
 </svg>

@@ -1,61 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 650" role="img" aria-labelledby="title desc">
-<title id="title">Seattle powerplay dot-ball rate by match — MLC 2026</title><desc id="desc">Ten matches, 36 legal balls in each powerplay. Seattle pooled dot-ball rate 39.72%; other teams 42.25%. Match rates range from 19.44% to 63.89%. Lower means fewer scoreless legal deliveries.</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect width="940" height="650" fill="#fff"/>
-<text x="28" y="31" font-size="27" fill="#142c3c" font-weight="700" text-anchor="start">Seattle: fewer dots overall,</text>
-<text x="28" y="61" font-size="25" fill="#142c3c" font-weight="700" text-anchor="start">but large match-to-match swings</text>
-<text x="28" y="93" font-size="20" fill="#4c6270" font-weight="400" text-anchor="start">Seattle 39.7% · other teams 42.2%</text>
-<line x1="219.0" y1="139" x2="219.0" y2="540" stroke="#e8eef1" stroke-dasharray=""/>
-<text x="219.0" y="571" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">0</text>
-<line x1="366.0" y1="139" x2="366.0" y2="540" stroke="#e8eef1" stroke-dasharray=""/>
-<text x="366.0" y="571" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">20</text>
-<line x1="513.0" y1="139" x2="513.0" y2="540" stroke="#e8eef1" stroke-dasharray=""/>
-<text x="513.0" y="571" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">40</text>
-<line x1="660.0" y1="139" x2="660.0" y2="540" stroke="#e8eef1" stroke-dasharray=""/>
-<text x="660.0" y="571" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">60</text>
-<line x1="807.0" y1="139" x2="807.0" y2="540" stroke="#e8eef1" stroke-dasharray=""/>
-<text x="807.0" y="571" font-size="18" fill="#4c6270" font-weight="400" text-anchor="middle">80</text>
-<line x1="529.5034722222222" y1="139" x2="529.5034722222222" y2="540" stroke="#4965a1" stroke-dasharray="6 5"/>
-<text x="28" y="164" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/18 · TSK</text>
-<line x1="219" y1="161" x2="525.25" y2="161" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="525.25" cy="161" r="6" fill="#08766c"/>
-<text x="538.25" y="167" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">41.7%</text>
-<text x="28" y="204" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/19 · WF</text>
-<line x1="219" y1="201" x2="361.91666666666663" y2="201" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="361.91666666666663" cy="201" r="6" fill="#08766c"/>
-<text x="374.91666666666663" y="207" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">19.4%</text>
-<text x="28" y="244" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/21 · LAKR</text>
-<line x1="219" y1="241" x2="566.0833333333333" y2="241" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="566.0833333333333" cy="241" r="6" fill="#08766c"/>
-<text x="579.0833333333333" y="247" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">47.2%</text>
-<text x="28" y="284" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/25 · WF</text>
-<line x1="219" y1="281" x2="402.75" y2="281" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="402.75" cy="281" r="6" fill="#08766c"/>
-<text x="415.75" y="287" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">25.0%</text>
-<text x="28" y="324" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/26 · SFU</text>
-<line x1="219" y1="321" x2="402.75" y2="321" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="402.75" cy="321" r="6" fill="#08766c"/>
-<text x="415.75" y="327" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">25.0%</text>
-<text x="28" y="364" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">06/28 · LAKR</text>
-<line x1="219" y1="361" x2="688.5833333333333" y2="361" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="688.5833333333333" cy="361" r="6" fill="#08766c"/>
-<text x="701.5833333333333" y="367" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">63.9%</text>
-<text x="28" y="404" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">07/02 · MINY</text>
-<line x1="219" y1="401" x2="566.0833333333333" y2="401" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="566.0833333333333" cy="401" r="6" fill="#08766c"/>
-<text x="579.0833333333333" y="407" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">47.2%</text>
-<text x="28" y="444" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">07/05 · TSK</text>
-<line x1="219" y1="441" x2="688.5833333333333" y2="441" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="688.5833333333333" cy="441" r="6" fill="#08766c"/>
-<text x="701.5833333333333" y="447" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">63.9%</text>
-<text x="28" y="484" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">07/10 · MINY</text>
-<line x1="219" y1="481" x2="443.58333333333337" y2="481" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="443.58333333333337" cy="481" r="6" fill="#08766c"/>
-<text x="456.58333333333337" y="487" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">30.6%</text>
-<text x="28" y="524" font-size="19" fill="#142c3c" font-weight="400" text-anchor="start">07/11 · SFU</text>
-<line x1="219" y1="521" x2="464.0" y2="521" stroke="#98c7bd" stroke-dasharray=""/>
-<circle cx="464.0" cy="521" r="6" fill="#08766c"/>
-<text x="477.0" y="527" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">33.3%</text>
-<text x="219" y="589" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Powerplay legal balls with zero team runs (%)</text>
-<text x="219" y="620" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">Dashed line: other teams · 48 innings, 1,728 balls</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 610" role="img" aria-labelledby="title desc">
+<title id="title">Seattle Orcas: powerplay batting dot-ball rate by match, MLC 2026</title><desc id="desc">Each row is one Seattle Orcas batting powerplay of 36 legal balls, labeled by date and the bowling opponent. Seattle pooled dot-ball rate 39.72%; other teams, including Texas Super Kings, 42.25%. Match rates range from 19.44% to 63.89%. Lower means fewer scoreless legal deliveries.</desc>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="940" height="610" fill="#fff"/>
+<text x="28" y="30" font-size="12.6" fill="#57606a" font-weight="600" text-anchor="start">Match date (local) · bowling opponent</text>
+<text x="262" y="30" font-size="12.6" fill="#57606a" font-weight="600" text-anchor="start">Seattle dot balls in the powerplay (%)</text>
+<line x1="262.0" y1="56" x2="262.0" y2="438" stroke="#e6e8ea" stroke-dasharray=""/>
+<text x="262.0" y="462" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="middle">0%</text>
+<line x1="412.0" y1="56" x2="412.0" y2="438" stroke="#e6e8ea" stroke-dasharray=""/>
+<text x="412.0" y="462" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="middle">20%</text>
+<line x1="562.0" y1="56" x2="562.0" y2="438" stroke="#e6e8ea" stroke-dasharray=""/>
+<text x="562.0" y="462" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="middle">40%</text>
+<line x1="712.0" y1="56" x2="712.0" y2="438" stroke="#e6e8ea" stroke-dasharray=""/>
+<text x="712.0" y="462" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="middle">60%</text>
+<line x1="862.0" y1="56" x2="862.0" y2="438" stroke="#e6e8ea" stroke-dasharray=""/>
+<text x="862.0" y="462" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="middle">80%</text>
+<line x1="578.8402777777778" y1="56" x2="578.8402777777778" y2="438" stroke="#3f5f9e" stroke-dasharray="6 5"/>
+<line x1="559.9166666666667" y1="56" x2="559.9166666666667" y2="438" stroke="#0f766e" stroke-dasharray="2 4"/>
+<line x1="262" y1="494" x2="284" y2="494" stroke="#3f5f9e" stroke-dasharray="6 5"/>
+<text x="292" y="499" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">Other teams, excluding Seattle: 42.2%</text>
+<line x1="262" y1="516" x2="284" y2="516" stroke="#0f766e" stroke-dasharray="2 4"/>
+<text x="292" y="521" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">Seattle pooled: 39.7%</text>
+<text x="28" y="81" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/18 · v Texas Super Kings</text>
+<line x1="262" y1="76" x2="574.5" y2="76" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="574.5" cy="76" r="6" fill="#0f766e"/>
+<text x="586.5" y="81" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">41.7%</text>
+<text x="28" y="119" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/19 · v Washington Freedom</text>
+<line x1="262" y1="114" x2="407.8333333333333" y2="114" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="407.8333333333333" cy="114" r="6" fill="#0f766e"/>
+<text x="419.8333333333333" y="119" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">19.4%</text>
+<text x="28" y="157" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/21 · v Los Angeles Knight Riders</text>
+<line x1="262" y1="152" x2="616.1666666666667" y2="152" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="616.1666666666667" cy="152" r="6" fill="#0f766e"/>
+<text x="628.1666666666667" y="157" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">47.2%</text>
+<text x="28" y="195" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/25 · v Washington Freedom</text>
+<line x1="262" y1="190" x2="449.5" y2="190" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="449.5" cy="190" r="6" fill="#0f766e"/>
+<text x="461.5" y="195" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">25.0%</text>
+<text x="28" y="233" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/26 · v San Francisco Unicorns</text>
+<line x1="262" y1="228" x2="449.5" y2="228" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="449.5" cy="228" r="6" fill="#0f766e"/>
+<text x="461.5" y="233" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">25.0%</text>
+<text x="28" y="271" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/28 · v Los Angeles Knight Riders</text>
+<line x1="262" y1="266" x2="741.1666666666666" y2="266" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="741.1666666666666" cy="266" r="6" fill="#0f766e"/>
+<text x="753.1666666666666" y="271" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">63.9%</text>
+<text x="28" y="309" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/02 · v MI New York</text>
+<line x1="262" y1="304" x2="616.1666666666667" y2="304" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="616.1666666666667" cy="304" r="6" fill="#0f766e"/>
+<text x="628.1666666666667" y="309" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">47.2%</text>
+<text x="28" y="347" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/05 · v Texas Super Kings</text>
+<line x1="262" y1="342" x2="741.1666666666666" y2="342" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="741.1666666666666" cy="342" r="6" fill="#0f766e"/>
+<text x="753.1666666666666" y="347" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">63.9%</text>
+<text x="28" y="385" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/10 · v MI New York</text>
+<line x1="262" y1="380" x2="491.1666666666667" y2="380" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="491.1666666666667" cy="380" r="6" fill="#0f766e"/>
+<text x="503.1666666666667" y="385" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">30.6%</text>
+<text x="28" y="423" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/11 · v San Francisco Unicorns</text>
+<line x1="262" y1="418" x2="512.0" y2="418" stroke="#9ccfc8" stroke-dasharray=""/>
+<circle cx="512.0" cy="418" r="6" fill="#0f766e"/>
+<text x="524.0" y="423" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">33.3%</text>
+<text x="28" y="550" font-size="12.5" fill="#57606a" font-weight="400" text-anchor="start">Every row is Seattle Orcas batting; the named opponent is the bowling side. Each powerplay is 36 legal balls.</text>
+<text x="28" y="572" font-size="12.5" fill="#57606a" font-weight="400" text-anchor="start">Benchmark: 48 other-team innings (1,728 balls) excluding Seattle, including Texas Super Kings. Lower = fewer scoreless legal deliveries.</text>
 </svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+<title id="title">nba-lineups</title><desc id="desc">Preview of the project visualization</desc>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="320" height="240" fill="#fff"/>
+<rect x="24" y="24" width="95.2" height="24" rx="0" fill="#0f766e"/>
+<rect x="119.2" y="24" width="35.1" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="154.3" y="24" width="95.2" height="24" rx="0" fill="#b26726"/>
+<rect x="249.5" y="24" width="44.3" height="24" rx="0" fill="#81709c"/>
+<rect x="293.8" y="24" width="2.2" height="24" rx="0" fill="#9babb0"/>
+<rect x="24" y="64" width="32.1" height="24" rx="0" fill="#0f766e"/>
+<rect x="56.1" y="64" width="21.2" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="77.3" y="64" width="42.7" height="24" rx="0" fill="#b26726"/>
+<rect x="120.0" y="64" width="34.3" height="24" rx="0" fill="#81709c"/>
+<rect x="154.3" y="64" width="4.4" height="24" rx="0" fill="#9babb0"/>
+<rect x="24" y="104" width="11.3" height="24" rx="0" fill="#0f766e"/>
+<rect x="35.3" y="104" width="19.9" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="55.2" y="104" width="13.0" height="24" rx="0" fill="#b26726"/>
+<rect x="68.2" y="104" width="6.8" height="24" rx="0" fill="#81709c"/>
+<rect x="75.0" y="104" width="0.0" height="24" rx="0" fill="#9babb0"/>
+<rect x="24" y="144" width="16.1" height="24" rx="0" fill="#0f766e"/>
+<rect x="40.1" y="144" width="17.0" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="57.1" y="144" width="8.3" height="24" rx="0" fill="#b26726"/>
+<rect x="65.3" y="144" width="4.6" height="24" rx="0" fill="#81709c"/>
+<rect x="69.9" y="144" width="0.0" height="24" rx="0" fill="#9babb0"/>
+<rect x="24" y="184" width="10.4" height="24" rx="0" fill="#0f766e"/>
+<rect x="34.4" y="184" width="20.7" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="55.1" y="184" width="6.1" height="24" rx="0" fill="#b26726"/>
+<rect x="61.2" y="184" width="4.7" height="24" rx="0" fill="#81709c"/>
+<rect x="66.0" y="184" width="0.0" height="24" rx="0" fill="#9babb0"/>
+</svg>

@@ -77,8 +77,6 @@ def chart(data,path,mobile=False):
     width,height=(400,620) if mobile else (940,540)
     s=SVG(width,height,'Overs 7–10 after powerplay wickets: every first innings',
           'Each dot is one innings from the fully covered 2024 Women’s T20 World Cup. Orange bars show group means and gray lines show observed ranges. The three-plus group contains one innings.')
-    s.text(18,30,'What followed the powerplay?',23,weight=700)
-    s.text(18,58,'2024 Women’s T20 World Cup · first innings',16,MUTED)
     left,right,top,bottom=50,width-30,105,425 if mobile else 385
     for runs in (0,10,20,30,40):
         y=bottom-runs/40*(bottom-top)
@@ -100,6 +98,7 @@ def chart(data,path,mobile=False):
     s.text(width/2,bottom+87,'Wickets lost in overs 1–6',17,weight=700,anchor='middle')
     s.text(18,height-43,'Dots = innings · orange bar = mean · line = range',14,MUTED)
     s.text(18,height-17,'* One innings: no stable three-plus-wicket estimate.',14,MUTED)
+    s.shift(48)
     s.save(path)
 
 

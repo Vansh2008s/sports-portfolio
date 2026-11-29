@@ -1,23 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 536" role="img" aria-labelledby="title desc">
 <title id="title">Baltimore early-down designed-run rate, 2024</title><desc id="desc">Baltimore versus the rest of the league standardized to Baltimore’s down, distance, pre-play score and clock situations. Sacks and scrambles are dropbacks.</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect width="400" height="560" fill="#fff"/>
-<text x="16" y="32" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">Designed-run share · matched states</text>
-<rect x="16" y="53" width="12" height="12" rx="0" fill="#08766c"/>
-<text x="36" y="65" font-size="17" fill="#142c3c" font-weight="400" text-anchor="start">Baltimore</text>
-<rect x="16" y="80" width="12" height="12" rx="0" fill="#4965a1"/>
-<text x="36" y="92" font-size="17" fill="#142c3c" font-weight="400" text-anchor="start">Rest of league, reweighted</text>
-<text x="16" y="135" font-size="23" fill="#142c3c" font-weight="700" text-anchor="start">First down</text>
-<rect x="16" y="152" width="161.83035714285714" height="25" rx="2" fill="#08766c"/>
-<text x="185.83035714285714" y="172" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">55.8%</text>
-<rect x="16" y="187" width="150.20434799192182" height="25" rx="2" fill="#4965a1"/>
-<text x="174.20434799192182" y="207" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">51.8%</text>
-<text x="16" y="246" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">n=448 Baltimore · Δ +4.0 pp</text>
-<text x="16" y="330" font-size="23" fill="#142c3c" font-weight="700" text-anchor="start">Second down</text>
-<rect x="16" y="347" width="133.06962025316454" height="25" rx="2" fill="#08766c"/>
-<text x="157.06962025316454" y="367" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">45.9%</text>
-<rect x="16" y="382" width="115.55878706011016" height="25" rx="2" fill="#4965a1"/>
-<text x="139.55878706011015" y="402" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">39.8%</text>
-<text x="16" y="441" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">n=316 Baltimore · Δ +6.0 pp</text>
-<text x="16" y="535" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">Run + dropback = 100% · regulation only</text>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="536" fill="#fff"/>
+<g transform="translate(0,-24)">
+<rect x="16" y="53" width="12" height="12" rx="0" fill="#0f766e"/>
+<text x="36" y="65" font-size="15.6" fill="#1f2328" font-weight="400" text-anchor="start">Baltimore</text>
+<rect x="16" y="80" width="12" height="12" rx="0" fill="#3f5f9e"/>
+<text x="36" y="92" font-size="15.6" fill="#1f2328" font-weight="400" text-anchor="start">Rest of league, reweighted</text>
+<text x="16" y="135" font-size="21.2" fill="#1f2328" font-weight="600" text-anchor="start">First down</text>
+<rect x="16" y="152" width="161.83035714285714" height="25" rx="2" fill="#0f766e"/>
+<text x="185.83035714285714" y="172" font-size="17.5" fill="#1f2328" font-weight="600" text-anchor="start">55.8%</text>
+<rect x="16" y="187" width="150.20434799192182" height="25" rx="2" fill="#3f5f9e"/>
+<text x="174.20434799192182" y="207" font-size="17.5" fill="#1f2328" font-weight="600" text-anchor="start">51.8%</text>
+<text x="16" y="246" font-size="15.6" fill="#57606a" font-weight="400" text-anchor="start">n=448 Baltimore · Δ +4.0 pp</text>
+<text x="16" y="330" font-size="21.2" fill="#1f2328" font-weight="600" text-anchor="start">Second down</text>
+<rect x="16" y="347" width="133.06962025316454" height="25" rx="2" fill="#0f766e"/>
+<text x="157.06962025316454" y="367" font-size="17.5" fill="#1f2328" font-weight="600" text-anchor="start">45.9%</text>
+<rect x="16" y="382" width="115.55878706011016" height="25" rx="2" fill="#3f5f9e"/>
+<text x="139.55878706011015" y="402" font-size="17.5" fill="#1f2328" font-weight="600" text-anchor="start">39.8%</text>
+<text x="16" y="441" font-size="15.6" fill="#57606a" font-weight="400" text-anchor="start">n=316 Baltimore · Δ +6.0 pp</text>
+<text x="16" y="535" font-size="15.6" fill="#57606a" font-weight="400" text-anchor="start">Run + dropback = 100% · regulation only</text>
+</g>
 </svg>

@@ -99,8 +99,6 @@ def chart(data,path,mobile=False):
     width,height=(400,1050) if mobile else (940,680)
     s=SVG(width,height,'Boston’s five most-used lineups and quarter usage',
           'Bars split independently reconstructed playing time by quarter. The page table contains published minutes, possessions and observed ratings. This is not a causal lineup ranking.')
-    s.text(18,30,'When the main units played',24,weight=700)
-    s.text(18,59,'Boston · 2023–24 · all 82 games',18,MUTED)
     colors=[TEAL,BLUE,'#b26726','#81709c','#9babb0']
     for q,color in enumerate(colors,1):
         x=18+(q-1)*(72 if mobile else 105)
@@ -121,6 +119,7 @@ def chart(data,path,mobile=False):
     s.text(18,height-65,'Timing = clock differences between recorded events.',16,MUTED)
     s.text(18,height-39,'12 seconds are unassigned; no lineup was guessed.',16,MUTED)
     s.text(18,height-13,'Published minutes and ratings are shown separately.',16,MUTED)
+    s.shift(52)
     s.save(path)
 
 

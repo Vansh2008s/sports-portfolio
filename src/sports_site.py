@@ -56,9 +56,8 @@ META = {
     'logger': ('How can useful moments be found faster in long footage?', 'Browser JavaScript · Local video handling · Clip-list export', True),
     'interview': ('An Off The Pitch Cricket interview.', 'Planning · Research · Question development · Editing · Publishing', False),
 }
-ART = {'nfl-early': 'nfl-early-downs.svg', 'powerplay': 'powerplay-recovery.svg', 'nba-lineups': 'nba-lineups.svg',
-       'nba-shots': 'nba-shot-profile.svg', 'soccer': 'soccer-spain-women-s.svg', 'batting': 'batting.svg',
-       'bowling': 'bowling.svg', 'scouting': 'scouting.svg', 'chase': 'calibration.svg'}
+# Simplified previews of each project's real figure, drawn by src/figures.py from stored results.
+ART = {slug: f'thumb-{slug}.svg' for slug in ('nba-shots', 'nba-lineups', 'chase', 'powerplay', 'nfl', 'nfl-early', 'soccer', 'batting', 'bowling', 'scouting')}
 BY_ROUTE = {p[3]: p for p in PROJECTS}
 LABELS = dict(SPORTS)
 COMP_LABELS = dict(CRICKET_COMPETITIONS)
@@ -187,7 +186,6 @@ def facts_strip(name):
         return ''
     question, skills, interactive = META[p[0]]
     return ('<div class="facts-wrap"><div class="wrap"><dl class="facts">'
-            f'<div><dt>Question</dt><dd>{escape(question)}</dd></div>'
             f'<div><dt>Data</dt><dd>{escape(p[5])}</dd></div>'
             f'<div><dt>Skills</dt><dd>{escape(skills)}</dd></div></dl></div></div>')
 
@@ -284,7 +282,6 @@ def links(items):
 
 def calibration_chart(chase):
     s = SVG(600, 450, 'IPL 2025 holdout calibration', 'Coarse snapshot calibration bins; points compare mean predicted probability with observed chase-win frequency. Snapshots from the same match are correlated.')
-    s.text(28, 32, f'Calibration · {chase["holdout_matches"]} held-out matches', 23, weight=700)
     x0,y0,w,h=80,70,450,300
     for tick in (0,.25,.5,.75,1):
         s.line(x0,y0+(1-tick)*h,x0+w,y0+(1-tick)*h)
@@ -296,6 +293,7 @@ def calibration_chart(chase):
         s.circle(x,y,7,TEAL)
         s.text(x+11,y-9,f'n={row["snapshots"]}',15,MUTED)
     s.text(x0,429,'Predicted win chance; vertical axis = observed win fraction',17,MUTED)
+    s.shift(34)
     s.save(ASSETS / 'calibration.svg')
 
 
@@ -304,9 +302,19 @@ def build_sports_site(legacy, chase, nfl, soccer):
     # Keep the entire old portfolio available; individual project cards retain old fragment IDs.
     old = (SITE / 'index.html').read_text(encoding='utf-8')
     save('mlc.html','MLC overview',re.search(r'<main id="main">(.*?)</main>',old,re.S).group(1),section='analytics')
-    for slug, filename, title in [('batting','tsk-batting.html','TSK batting phases'),('bowling','tsk-bowling.html','TSK bowling usage'),('scouting','seattle-scouting.html','Seattle Orcas scouting')]:
+    standalone = [
+        ('batting', 'tsk-batting.html', 'TSK batting phases', 'Texas Super Kings batting by phase',
+         'Where did Texas lose scoring momentum in MLC 2026? Pooled runs per over against all other eligible teams.', '29 eligible matches · Cricsheet ball-by-ball data'),
+        ('bowling', 'tsk-bowling.html', 'TSK bowling usage', 'Texas Super Kings bowling workload',
+         'Who bowled each phase, and how did they perform? Bowlers are listed alphabetically, with small samples flagged.', '10 TSK bowling innings · Cricsheet ball-by-ball data'),
+        ('scouting', 'seattle-scouting.html', 'Seattle Orcas scouting', 'Seattle Orcas: powerplay batting',
+         'An independent scouting exercise from a Texas Super Kings perspective. It is not affiliated with or commissioned by either team.', '10 Seattle innings · Cricsheet ball-by-ball data · MLC 2026')]
+    for slug, filename, title, heading, lede, meta in standalone:
         article = re.search(rf'<article id="{slug}".*?</article>',old,re.S).group(0)
-        save(filename,title,intro('SPORTS ANALYTICS / CRICKET',title,'The verified MLC 2026 analysis, with its chart, full results and methodology.') + '<div class="wrap legacy-project">'+article+'</div>',section='analytics')
+        # The page head carries the title, question and sample, so the article's own heading block is dropped.
+        article = re.sub(r'<div class="project-intro">.*?</span></div>', '', article, count=1, flags=re.S)
+        head = intro('', heading, lede, meta)
+        save(filename,title,head + '<div class="wrap legacy-project">'+article+'</div>',section='analytics')
     for filename, title in [('method.html','Cricket method & coverage'),('evidence.html','Cricket scorecard verification')]:
         html = (SITE / filename).read_text(encoding='utf-8')
         body = re.search(r'<main id="main">(.*?)</main>',html,re.S).group(1)
@@ -368,7 +376,7 @@ def build_interview_page():
 def build_chase_page(c):
     result = f'{c["model_brier"]:.4f} vs {c["baseline_brier"]:.4f}'
     body = intro('SPORTS ANALYTICS / CRICKET MODEL','How much of a chase<br>is still in the balance?','An interpretable state-based model, tested on a later IPL season.','Train: 2022–2024 · Holdout: 2025 · Real ball-by-ball data')
-    body += f'''<section class="wrap section"><div class="finding"><p class="eyebrow">HELD-OUT RESULT</p><h2>Brier score: {result}.</h2><p>Lower is better. The model improved on a constant training-win-rate baseline across <strong>{c['holdout_matches']} held-out matches</strong> and {c['holdout_snapshots']:,} nonterminal snapshots. Match-balanced log loss was {c['model_log_loss']:.4f}, versus {c['baseline_log_loss']:.4f} for the baseline.</p></div>
+    body += f'''<section class="wrap section"><div class="finding"><p class="eyebrow">HELD-OUT RESULT</p><h2>Brier score {c["model_brier"]:.4f} vs {c["baseline_brier"]:.4f} for a constant baseline.</h2><p>The model is a ridge logistic regression on runs needed, legal balls remaining and wickets lost. It is compared with a constant baseline (the training chase-win rate, {c['baseline_probability']:.1%}) on <strong>{c['holdout_matches']} held-out 2025 IPL matches</strong> and {c['holdout_snapshots']:,} nonterminal snapshots. Lower Brier score is better: the model’s is {1-c['model_brier']/c['baseline_brier']:.0%} lower, which is a reduction in squared probability error, not a {1-c['model_brier']/c['baseline_brier']:.0%} gain in accuracy. Match-balanced log loss was {c['model_log_loss']:.4f}, versus {c['baseline_log_loss']:.4f} for the baseline.</p></div>
 <div class="demo-panel" id="chase-demo"><div class="demo-header"><div><p class="eyebrow">REAL HELD-OUT MATCH REPLAY</p><h2>Walk through a chase.</h2></div><label>Match<select id="chase-match"><option>Loading matches…</option></select></label></div><p id="chase-outcome" class="fine"></p><div class="chase-score"><div><span id="chase-teams">Loading match state…</span><strong id="chase-score">—</strong><span id="chase-state">—</span></div><div class="probability"><strong id="chase-prob">—</strong><span>estimated chase-win chance</span></div></div><div id="chase-plot" class="interactive-chart" role="img" aria-label="Chase win probability over the selected match"></div><div class="replay-controls"><button id="chase-prev">Previous over</button><label class="grow">Snapshot<input id="chase-over" type="range" min="0" max="19" value="0"></label><button id="chase-next">Next over</button></div><p id="chase-live" class="status" aria-live="polite"></p><p class="fine">The curve is a retrospective replay. Outcome is shown for review, never used as a predictor. Terminal points are known results and are excluded from scoring.</p></div>
 <div class="two-up"><div><h2>What goes into the model?</h2><p>Only current runs needed, legal balls remaining and wickets lost. A ridge logistic regression turns these into a win probability. Every snapshot of a match stays in the same split; neither team identity nor any later delivery enters the features.</p><p>The constant baseline is the training-set chase-win fraction: {c['baseline_probability']:.1%}. Both training and headline evaluation give each match equal weight, so longer chases do not dominate.</p></div><figure><img src="assets/calibration.svg" alt="Coarse calibration plot: predicted versus observed win fractions in five probability bins"><figcaption>Snapshot calibration uses five coarse bins. Bin samples overlap by match; these are not independent trials.</figcaption></figure></div>
 <details><summary>Scope, coefficients, calibration &amp; limitations</summary><p>Available archive records: {', '.join(f'{k}: {v}' for k,v in c['archive_season_counts'].items())}. These are archive records, not a complete fixture certification. Retain completed full-allocation ordinary chases, including all-outs and early wins. Exclude ties including super-over resolutions, no-results, shortened allocations, revised targets, missing data and unphased penalties. Eligibility rules are applied before the chronological split. No 2025 result was used to select model features, ridge strength or stopping rule.</p><p>logit(p) = {c['coefficients'][0]:.4f} {c['coefficients'][1]:+.4f} × runs-needed/100 {c['coefficients'][2]:+.4f} × balls-remaining/60 {c['coefficients'][3]:+.4f} × wickets-lost/5. Ridge strength 1; intercept unpenalized. Terminal states are excluded from fitting. Predictions cover the start and ends of recorded overs; no within-over delivery forecasts are claimed.</p>{table(c['calibration'], [('low','Bin start'),('high','Bin end'),('snapshots','Snapshots'),('matches','Distinct matches'),('mean_probability','Mean prediction'),('observed_win_fraction','Observed wins')], '2025 holdout calibration')}<p>In the 60–80% bin, the model predicts about {c['calibration'][3]['mean_probability']:.0%} while the observed rate is {c['calibration'][3]['observed_win_fraction']:.0%}. Calibration remains imperfect. Only {c['holdout_matches']} independent held-out matches support this evaluation. Venue, players and tactical matchups are omitted; performance may shift across seasons or competitions.</p></details>

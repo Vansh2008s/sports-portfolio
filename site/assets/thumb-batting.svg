@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+<title id="title">batting</title><desc id="desc">Preview of the project visualization</desc>
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="320" height="240" fill="#fff"/>
+<rect x="30" y="30" width="189.2" height="22" rx="3" fill="#0f766e"/>
+<rect x="30" y="58" width="185.1" height="22" rx="3" fill="#3f5f9e"/>
+<rect x="30" y="100" width="152.1" height="22" rx="3" fill="#0f766e"/>
+<rect x="30" y="128" width="176.1" height="22" rx="3" fill="#3f5f9e"/>
+<rect x="30" y="170" width="219.3" height="22" rx="3" fill="#0f766e"/>
+<rect x="30" y="198" width="213.6" height="22" rx="3" fill="#3f5f9e"/>
+</svg>
