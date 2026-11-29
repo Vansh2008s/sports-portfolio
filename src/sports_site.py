@@ -25,7 +25,8 @@ PROJECTS = [
 ]
 
 # Only completed projects belong in PROJECTS. Empty sports/competitions stay hidden.
-SPORTS = (('nba', 'NBA'), ('cricket', 'Cricket'), ('nfl', 'NFL'))
+SPORTS = (('nba', 'NBA'), ('nfl', 'NFL'), ('cricket', 'Cricket'), ('soccer', 'Soccer'))
+SPORT_ROUTES = {'nba': 'nba.html', 'nfl': 'nfl-analytics.html', 'cricket': 'cricket.html'}
 CRICKET_COMPETITIONS = (('ipl', 'IPL'), ('international', 'International'), ('mlc', 'MLC'))
 PROJECT_GROUPS = {
     'nba-shots': ('nba', None),
@@ -39,6 +40,32 @@ PROJECT_GROUPS = {
     'nfl-early': ('nfl', None),
     'soccer': ('soccer', None),
 }
+# Research question, demonstrated skills and whether the page has an interactive element.
+# Findings are never written here: they are read from each generated project page.
+META = {
+    'nba-shots': ('Did Boston’s scoring edge come from where it shot or how well it shot?', 'Spatial binning · Rate decomposition · Reconciliation to published totals', False),
+    'nba-lineups': ('Which five-player groups carried Boston’s minutes, and when?', 'Event-data joins · Lineup reconstruction · Possession-based ratings', False),
+    'soccer': ('Where did chances come from at the 2023 Women’s World Cup?', 'Event data · Shot-map graphics · Interactive team comparison', True),
+    'chase': ('How much of a chase is still in the balance, and does a simple model hold up on a later season?', 'Logistic regression · Chronological holdout · Brier score · Calibration', True),
+    'powerplay': ('How did overs 7–10 differ after powerplay wickets?', 'Grouped comparisons · Fixture coverage audit', False),
+    'nfl': ('What did teams actually do on fourth down?', 'Play classification · Interactive filtering · Denominator audit', True),
+    'nfl-early': ('When did Baltimore choose the run on early downs?', 'Situation matching · Reweighted baselines · EPA', True),
+    'batting': ('Where did Texas lose scoring momentum?', 'Phase aggregation · Scorecard reconciliation', False),
+    'bowling': ('Who carried each phase of Texas’s bowling?', 'Workload shares · Small-sample flags · Scorecard reconciliation', False),
+    'scouting': ('Could Texas build pressure on Seattle with dot balls?', 'Opponent scouting · Pooled rates · Match-level variation', False),
+    'logger': ('How can useful moments be found faster in long footage?', 'Browser JavaScript · Local video handling · Clip-list export', True),
+    'interview': ('An Off The Pitch Cricket interview.', 'Planning · Research · Question development · Editing · Publishing', False),
+}
+ART = {'nfl-early': 'nfl-early-downs.svg', 'powerplay': 'powerplay-recovery.svg', 'nba-lineups': 'nba-lineups.svg',
+       'nba-shots': 'nba-shot-profile.svg', 'soccer': 'soccer-spain-women-s.svg', 'batting': 'batting.svg',
+       'bowling': 'bowling.svg', 'scouting': 'scouting.svg', 'chase': 'calibration.svg'}
+BY_ROUTE = {p[3]: p for p in PROJECTS}
+LABELS = dict(SPORTS)
+COMP_LABELS = dict(CRICKET_COMPETITIONS)
+
+
+def project(slug):
+    return next(p for p in PROJECTS if p[0] == slug)
 
 
 def sport_projects(sport, competition=None):
@@ -46,53 +73,175 @@ def sport_projects(sport, competition=None):
             and (competition is None or PROJECT_GROUPS[p[0]][1] == competition)]
 
 
-def sport_card(sport, label, projects):
-    route = {'cricket': 'cricket.html', 'nba': 'nba.html', 'nfl': 'nfl-analytics.html'}.get(sport, projects[0][3])
-    if sport == 'cricket':
-        visual = '<img src="assets/batting.svg" alt="" loading="lazy">'
-        description = 'Chase probabilities, batting phases, bowling workload and opponent scouting.'
+def sport_route(sport):
+    projects = sport_projects(sport)
+    return SPORT_ROUTES.get(sport) or (projects[0][3] if projects else 'analytics.html')
+
+
+def strip_tags(text):
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', text)).strip()
+
+
+def headline(route):
+    """The verified headline finding, read from the generated project page itself."""
+    path = SITE / route
+    if not path.exists():
+        return None
+    html = path.read_text(encoding='utf-8')
+    found = re.search(r'<div class="finding">.*?<h2>(.*?)</h2>', html, re.S) or re.search(r'<p class="takeaway">(.*?)</p>', html, re.S)
+    return strip_tags(found.group(1)) if found else None
+
+
+def crumbs_for(name):
+    home, analytics = ('Home', 'index.html'), ('Sports Analytics', 'analytics.html')
+    media = ('Sports Media', 'media.html')
+    if name == 'analytics.html':
+        return [home, ('Sports Analytics', None)]
+    if name == 'media.html':
+        return [home, ('Sports Media', None)]
+    if name in SPORT_ROUTES.values():
+        sport = next(s for s, r in SPORT_ROUTES.items() if r == name)
+        return [home, analytics, (LABELS[sport], None)]
+    if name in ('mlc.html', 'method.html', 'evidence.html'):
+        title = {'mlc.html': 'Overview', 'method.html': 'Method & coverage', 'evidence.html': 'Scorecard verification'}[name]
+        return [home, analytics, ('Cricket', 'cricket.html'), ('MLC', 'cricket.html#mlc'), (title, None)]
+    if name == 'sources.html':
+        return [home, ('Sources & credits', None)]
+    p = BY_ROUTE.get(name)
+    if not p:
+        return None
+    if p[4] == 'Media':
+        return [home, media, (p[1], None)]
+    sport, comp = PROJECT_GROUPS[p[0]]
+    trail = [home, analytics]
+    if sport in SPORT_ROUTES:
+        trail.append((LABELS[sport], SPORT_ROUTES[sport]))
     else:
-        visual = f'<span class="card-symbol" aria-hidden="true">{escape(label)}</span>'
-        description = projects[0][2]
-    count = len(projects)
-    return f'''<article class="work-card sport-card"><a class="card-art {sport}" href="{route}">{visual}<span class="art-label">{count} completed project{'s' if count != 1 else ''}</span></a><div class="card-content"><p class="eyebrow">SPORTS ANALYTICS</p><h2><a href="{route}">{label}</a></h2><p>{description}</p><a class="card-link" href="{route}">Explore {label}</a></div></article>'''
+        trail.append((LABELS[sport], f'analytics.html#sport-{sport}'))
+    if comp:
+        trail.append((COMP_LABELS[comp], f'cricket.html#{comp}'))
+    trail.append((p[1], None))
+    return trail
+
+
+def crumb_html(trail):
+    if not trail:
+        return ''
+    items = []
+    for i, (label, href) in enumerate(trail):
+        if i == len(trail) - 1:
+            items.append(f'<li><span aria-current="page">{escape(label)}</span></li>')
+        elif href:
+            items.append(f'<li><a href="{href}">{escape(label)}</a></li>')
+        else:
+            items.append(f'<li>{escape(label)}</li>')
+    return f'<div class="crumbs"><div class="wrap"><nav aria-label="Breadcrumb"><ol>{"".join(items)}</ol></nav></div></div>'
+
+
+def subnav(active_sport=None):
+    parts = []
+    for sport, label in SPORTS:
+        if not sport_projects(sport):
+            continue
+        cur = ' aria-current="true"' if sport == active_sport else ''
+        parts.append(f'<a href="{sport_route(sport)}"{cur}>{label}</a>')
+        if sport == 'cricket':
+            for comp, comp_label in CRICKET_COMPETITIONS:
+                if sport_projects('cricket', comp):
+                    parts.append(f'<a class="sub" href="cricket.html#{comp}">{comp_label}</a>')
+    return ('<div class="subnav"><div class="wrap" role="navigation" aria-label="Sports"><span class="sub">Analytics</span><i class="sep"></i>'
+            + ''.join(parts) + '</div></div>')
+
+
+def thumb(slug):
+    route = project(slug)[3]
+    if slug in ART:
+        return f'<a class="thumb" href="{route}" tabindex="-1" aria-hidden="true"><img src="assets/{ART[slug]}" alt="" loading="lazy"></a>'
+    label = dict(logger='00:42.500', interview='OFF THE PITCH').get(slug, 'SPORT')
+    return f'<a class="thumb plain {slug}" href="{route}" tabindex="-1" aria-hidden="true"><span class="card-symbol">{label}</span></a>'
+
+
+def entry(slug, lead=False):
+    _, title, subtitle, route, category, source = project(slug)
+    question, skills, interactive = META[slug]
+    found = headline(route)
+    tag = '<b>Interactive</b> · ' if interactive else ''
+    result = f'<p class="result"><span>Finding</span>{escape(found)}</p>' if found else ''
+    label = 'Watch the interview' if slug == 'interview' else 'Open the project'
+    cls = 'lead entry' if lead else 'entry'
+    ident = f'featured-{slug}' if lead else slug
+    return (f'<article id="{ident}" class="{cls}" data-category="{category}">{thumb(slug)}'
+            f'<div class="entry-body"><p class="entry-meta">{tag}{escape(source)}</p><h3><a href="{route}">{escape(title)}</a></h3>'
+            f'<p class="q">{escape(question)}</p>{result}<p class="skills"><b>Skills</b>{escape(skills)}</p>'
+            f'<a class="card-link" href="{route}">{label}</a></div></article>')
+
+
+def card(project_tuple, featured=False):
+    """Listing entry for a project; shared by every sport page."""
+    return entry(project_tuple[0])
+
+
+def facts_strip(name):
+    p = BY_ROUTE.get(name)
+    if not p or p[0] not in META or p[4] == 'Media':
+        return ''
+    question, skills, interactive = META[p[0]]
+    return ('<div class="facts-wrap"><div class="wrap"><dl class="facts">'
+            f'<div><dt>Question</dt><dd>{escape(question)}</dd></div>'
+            f'<div><dt>Data</dt><dd>{escape(p[5])}</dd></div>'
+            f'<div><dt>Skills</dt><dd>{escape(skills)}</dd></div></dl></div></div>')
+
+
+def sport_rows():
+    rows = []
+    for sport, label in SPORTS:
+        projects = sport_projects(sport)
+        if not projects:
+            continue
+        route = sport_route(sport)
+        comps = ''
+        if sport == 'cricket':
+            inner = ''.join(f'<a href="cricket.html#{c}">{l}</a>' for c, l in CRICKET_COMPETITIONS if sport_projects('cricket', c))
+            comps = f'<div class="comps">{inner}</div>'
+            blurb = 'Chase probabilities, international T20 recovery, and MLC batting, bowling and scouting.'
+        else:
+            blurb = '; '.join(p[1] for p in projects[:3]) + '.'
+        n = len(projects)
+        rows.append(f'<div id="sport-{sport}" class="sport-row"><h3><a href="{route}">{label}</a></h3><div><p>{escape(blurb)}</p>{comps}</div>'
+                    f'<span class="count">{n} project{"s" if n != 1 else ""}</span></div>')
+    return '<div class="sport-index">' + ''.join(rows) + '</div>'
 
 
 def build_analytics_index():
-    body = intro('SPORTS ANALYTICS', 'Choose the sport.<br>Follow the evidence.',
-                 'Completed projects with clear questions, findings, charts and methods.')
-    sports = [(sport, label, sport_projects(sport)) for sport, label in SPORTS]
-    body += '<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">BY SPORT</p><h2>Explore the work.</h2></div></div><div class="card-grid sport-grid">'
-    body += ''.join(sport_card(sport, label, projects) for sport, label, projects in sports if projects)
-    body += '</div></section>'
-    soccer = sport_projects('soccer')
-    if soccer:
-        body += '<section class="section catalog"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">WOMEN’S SOCCER</p><h2>Where chances begin.</h2></div><p>Shot locations and creating passes at the 2023 Women’s World Cup.</p></div><div class="card-grid">'
-        body += ''.join(card(p) for p in soccer) + '</div></div></section>'
+    body = intro('', 'Sports analytics',
+                 'Completed projects organized by sport. Each states its question, finding, data and limitations.')
+    body += '<section class="wrap section"><div class="section-heading"><h2>By sport</h2></div>' + sport_rows() + '</section>'
+    body += '<section class="wrap section"><div class="section-heading"><h2>All projects</h2><p>New sports and competitions appear here as projects are added.</p></div><div class="entry-list">'
+    body += ''.join(entry(p[0]) for p in PROJECTS if p[4] == 'Analytics') + '</div></section>'
     save('analytics.html', 'Sports Analytics', body, section='analytics')
 
 
 def build_cricket_index():
     groups = [(group, label, sport_projects('cricket', group)) for group, label in CRICKET_COMPETITIONS]
-    body = intro('SPORTS ANALYTICS / CRICKET', 'One game.<br>Different questions.',
-                 'Explore completed cricket projects by competition. Methods, samples and limitations accompany every finding.')
+    body = intro('', 'Cricket analytics',
+                 'Projects by competition, from a chase model to batting phases, bowling usage and opponent scouting. Samples and limitations accompany every finding.')
     body += '<div class="wrap"><nav class="competition-nav" aria-label="Cricket competitions">'
     body += ''.join(f'<a href="#{group}">{label}</a>' for group, label, projects in groups if projects)
     body += '</nav></div>'
     for group, label, projects in groups:
         if not projects:
             continue
-        body += f'<section id="{group}" class="wrap section"><div class="section-heading"><div><p class="eyebrow">CRICKET / {label}</p><h2>{label} projects</h2></div><p>{len(projects)} completed project{"s" if len(projects) != 1 else ""}</p></div><div class="card-grid">'
-        body += ''.join(card(p) for p in projects) + '</div>'
+        body += f'<section id="{group}" class="wrap section"><div class="section-heading"><h2>{label}</h2><p>{len(projects)} project{"s" if len(projects) != 1 else ""}</p></div><div class="entry-list">'
+        body += ''.join(entry(p[0]) for p in projects) + '</div>'
         if group == 'mlc':
             body += links([('mlc.html', 'MLC overview'), ('method.html', 'Method & coverage'), ('evidence.html', 'Scorecard verification')])
         body += '</section>'
     # Preserve the old combined cricket page's About fragment as well as project IDs.
-    body += '<section id="about" class="wrap section"><h2>About the analysis</h2><p>These projects use public ball-by-ball records to describe what happened, with explicit samples and limits.</p>' + links([('analytics.html', 'All Sports Analytics'), ('sources.html', 'Sources & credits')]) + '</section>'
+    body += '<section id="about" class="wrap section"><div class="section-heading"><h2>About the analysis</h2></div><p>These projects use public ball-by-ball records to describe what happened, with explicit samples and limits.</p>' + links([('analytics.html', 'All Sports Analytics'), ('sources.html', 'Sources & credits')]) + '</section>'
     save('cricket.html', 'Cricket Analytics', body, section='analytics')
 
 
-def base(title, body, script=None, section=''):
+def base(title, body, script=None, section='', name=''):
     css_version=hashlib.sha256((ASSETS/'portfolio.css').read_bytes()).hexdigest()[:10]
     bundle=(ASSETS/script).read_bytes() if script else b''
     for core in ('logger-core.mjs','nfl-core.mjs','early-down-core.mjs'):
@@ -101,32 +250,36 @@ def base(title, body, script=None, section=''):
     if dataset:
         bundle+=(ASSETS/'data'/dataset).read_bytes()
     script_version=hashlib.sha256(bundle).hexdigest()[:10]
+    if name in BY_ROUTE and BY_ROUTE[name][0] in PROJECT_GROUPS:
+        active = PROJECT_GROUPS[BY_ROUTE[name][0]][0]
+    else:
+        active = next((s for s, r in SPORT_ROUTES.items() if r == name), None)
+    if name in ('mlc.html', 'method.html', 'evidence.html'):
+        active = 'cricket'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} | Shreyansh Maheshwari</title><meta name="description" content="Shreyansh Maheshwari’s sports analytics and sports media portfolio. Reproducible analysis, practical tools and published interviews.">
+<title>{escape(title)} | Shreyansh Maheshwari</title><meta name="description" content="Shreyansh Maheshwari’s sports analytics and sports media portfolio: reproducible analysis, statistical models, practical tools and published interviews.">
 <link rel="stylesheet" href="assets/portfolio.css?v={css_version}"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="wrap nav"><a class="wordmark" href="index.html">SHREYANSH <span>MAHESHWARI</span><small>SPORTS PORTFOLIO</small></a>
+<a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="wrap nav"><a class="wordmark" href="index.html">Shreyansh <span>Maheshwari</span></a>
 <nav aria-label="Main navigation"><a {'aria-current="page"' if section=='analytics' else ''} href="analytics.html">Sports Analytics</a><a {'aria-current="page"' if section=='media' else ''} href="media.html">Sports Media</a><a href="index.html#about">About</a></nav></div></header>
-<main id="main">{body}</main><footer><div class="wrap footer"><div><strong>Shreyansh Maheshwari</strong><p>Questions worth asking.<br>Stories worth telling.</p></div><div><a href="analytics.html">Sports Analytics</a><br><a href="media.html">Sports Media</a><br><a href="cricket.html">Cricket projects</a></div><div><p>Sources: NBA · Cricsheet · nflverse · StatsBomb</p><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Independent portfolio. No affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
+{subnav(active)}{crumb_html(crumbs_for(name))}
+<main id="main">{body}</main><footer><div class="wrap footer"><div><strong>Shreyansh Maheshwari</strong><p>Sports analytics, statistical modeling and sports media.</p></div><div><a href="analytics.html">Sports Analytics</a><br><a href="media.html">Sports Media</a><br><a href="cricket.html">Cricket</a> · <a href="nba.html">NBA</a> · <a href="nfl-analytics.html">NFL</a> · <a href="soccer.html">Soccer</a></div><div><p>Sources: NBA Stats · Cricsheet · nflverse · StatsBomb</p><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Independent portfolio; no affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
 {f'<script type="module" src="assets/{script}?v={script_version}"></script>' if script else ''}</body></html>'''
 
 
 def save(name, title, body, script=None, section=''):
-    (SITE / name).write_text(base(title, body, script, section), encoding='utf-8')
+    facts = facts_strip(name)
+    if facts:
+        body = body.replace('</section>', '</section>' + facts, 1)
+    (SITE / name).write_text(base(title, body, script, section, name), encoding='utf-8')
 
 
 def intro(kicker, title, subtitle, meta=''):
-    return f'<section class="page-hero"><div class="wrap"><p class="eyebrow">{kicker}</p><h1>{title}</h1><p class="lede">{subtitle}</p>{f"<p class=meta>{meta}</p>" if meta else ""}</div></section>'
+    """Page head. The breadcrumb trail replaces the old kicker line."""
+    return f'<section class="page-hero"><div class="wrap"><h1>{title}</h1><p class="lede">{subtitle}</p>{f"<p class=meta>{meta}</p>" if meta else ""}</div></section>'
 
 
 def links(items):
     return '<div class="resources">' + ''.join(f'<a href="{url}">{label}</a>' for url, label in items) + '</div>'
-
-
-def card(project, featured=False):
-    slug, title, subtitle, route, category, source = project
-    art = {'nfl-early': 'nfl-early-downs.svg', 'powerplay': 'powerplay-recovery.svg', 'nba-lineups': 'nba-lineups.svg', 'nba-shots': 'nba-shot-profile.svg', 'soccer': 'soccer-spain-women-s.svg', 'batting': 'batting.svg', 'bowling': 'bowling.svg', 'scouting': 'scouting.svg', 'chase': 'calibration.svg'}.get(slug)
-    visual = f'<img src="assets/{art}" alt="" loading="lazy">' if art else f'<span class="card-symbol" aria-hidden="true">{dict(nfl="4TH &amp; 1",logger="00:42.500",interview="OFF THE PITCH").get(slug, "SPORT")}</span>'
-    return f'<article id="{"featured-" if featured else ""}{slug}" class="work-card {"featured-card" if featured else ""}" data-category="{category}"><a href="{route}" class="card-art {slug}">{visual}<span class="art-label">{category}</span></a><div class="card-content"><p class="eyebrow">{source}</p><h3><a href="{route}">{title}</a></h3><p>{subtitle}</p><a class="card-link" href="{route}">{"Watch the interview" if slug=="interview" else "Explore the project"}</a></div></article>'
 
 
 def calibration_chart(chase):
@@ -150,7 +303,7 @@ def build_sports_site(legacy, chase, nfl, soccer):
     calibration_chart(chase)
     # Keep the entire old portfolio available; individual project cards retain old fragment IDs.
     old = (SITE / 'index.html').read_text(encoding='utf-8')
-    (SITE / 'mlc.html').write_text(old, encoding='utf-8')
+    save('mlc.html','MLC overview',re.search(r'<main id="main">(.*?)</main>',old,re.S).group(1),section='analytics')
     for slug, filename, title in [('batting','tsk-batting.html','TSK batting phases'),('bowling','tsk-bowling.html','TSK bowling usage'),('scouting','seattle-scouting.html','Seattle Orcas scouting')]:
         article = re.search(rf'<article id="{slug}".*?</article>',old,re.S).group(0)
         save(filename,title,intro('SPORTS ANALYTICS / CRICKET',title,'The verified MLC 2026 analysis, with its chart, full results and methodology.') + '<div class="wrap legacy-project">'+article+'</div>',section='analytics')
@@ -158,29 +311,58 @@ def build_sports_site(legacy, chase, nfl, soccer):
         html = (SITE / filename).read_text(encoding='utf-8')
         body = re.search(r'<main id="main">(.*?)</main>',html,re.S).group(1)
         save(filename,title,body,section='analytics')
-    featured = ''.join(card(next(p for p in PROJECTS if p[0]==slug),True) for slug in ('soccer','chase','interview'))
-    all_cards = ''.join(card(p) for p in PROJECTS)
-    home = f'''<section class="home-hero"><div class="wrap hero-layout"><div><p class="eyebrow">SPORTS ANALYTICS &amp; SPORTS MEDIA</p><h1>Reading the game.<br><em>Telling its stories.</em></h1><p class="hero-name">Shreyansh Maheshwari</p><p class="lede">I study ECE at UT Austin, co-founded Off The Pitch Cricket, and capture women’s soccer footage from the sidelines with TSTV Sports. I bring data and production to the same sporting questions.</p><div class="actions"><a class="button" href="analytics.html">Sports Analytics</a><a class="button outline" href="media.html">Sports Media</a></div></div>
-<div class="hero-visual"><div class="pitch-mark" aria-hidden="true"><span></span><i></i><b></b></div><p class="eyebrow">FROM THE TOUCHLINE TO THE DATA</p><p class="visual-number">{soccer['available_matches']} matches.<br><span>Different ways to see the game.</span></p><p class="fine">Women’s World Cup 2023 · public event data</p><a href="soccer.html">Explore chance creation</a></div></div></section>
-<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">FEATURED WORK</p><h2>Start with a question.</h2></div><p>Analysis, applied tools, and published work.</p></div><div class="card-grid">{featured}</div></section>
-<section class="section catalog"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">ALL WORK</p><h2>Explore the portfolio.</h2></div><div class="filter-tabs" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="Analytics" aria-pressed="false">Analytics</button><button data-filter="Media" aria-pressed="false">Media</button></div></div><p id="project-count" class="fine" aria-live="polite">{len(PROJECTS)-1} projects and 1 published work sample</p><div class="card-grid all-work">{all_cards}</div></div></section>
-<section id="about" class="wrap section about-grid"><div><p class="eyebrow">ABOUT</p><h2>At home in the numbers.<br>Close to the game.</h2></div><div><p>I’m Shreyansh Maheshwari, an ECE student at UT Austin and co-founder of Off The Pitch Cricket. For the show, I work on episode planning, interview research, question development, video editing and publishing.</p><p>I also capture women’s soccer footage from the sidelines with TSTV Sports. This portfolio brings that media work together with reproducible sports analysis and tools for the production workflow.</p><p class="fine">Engineering work is kept in a separate portfolio.</p>{links([('media.html','See media work'),('analytics.html','Explore the analysis'),('sources.html','Sources & credits')])}</div></section>'''
-    save('index.html','Sports portfolio',home,'portfolio.mjs')
-    build_analytics_index()
-    build_cricket_index()
-    media = intro('SPORTS MEDIA','Find the story.<br>Make the cut.','Interviews, sideline capture and tools that make useful moments easier to find.')
-    media += '<section class="wrap section"><div class="media-feature"><div class="interview-art"><p class="eyebrow">OFF THE PITCH CRICKET</p><h2>In conversation<br>with Aakarshit Gomel.</h2><p>A published interview, from planning to the final edit.</p><a class="button light" href="interview.html">View the work sample</a></div><div><p class="eyebrow">PRODUCTION RESPONSIBILITIES</p><h2>The work behind<br>the conversation.</h2><p>As co-founder of Off The Pitch Cricket, I handled episode planning, interview research, question development, video editing and publishing for this interview.</p>'+links([(INTERVIEW,'Watch on YouTube'),('interview.html','Production credits')])+'</div></div><div class="section-heading"><div><p class="eyebrow">WORKFLOW &amp; FIELD WORK</p><h2>From capture to clips.</h2></div></div><div class="two-up">'+card(next(p for p in PROJECTS if p[0]=='logger'))+'<article class="text-card"><p class="eyebrow">TSTV SPORTS / WOMEN’S SOCCER</p><h3>On the sidelines.</h3><p>I capture women’s soccer footage from the sidelines with TSTV Sports. The shot logger is an independent tool for marking useful moments during a game or a footage review.</p><p class="fine">Role supplied by Shreyansh. A specific TSTV footage link has not been supplied; the logger’s sample session is fictional.</p></article></div></section>'
-    save('media.html','Sports Media',media,section='media')
-    interview = intro('SPORTS MEDIA / PUBLISHED WORK','In conversation<br>with Aakarshit Gomel.','An Off The Pitch Cricket interview.','Co-founder · Planning · Research · Questions · Editing · Publishing')
-    interview += f'<section class="wrap section reading"><div class="interview-art"><p class="eyebrow">OFF THE PITCH CRICKET</p><h2>A conversation<br>beyond the scorecard.</h2><a class="button light" href="{INTERVIEW}" target="_blank" rel="noopener noreferrer">Watch the interview on YouTube</a></div><h2>My responsibilities</h2><ul class="role-list"><li>Co-founded Off The Pitch Cricket.</li><li>Planned the episode and researched the interview.</li><li>Developed the questions.</li><li>Edited the video and published the episode.</li></ul><h2>Work sample &amp; credits</h2><p><strong>Published title:</strong> Cricket in India vs USA from former Mumbai Cricketer ft. Aakarshit Gomel | Off the Pitch Cricket Ep1. YouTube’s public metadata confirms the Off The Pitch Cricket channel and video link.</p><p>The video link and these production responsibilities were supplied directly by Shreyansh for this portfolio. The hosted episode is the work sample; no interview footage is rehosted here.</p>{links([(INTERVIEW,"Published interview"),("media.html","Back to Sports Media"),("logger.html","Try the shot logger")])}</section>'
-    save('interview.html','Aakarshit Gomel interview',interview,section='media')
+    # Index pages read each project's headline from its generated page, so they are built last.
     build_chase_page(chase)
     build_nfl_page(nfl)
     build_soccer_page(soccer)
     build_logger_page()
+    build_interview_page()
     build_sources()
     from .new_projects_site import build_extensions
     build_extensions()
+    build_front_pages(soccer)
+
+
+def build_front_pages(soccer):
+    hero_slug = 'nba-shots'
+    hero = project(hero_slug)
+    hero_found = headline(hero[3])
+    hero_fig = (f'<figure class="hero-figure"><a href="{hero[3]}"><picture><source media="(max-width: 800px)" srcset="assets/nba-shot-profile-mobile.svg">'
+                f'<img src="assets/nba-shot-profile.svg" alt="Boston shot-location chart: circle area shows attempts and color compares field-goal accuracy with the rest of the league"></picture></a>'
+                f'<figcaption><strong>{escape(hero_found or hero[1])}</strong>{escape(hero[1])}: {escape(META[hero_slug][0])} <a href="{hero[3]}">Read the project</a></figcaption></figure>')
+    focus = (
+        '<ul class="focus-list">'
+        '<li><b>Analytics</b><span>' + ' · '.join(f'<a href="{sport_route(s)}">{l}</a>' for s, l in SPORTS if sport_projects(s)) + '</span></li>'
+        '<li><b>Methods</b><span>Ball-by-ball, play-by-play and event data; logistic models with chronological holdouts; reconciliation to published totals.</span></li>'
+        '<li><b>Media</b><span><a href="media.html">Off The Pitch Cricket interviews and a sports video shot logger.</a></span></li>'
+        '<li><b>Background</b><span>ECE student at UT Austin. Co-founder, Off The Pitch Cricket.</span></li></ul>')
+    selected = ('chase', 'nfl-early', 'soccer', 'powerplay')
+    home = f'''<section class="home-hero"><div class="wrap hero-layout"><div><p class="eyebrow">Sports analytics · Statistical modeling · Sports media</p><h1>Shreyansh Maheshwari</h1><p class="lede">I turn public sports data into checked, reproducible analysis, and I produce sports media. Each project below states its question, its sample and what the data cannot show.</p>{focus}<div class="actions"><a class="button" href="analytics.html">Sports analytics</a><a class="button outline" href="media.html">Sports media</a></div></div>{hero_fig}</div></section>
+<section class="wrap section"><div class="section-heading"><h2>Selected analysis</h2><p><a href="analytics.html">All {len([p for p in PROJECTS if p[4] == 'Analytics'])} analytics projects</a></p></div><div class="entry-list entry-cols">{''.join(entry(s) for s in selected)}</div></section>
+<section class="wrap section"><div class="section-heading"><h2>Browse by sport</h2><p>NBA · NFL · Cricket (IPL, International, MLC) · Soccer</p></div>{sport_rows()}</section>
+<section class="media-band"><div class="wrap"><div class="section-heading"><h2>Sports media</h2><p><a href="media.html">Media portfolio</a></p></div><div class="band-grid"><div><p class="eyebrow">Off The Pitch Cricket</p><h3><a href="interview.html">In conversation with Aakarshit Gomel</a></h3><p>A published interview. As co-founder I handled episode planning, interview research, question development, video editing and publishing.</p><p class="fine"><a href="{INTERVIEW}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p></div><div><p class="eyebrow">Tool</p><h3><a href="logger.html">Sports video shot logger</a></h3><p>A browser tool for timestamping events in local footage and exporting a clip list. Video stays on the visitor’s device.</p><p class="fine"><a href="logger.html">Try the logger</a></p></div></div></div></section>
+<section id="about" class="wrap section about-grid"><div><h2>About</h2></div><div><p>I’m an ECE student at UT Austin and co-founder of Off The Pitch Cricket, where I work on episode planning, interview research, question development, video editing and publishing.</p><p>I also capture women’s soccer footage from the sidelines with TSTV Sports. This portfolio keeps that media work beside the analysis and the tools built around it. Engineering work is kept in a separate portfolio.</p>{links([('analytics.html','Sports analytics'),('media.html','Sports media'),('sources.html','Sources & credits')])}</div></section>'''
+    save('index.html', 'Sports analytics & sports media', home)
+    build_analytics_index()
+    build_cricket_index()
+    build_media_index()
+
+
+def build_media_index():
+    media = intro('', 'Sports media', 'Published interviews, sideline capture and tools that make useful moments easier to find.')
+    media += ('<section class="wrap section"><div class="media-feature"><div class="interview-art"><p class="eyebrow">Off The Pitch Cricket</p><h2>In conversation<br>with Aakarshit Gomel</h2><p>A published interview, from planning to the final edit.</p><a class="button light" href="interview.html">View the work sample</a></div>'
+              '<div><p class="eyebrow">Production responsibilities</p><h2>The work behind the conversation</h2><p>As co-founder of Off The Pitch Cricket, I handled episode planning, interview research, question development, video editing and publishing for this interview.</p>'
+              + links([(INTERVIEW, 'Watch on YouTube'), ('interview.html', 'Production credits')]) + '</div></div>'
+              '<div class="section-heading"><h2>Workflow and field work</h2></div><div class="two-up"><div class="entry-list">' + entry('logger') + '</div>'
+              '<article class="text-card"><p class="eyebrow">TSTV Sports · Women’s soccer</p><h3>On the sidelines</h3><p>I capture women’s soccer footage from the sidelines with TSTV Sports. The shot logger is an independent tool for marking useful moments during a game or a footage review.</p><p class="fine">The logger’s sample session is fictional and contains no real match footage.</p></article></div></section>')
+    save('media.html', 'Sports Media', media, section='media')
+
+
+def build_interview_page():
+    interview = intro('', 'In conversation<br>with Aakarshit Gomel', 'An Off The Pitch Cricket interview.', 'Co-founder · Planning · Research · Questions · Editing · Publishing')
+    interview += f'<section class="wrap section reading"><div class="interview-art"><p class="eyebrow">Off The Pitch Cricket</p><h2>A conversation<br>beyond the scorecard</h2><a class="button light" href="{INTERVIEW}" target="_blank" rel="noopener noreferrer">Watch the interview on YouTube</a></div><h2>My responsibilities</h2><ul class="role-list"><li>Co-founded Off The Pitch Cricket.</li><li>Planned the episode and researched the interview.</li><li>Developed the questions.</li><li>Edited the video and published the episode.</li></ul><h2>Work sample</h2><p><strong>Published title:</strong> Cricket in India vs USA from former Mumbai Cricketer ft. Aakarshit Gomel | Off the Pitch Cricket Ep1. The episode is hosted on the Off The Pitch Cricket YouTube channel; no interview footage is rehosted here.</p>{links([(INTERVIEW,"Published interview"),("media.html","Back to Sports Media"),("logger.html","Try the shot logger")])}</section>'
+    save('interview.html', 'Aakarshit Gomel interview', interview, section='media')
+
 
 
 def build_chase_page(c):
@@ -225,7 +407,7 @@ def build_logger_page():
 
 def build_sources():
     body=intro('SOURCES &amp; CREDITS','Make the work<br>easy to check.','Public sources, explicit attribution and honest production credits.')
-    body+='''<section class="wrap section reading"><h2>Cricket</h2><p>Ball-by-ball data: <a href="https://cricsheet.org/">Cricsheet</a>, under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>. The three MLC analyses retain their <a href="evidence.html">independent scorecard verification</a> and <a href="method.html">coverage audit</a>. The IPL replay explains the chronological split, model and exclusions.</p><h2>NFL</h2><p><a href="https://nflverse.nflverse.com/">nflverse</a> play-by-play, 2023 and 2024 regular seasons, retrieved November 28, 2026. Underlying files are covered by <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Four published play checks link to the official NFL gamebook and Detroit Lions recap. This portfolio is independent of the NFL and nflverse.</p><h2>Women’s soccer</h2><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p><a href="https://github.com/statsbomb/open-data">StatsBomb Open Data</a>, 2023 Women’s World Cup, competition 72 / season 107. Data and logo credited to StatsBomb. The current <a href="https://github.com/statsbomb/open-data#terms--conditions">Public Data User Agreement</a> governs use; it is not a CC-BY dataset. The website presents aggregate analysis and annotated figures, with credit to StatsBomb.</p><h2>Media &amp; background</h2><p>Shreyansh supplied the <a href="https://www.youtube.com/watch?v=xYkKd8FuZAs">Aakarshit Gomel interview</a> and his credits: Off The Pitch Cricket co-founder, episode planning, research, question development, video editing and publishing. UT Austin ECE studies and women’s soccer sideline capture with TSTV Sports were supplied by the user. No TSTV clip is represented as a work sample without a provided link. The logger’s example events and its test video are explicitly synthetic.</p><p>The interview opens on its original YouTube page. Charts, fonts and demos load locally; the published video remains on YouTube.</p>'''
+    body+='''<section class="wrap section reading"><h2>Cricket</h2><p>Ball-by-ball data: <a href="https://cricsheet.org/">Cricsheet</a>, under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>. The three MLC analyses retain their <a href="evidence.html">independent scorecard verification</a> and <a href="method.html">coverage audit</a>. The IPL replay explains the chronological split, model and exclusions.</p><h2>NFL</h2><p><a href="https://nflverse.nflverse.com/">nflverse</a> play-by-play, 2023 and 2024 regular seasons, retrieved November 28, 2026. Underlying files are covered by <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Four published play checks link to the official NFL gamebook and Detroit Lions recap. This portfolio is independent of the NFL and nflverse.</p><h2>Women’s soccer</h2><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p><a href="https://github.com/statsbomb/open-data">StatsBomb Open Data</a>, 2023 Women’s World Cup, competition 72 / season 107. Data and logo credited to StatsBomb. The current <a href="https://github.com/statsbomb/open-data#terms--conditions">Public Data User Agreement</a> governs use; it is not a CC-BY dataset. The website presents aggregate analysis and annotated figures, with credit to StatsBomb.</p><h2>Media &amp; background</h2><p>The <a href="https://www.youtube.com/watch?v=xYkKd8FuZAs">Aakarshit Gomel interview</a> is an Off The Pitch Cricket episode; my role as co-founder covered episode planning, research, question development, video editing and publishing. I also capture women’s soccer footage from the sidelines with TSTV Sports; no TSTV clip is presented as a work sample. The logger’s example events and its test video are explicitly synthetic.</p><p>The interview opens on its original YouTube page. Charts, fonts and demos load locally; the published video remains on YouTube.</p>'''
     body+='''<h2>NBA</h2><p>Boston’s 2023–24 shot records and event clocks originate with NBA Stats and are archived in Vladislav Shufinskiy’s <a href="https://github.com/shufinskiy/nba_data">NBA data archive</a>, distributed under Apache 2.0. Five-player lineup aggregates and inferred event lineups come from <a href="https://github.com/sportsdataverse/hoopR-nba-stats-data">SportsDataverse’s hoopR NBA Stats data</a>, whose data license is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original graphics and aggregates credit both archives and describe the filtering, joins and verification. The <a href="nba-shot-profile.html">shot profile</a> reconciles Boston’s published season totals; the <a href="nba-lineups.html">rotation project</a> discloses the unmatched 12-second interval and minute-capture differences.</p><h2>New international cricket and NFL analysis</h2><p>The <a href="powerplay-recovery.html">2024 Women’s T20 World Cup project</a> uses Cricsheet under ODC-By 1.0 and checks the full revised ICC schedule plus the final’s innings progression. The <a href="nfl-early-downs.html">Baltimore early-down project</a> uses the pinned 2024 nflverse release under CC BY 4.0, with four additional official gamebook checks. Source datasets are filtered and transformed into original derived summaries. Every project states coverage, sample sizes and observational limits; no data-provider affiliation is implied.</p>'''
     body+=links([('analytics.html','Sports Analytics'),('media.html','Sports Media')])+'</section>'
     save('sources.html','Sources and credits',body)
