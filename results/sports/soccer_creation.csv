@@ -1,0 +1,513 @@
+team,category,creation,shots,xg
+Argentina Women's,Open play,Cut-back,0,0
+Argentina Women's,Open play,Cross,1,0.09480362
+Argentina Women's,Open play,Other linked pass,3,0.09010818
+Argentina Women's,Open play,No linked key pass,2,0.23311685
+Argentina Women's,Set piece,Cut-back,0,0
+Argentina Women's,Set piece,Cross,3,0.18358885
+Argentina Women's,Set piece,Other linked pass,6,0.15051787
+Argentina Women's,Set piece,No linked key pass,8,0.3294219
+Argentina Women's,Penalty,Cut-back,0,0
+Argentina Women's,Penalty,Cross,0,0
+Argentina Women's,Penalty,Other linked pass,0,0
+Argentina Women's,Penalty,No linked key pass,0,0
+Argentina Women's,Other,Cut-back,0,0
+Argentina Women's,Other,Cross,1,0.0832264
+Argentina Women's,Other,Other linked pass,0,0
+Argentina Women's,Other,No linked key pass,0,0
+Australia Women's,Open play,Cut-back,1,0.01839896
+Australia Women's,Open play,Cross,8,1.43803292
+Australia Women's,Open play,Other linked pass,21,1.68313833
+Australia Women's,Open play,No linked key pass,13,1.14234292
+Australia Women's,Set piece,Cut-back,2,0.72407991
+Australia Women's,Set piece,Cross,5,0.55484527
+Australia Women's,Set piece,Other linked pass,21,1.70801238
+Australia Women's,Set piece,No linked key pass,29,2.70506702
+Australia Women's,Penalty,Cut-back,0,0
+Australia Women's,Penalty,Cross,0,0
+Australia Women's,Penalty,Other linked pass,0,0
+Australia Women's,Penalty,No linked key pass,2,1.567
+Australia Women's,Other,Cut-back,0,0
+Australia Women's,Other,Cross,0,0
+Australia Women's,Other,Other linked pass,0,0
+Australia Women's,Other,No linked key pass,0,0
+Brazil Women's,Open play,Cut-back,0,0
+Brazil Women's,Open play,Cross,5,0.64536249
+Brazil Women's,Open play,Other linked pass,16,1.65997801
+Brazil Women's,Open play,No linked key pass,10,0.92206253
+Brazil Women's,Set piece,Cut-back,0,0
+Brazil Women's,Set piece,Cross,8,0.7119429
+Brazil Women's,Set piece,Other linked pass,12,0.58133542
+Brazil Women's,Set piece,No linked key pass,11,1.27814135
+Brazil Women's,Penalty,Cut-back,0,0
+Brazil Women's,Penalty,Cross,0,0
+Brazil Women's,Penalty,Other linked pass,0,0
+Brazil Women's,Penalty,No linked key pass,0,0
+Brazil Women's,Other,Cut-back,0,0
+Brazil Women's,Other,Cross,0,0
+Brazil Women's,Other,Other linked pass,0,0
+Brazil Women's,Other,No linked key pass,0,0
+Canada Women's,Open play,Cut-back,0,0
+Canada Women's,Open play,Cross,3,0.25223333
+Canada Women's,Open play,Other linked pass,11,0.69937465
+Canada Women's,Open play,No linked key pass,3,0.06757795
+Canada Women's,Set piece,Cut-back,0,0
+Canada Women's,Set piece,Cross,4,0.38801828
+Canada Women's,Set piece,Other linked pass,14,1.38852594
+Canada Women's,Set piece,No linked key pass,8,0.32824232
+Canada Women's,Penalty,Cut-back,0,0
+Canada Women's,Penalty,Cross,0,0
+Canada Women's,Penalty,Other linked pass,0,0
+Canada Women's,Penalty,No linked key pass,1,0.7835
+Canada Women's,Other,Cut-back,0,0
+Canada Women's,Other,Cross,0,0
+Canada Women's,Other,Other linked pass,0,0
+Canada Women's,Other,No linked key pass,0,0
+China PR Women's,Open play,Cut-back,0,0
+China PR Women's,Open play,Cross,1,0.04976124
+China PR Women's,Open play,Other linked pass,3,0.12145612
+China PR Women's,Open play,No linked key pass,6,0.15412877
+China PR Women's,Set piece,Cut-back,0,0
+China PR Women's,Set piece,Cross,2,0.3473905
+China PR Women's,Set piece,Other linked pass,7,0.26004603
+China PR Women's,Set piece,No linked key pass,2,0.03811202
+China PR Women's,Penalty,Cut-back,0,0
+China PR Women's,Penalty,Cross,0,0
+China PR Women's,Penalty,Other linked pass,0,0
+China PR Women's,Penalty,No linked key pass,2,1.567
+China PR Women's,Other,Cut-back,0,0
+China PR Women's,Other,Cross,0,0
+China PR Women's,Other,Other linked pass,0,0
+China PR Women's,Other,No linked key pass,0,0
+Colombia Women's,Open play,Cut-back,0,0
+Colombia Women's,Open play,Cross,2,0.25026831
+Colombia Women's,Open play,Other linked pass,17,0.56369966
+Colombia Women's,Open play,No linked key pass,7,0.24153295
+Colombia Women's,Set piece,Cut-back,0,0
+Colombia Women's,Set piece,Cross,5,1.10200276
+Colombia Women's,Set piece,Other linked pass,15,0.62789407
+Colombia Women's,Set piece,No linked key pass,16,0.57165833
+Colombia Women's,Penalty,Cut-back,0,0
+Colombia Women's,Penalty,Cross,0,0
+Colombia Women's,Penalty,Other linked pass,0,0
+Colombia Women's,Penalty,No linked key pass,1,0.7835
+Colombia Women's,Other,Cut-back,0,0
+Colombia Women's,Other,Cross,0,0
+Colombia Women's,Other,Other linked pass,0,0
+Colombia Women's,Other,No linked key pass,0,0
+Costa Rica Women's,Open play,Cut-back,0,0
+Costa Rica Women's,Open play,Cross,1,0.10907777
+Costa Rica Women's,Open play,Other linked pass,3,0.17643245
+Costa Rica Women's,Open play,No linked key pass,2,0.03245357
+Costa Rica Women's,Set piece,Cut-back,0,0
+Costa Rica Women's,Set piece,Cross,3,0.2925996
+Costa Rica Women's,Set piece,Other linked pass,9,1.66317377
+Costa Rica Women's,Set piece,No linked key pass,5,0.3009357
+Costa Rica Women's,Penalty,Cut-back,0,0
+Costa Rica Women's,Penalty,Cross,0,0
+Costa Rica Women's,Penalty,Other linked pass,0,0
+Costa Rica Women's,Penalty,No linked key pass,0,0
+Costa Rica Women's,Other,Cut-back,0,0
+Costa Rica Women's,Other,Cross,0,0
+Costa Rica Women's,Other,Other linked pass,0,0
+Costa Rica Women's,Other,No linked key pass,0,0
+Denmark Women's,Open play,Cut-back,0,0
+Denmark Women's,Open play,Cross,2,0.3613007
+Denmark Women's,Open play,Other linked pass,12,0.9618413
+Denmark Women's,Open play,No linked key pass,6,0.59668447
+Denmark Women's,Set piece,Cut-back,0,0
+Denmark Women's,Set piece,Cross,4,0.22539366
+Denmark Women's,Set piece,Other linked pass,8,0.51423089
+Denmark Women's,Set piece,No linked key pass,8,0.38076834
+Denmark Women's,Penalty,Cut-back,0,0
+Denmark Women's,Penalty,Cross,0,0
+Denmark Women's,Penalty,Other linked pass,0,0
+Denmark Women's,Penalty,No linked key pass,1,0.7835
+Denmark Women's,Other,Cut-back,0,0
+Denmark Women's,Other,Cross,0,0
+Denmark Women's,Other,Other linked pass,0,0
+Denmark Women's,Other,No linked key pass,0,0
+England Women's,Open play,Cut-back,0,0
+England Women's,Open play,Cross,7,0.90722278
+England Women's,Open play,Other linked pass,22,2.16031228
+England Women's,Open play,No linked key pass,11,1.59500413
+England Women's,Set piece,Cut-back,0,0
+England Women's,Set piece,Cross,9,0.92388057
+England Women's,Set piece,Other linked pass,24,1.61890209
+England Women's,Set piece,No linked key pass,20,1.61400943
+England Women's,Penalty,Cut-back,0,0
+England Women's,Penalty,Cross,0,0
+England Women's,Penalty,Other linked pass,0,0
+England Women's,Penalty,No linked key pass,1,0.7835
+England Women's,Other,Cut-back,0,0
+England Women's,Other,Cross,0,0
+England Women's,Other,Other linked pass,0,0
+England Women's,Other,No linked key pass,0,0
+France Women's,Open play,Cut-back,1,0.0629223
+France Women's,Open play,Cross,6,0.53121951
+France Women's,Open play,Other linked pass,12,0.54552961
+France Women's,Open play,No linked key pass,15,0.94470071
+France Women's,Set piece,Cut-back,1,0.27610973
+France Women's,Set piece,Cross,12,2.16362287
+France Women's,Set piece,Other linked pass,30,2.16663923
+France Women's,Set piece,No linked key pass,18,1.39251484
+France Women's,Penalty,Cut-back,0,0
+France Women's,Penalty,Cross,0,0
+France Women's,Penalty,Other linked pass,0,0
+France Women's,Penalty,No linked key pass,2,1.567
+France Women's,Other,Cut-back,0,0
+France Women's,Other,Cross,0,0
+France Women's,Other,Other linked pass,0,0
+France Women's,Other,No linked key pass,0,0
+Germany Women's,Open play,Cut-back,0,0
+Germany Women's,Open play,Cross,3,0.3188946
+Germany Women's,Open play,Other linked pass,10,0.80681157
+Germany Women's,Open play,No linked key pass,7,0.87119426
+Germany Women's,Set piece,Cut-back,0,0
+Germany Women's,Set piece,Cross,4,0.67866715
+Germany Women's,Set piece,Other linked pass,7,0.62307092
+Germany Women's,Set piece,No linked key pass,10,1.0466711
+Germany Women's,Penalty,Cut-back,0,0
+Germany Women's,Penalty,Cross,0,0
+Germany Women's,Penalty,Other linked pass,0,0
+Germany Women's,Penalty,No linked key pass,1,0.7835
+Germany Women's,Other,Cut-back,0,0
+Germany Women's,Other,Cross,0,0
+Germany Women's,Other,Other linked pass,0,0
+Germany Women's,Other,No linked key pass,0,0
+Haiti Women's,Open play,Cut-back,0,0
+Haiti Women's,Open play,Cross,1,0.08505523
+Haiti Women's,Open play,Other linked pass,8,0.77469576
+Haiti Women's,Open play,No linked key pass,4,0.10571861
+Haiti Women's,Set piece,Cut-back,0,0
+Haiti Women's,Set piece,Cross,1,0.10161093
+Haiti Women's,Set piece,Other linked pass,5,0.33803652
+Haiti Women's,Set piece,No linked key pass,4,0.53035475
+Haiti Women's,Penalty,Cut-back,0,0
+Haiti Women's,Penalty,Cross,0,0
+Haiti Women's,Penalty,Other linked pass,0,0
+Haiti Women's,Penalty,No linked key pass,0,0
+Haiti Women's,Other,Cut-back,0,0
+Haiti Women's,Other,Cross,0,0
+Haiti Women's,Other,Other linked pass,0,0
+Haiti Women's,Other,No linked key pass,0,0
+Italy Women's,Open play,Cut-back,0,0
+Italy Women's,Open play,Cross,3,0.22532431
+Italy Women's,Open play,Other linked pass,12,1.01168651
+Italy Women's,Open play,No linked key pass,4,0.26732582
+Italy Women's,Set piece,Cut-back,0,0
+Italy Women's,Set piece,Cross,3,0.37296295
+Italy Women's,Set piece,Other linked pass,7,0.37900921
+Italy Women's,Set piece,No linked key pass,11,1.37757273
+Italy Women's,Penalty,Cut-back,0,0
+Italy Women's,Penalty,Cross,0,0
+Italy Women's,Penalty,Other linked pass,0,0
+Italy Women's,Penalty,No linked key pass,1,0.7835
+Italy Women's,Other,Cut-back,0,0
+Italy Women's,Other,Cross,0,0
+Italy Women's,Other,Other linked pass,0,0
+Italy Women's,Other,No linked key pass,0,0
+Jamaica Women's,Open play,Cut-back,0,0
+Jamaica Women's,Open play,Cross,2,0.15916927
+Jamaica Women's,Open play,Other linked pass,10,0.38631432
+Jamaica Women's,Open play,No linked key pass,3,0.18230317
+Jamaica Women's,Set piece,Cut-back,0,0
+Jamaica Women's,Set piece,Cross,1,0.04673403
+Jamaica Women's,Set piece,Other linked pass,11,0.57414894
+Jamaica Women's,Set piece,No linked key pass,9,0.73789599
+Jamaica Women's,Penalty,Cut-back,0,0
+Jamaica Women's,Penalty,Cross,0,0
+Jamaica Women's,Penalty,Other linked pass,0,0
+Jamaica Women's,Penalty,No linked key pass,0,0
+Jamaica Women's,Other,Cut-back,0,0
+Jamaica Women's,Other,Cross,0,0
+Jamaica Women's,Other,Other linked pass,0,0
+Jamaica Women's,Other,No linked key pass,0,0
+Japan Women's,Open play,Cut-back,0,0
+Japan Women's,Open play,Cross,9,1.42964785
+Japan Women's,Open play,Other linked pass,21,2.70407023
+Japan Women's,Open play,No linked key pass,11,1.15432269
+Japan Women's,Set piece,Cut-back,2,0.45082349
+Japan Women's,Set piece,Cross,6,0.82285
+Japan Women's,Set piece,Other linked pass,20,1.2838468
+Japan Women's,Set piece,No linked key pass,12,1.27278514
+Japan Women's,Penalty,Cut-back,0,0
+Japan Women's,Penalty,Cross,0,0
+Japan Women's,Penalty,Other linked pass,0,0
+Japan Women's,Penalty,No linked key pass,2,1.567
+Japan Women's,Other,Cut-back,0,0
+Japan Women's,Other,Cross,0,0
+Japan Women's,Other,Other linked pass,0,0
+Japan Women's,Other,No linked key pass,0,0
+Korea Republic Women's,Open play,Cut-back,0,0
+Korea Republic Women's,Open play,Cross,2,0.26286303
+Korea Republic Women's,Open play,Other linked pass,3,0.92698538
+Korea Republic Women's,Open play,No linked key pass,2,0.52644116
+Korea Republic Women's,Set piece,Cut-back,1,0.06529573
+Korea Republic Women's,Set piece,Cross,0,0
+Korea Republic Women's,Set piece,Other linked pass,9,0.45366636
+Korea Republic Women's,Set piece,No linked key pass,10,0.49084118
+Korea Republic Women's,Penalty,Cut-back,0,0
+Korea Republic Women's,Penalty,Cross,0,0
+Korea Republic Women's,Penalty,Other linked pass,0,0
+Korea Republic Women's,Penalty,No linked key pass,0,0
+Korea Republic Women's,Other,Cut-back,0,0
+Korea Republic Women's,Other,Cross,0,0
+Korea Republic Women's,Other,Other linked pass,0,0
+Korea Republic Women's,Other,No linked key pass,0,0
+Morocco Women's,Open play,Cut-back,1,0.050285
+Morocco Women's,Open play,Cross,2,0.33688337
+Morocco Women's,Open play,Other linked pass,6,0.4244669
+Morocco Women's,Open play,No linked key pass,4,0.19198434
+Morocco Women's,Set piece,Cut-back,0,0
+Morocco Women's,Set piece,Cross,3,0.22969205
+Morocco Women's,Set piece,Other linked pass,3,0.07439678
+Morocco Women's,Set piece,No linked key pass,4,0.13129434
+Morocco Women's,Penalty,Cut-back,0,0
+Morocco Women's,Penalty,Cross,0,0
+Morocco Women's,Penalty,Other linked pass,0,0
+Morocco Women's,Penalty,No linked key pass,1,0.7835
+Morocco Women's,Other,Cut-back,0,0
+Morocco Women's,Other,Cross,0,0
+Morocco Women's,Other,Other linked pass,0,0
+Morocco Women's,Other,No linked key pass,1,0.70643836
+Netherlands Women's,Open play,Cut-back,2,0.3693694
+Netherlands Women's,Open play,Cross,6,0.81448107
+Netherlands Women's,Open play,Other linked pass,23,1.84123933
+Netherlands Women's,Open play,No linked key pass,5,0.30987874
+Netherlands Women's,Set piece,Cut-back,0,0
+Netherlands Women's,Set piece,Cross,5,0.70111944
+Netherlands Women's,Set piece,Other linked pass,26,2.26425031
+Netherlands Women's,Set piece,No linked key pass,12,1.98447747
+Netherlands Women's,Penalty,Cut-back,0,0
+Netherlands Women's,Penalty,Cross,0,0
+Netherlands Women's,Penalty,Other linked pass,0,0
+Netherlands Women's,Penalty,No linked key pass,0,0
+Netherlands Women's,Other,Cut-back,0,0
+Netherlands Women's,Other,Cross,0,0
+Netherlands Women's,Other,Other linked pass,0,0
+Netherlands Women's,Other,No linked key pass,0,0
+New Zealand Women's,Open play,Cut-back,0,0
+New Zealand Women's,Open play,Cross,4,0.58498961
+New Zealand Women's,Open play,Other linked pass,8,0.36587873
+New Zealand Women's,Open play,No linked key pass,2,0.06796844
+New Zealand Women's,Set piece,Cut-back,0,0
+New Zealand Women's,Set piece,Cross,2,0.16141113
+New Zealand Women's,Set piece,Other linked pass,9,0.79173177
+New Zealand Women's,Set piece,No linked key pass,15,0.80633309
+New Zealand Women's,Penalty,Cut-back,0,0
+New Zealand Women's,Penalty,Cross,0,0
+New Zealand Women's,Penalty,Other linked pass,0,0
+New Zealand Women's,Penalty,No linked key pass,1,0.7835
+New Zealand Women's,Other,Cut-back,0,0
+New Zealand Women's,Other,Cross,0,0
+New Zealand Women's,Other,Other linked pass,0,0
+New Zealand Women's,Other,No linked key pass,1,0.1232414
+Nigeria Women's,Open play,Cut-back,0,0
+Nigeria Women's,Open play,Cross,1,0.04937226
+Nigeria Women's,Open play,Other linked pass,10,0.53958987
+Nigeria Women's,Open play,No linked key pass,7,0.41293466
+Nigeria Women's,Set piece,Cut-back,0,0
+Nigeria Women's,Set piece,Cross,6,0.60945777
+Nigeria Women's,Set piece,Other linked pass,15,0.89086945
+Nigeria Women's,Set piece,No linked key pass,12,1.37017507
+Nigeria Women's,Penalty,Cut-back,0,0
+Nigeria Women's,Penalty,Cross,0,0
+Nigeria Women's,Penalty,Other linked pass,0,0
+Nigeria Women's,Penalty,No linked key pass,0,0
+Nigeria Women's,Other,Cut-back,0,0
+Nigeria Women's,Other,Cross,0,0
+Nigeria Women's,Other,Other linked pass,0,0
+Nigeria Women's,Other,No linked key pass,0,0
+Norway Women's,Open play,Cut-back,0,0
+Norway Women's,Open play,Cross,8,1.14982287
+Norway Women's,Open play,Other linked pass,7,0.36920895
+Norway Women's,Open play,No linked key pass,11,0.90036529
+Norway Women's,Set piece,Cut-back,0,0
+Norway Women's,Set piece,Cross,13,1.35769231
+Norway Women's,Set piece,Other linked pass,15,1.0069079
+Norway Women's,Set piece,No linked key pass,12,0.72948617
+Norway Women's,Penalty,Cut-back,0,0
+Norway Women's,Penalty,Cross,0,0
+Norway Women's,Penalty,Other linked pass,0,0
+Norway Women's,Penalty,No linked key pass,1,0.7835
+Norway Women's,Other,Cut-back,0,0
+Norway Women's,Other,Cross,0,0
+Norway Women's,Other,Other linked pass,0,0
+Norway Women's,Other,No linked key pass,0,0
+Panama Women's,Open play,Cut-back,0,0
+Panama Women's,Open play,Cross,0,0
+Panama Women's,Open play,Other linked pass,4,0.0286975
+Panama Women's,Open play,No linked key pass,2,0.12827028
+Panama Women's,Set piece,Cut-back,0,0
+Panama Women's,Set piece,Cross,3,0.15254284
+Panama Women's,Set piece,Other linked pass,4,0.12735145
+Panama Women's,Set piece,No linked key pass,10,0.86892584
+Panama Women's,Penalty,Cut-back,0,0
+Panama Women's,Penalty,Cross,0,0
+Panama Women's,Penalty,Other linked pass,0,0
+Panama Women's,Penalty,No linked key pass,1,0.7835
+Panama Women's,Other,Cut-back,0,0
+Panama Women's,Other,Cross,0,0
+Panama Women's,Other,Other linked pass,0,0
+Panama Women's,Other,No linked key pass,1,0.00816726
+Philippines Women's,Open play,Cut-back,0,0
+Philippines Women's,Open play,Cross,0,0
+Philippines Women's,Open play,Other linked pass,3,0.15294596
+Philippines Women's,Open play,No linked key pass,1,0.01274671
+Philippines Women's,Set piece,Cut-back,0,0
+Philippines Women's,Set piece,Cross,2,0.22628372
+Philippines Women's,Set piece,Other linked pass,1,0.05344684
+Philippines Women's,Set piece,No linked key pass,4,0.14488429
+Philippines Women's,Penalty,Cut-back,0,0
+Philippines Women's,Penalty,Cross,0,0
+Philippines Women's,Penalty,Other linked pass,0,0
+Philippines Women's,Penalty,No linked key pass,0,0
+Philippines Women's,Other,Cut-back,0,0
+Philippines Women's,Other,Cross,0,0
+Philippines Women's,Other,Other linked pass,0,0
+Philippines Women's,Other,No linked key pass,0,0
+Portugal Women's,Open play,Cut-back,0,0
+Portugal Women's,Open play,Cross,2,0.40221611
+Portugal Women's,Open play,Other linked pass,11,1.83833879
+Portugal Women's,Open play,No linked key pass,4,0.2221564
+Portugal Women's,Set piece,Cut-back,1,0.03997056
+Portugal Women's,Set piece,Cross,3,0.59332446
+Portugal Women's,Set piece,Other linked pass,11,0.94333668
+Portugal Women's,Set piece,No linked key pass,4,0.16265822
+Portugal Women's,Penalty,Cut-back,0,0
+Portugal Women's,Penalty,Cross,0,0
+Portugal Women's,Penalty,Other linked pass,0,0
+Portugal Women's,Penalty,No linked key pass,0,0
+Portugal Women's,Other,Cut-back,0,0
+Portugal Women's,Other,Cross,0,0
+Portugal Women's,Other,Other linked pass,1,0.02902972
+Portugal Women's,Other,No linked key pass,0,0
+Republic of Ireland Women's,Open play,Cut-back,0,0
+Republic of Ireland Women's,Open play,Cross,2,0.28536393
+Republic of Ireland Women's,Open play,Other linked pass,2,0.03512067
+Republic of Ireland Women's,Open play,No linked key pass,1,0.2703175
+Republic of Ireland Women's,Set piece,Cut-back,0,0
+Republic of Ireland Women's,Set piece,Cross,4,0.39066789
+Republic of Ireland Women's,Set piece,Other linked pass,7,0.58264561
+Republic of Ireland Women's,Set piece,No linked key pass,12,0.6505488
+Republic of Ireland Women's,Penalty,Cut-back,0,0
+Republic of Ireland Women's,Penalty,Cross,0,0
+Republic of Ireland Women's,Penalty,Other linked pass,0,0
+Republic of Ireland Women's,Penalty,No linked key pass,0,0
+Republic of Ireland Women's,Other,Cut-back,0,0
+Republic of Ireland Women's,Other,Cross,0,0
+Republic of Ireland Women's,Other,Other linked pass,0,0
+Republic of Ireland Women's,Other,No linked key pass,0,0
+South Africa Women's,Open play,Cut-back,0,0
+South Africa Women's,Open play,Cross,1,0.16744511
+South Africa Women's,Open play,Other linked pass,22,2.80690005
+South Africa Women's,Open play,No linked key pass,8,0.95597114
+South Africa Women's,Set piece,Cut-back,0,0
+South Africa Women's,Set piece,Cross,1,0.4900221
+South Africa Women's,Set piece,Other linked pass,9,0.35275778
+South Africa Women's,Set piece,No linked key pass,8,0.16943245
+South Africa Women's,Penalty,Cut-back,0,0
+South Africa Women's,Penalty,Cross,0,0
+South Africa Women's,Penalty,Other linked pass,0,0
+South Africa Women's,Penalty,No linked key pass,0,0
+South Africa Women's,Other,Cut-back,0,0
+South Africa Women's,Other,Cross,0,0
+South Africa Women's,Other,Other linked pass,0,0
+South Africa Women's,Other,No linked key pass,0,0
+Spain Women's,Open play,Cut-back,1,0.04646538
+Spain Women's,Open play,Cross,20,2.40525244
+Spain Women's,Open play,Other linked pass,33,2.90009832
+Spain Women's,Open play,No linked key pass,14,1.69530187
+Spain Women's,Set piece,Cut-back,1,0.06906236
+Spain Women's,Set piece,Cross,15,2.67702957
+Spain Women's,Set piece,Other linked pass,44,2.95593445
+Spain Women's,Set piece,No linked key pass,27,3.01417897
+Spain Women's,Penalty,Cut-back,0,0
+Spain Women's,Penalty,Cross,0,0
+Spain Women's,Penalty,Other linked pass,0,0
+Spain Women's,Penalty,No linked key pass,3,2.3505
+Spain Women's,Other,Cut-back,0,0
+Spain Women's,Other,Cross,0,0
+Spain Women's,Other,Other linked pass,0,0
+Spain Women's,Other,No linked key pass,1,0.0740542
+Sweden Women's,Open play,Cut-back,0,0
+Sweden Women's,Open play,Cross,4,0.69419741
+Sweden Women's,Open play,Other linked pass,16,1.69316722
+Sweden Women's,Open play,No linked key pass,8,1.00406853
+Sweden Women's,Set piece,Cut-back,0,0
+Sweden Women's,Set piece,Cross,5,0.6284069
+Sweden Women's,Set piece,Other linked pass,25,2.59231539
+Sweden Women's,Set piece,No linked key pass,24,2.76216141
+Sweden Women's,Penalty,Cut-back,0,0
+Sweden Women's,Penalty,Cross,0,0
+Sweden Women's,Penalty,Other linked pass,0,0
+Sweden Women's,Penalty,No linked key pass,3,2.3505
+Sweden Women's,Other,Cut-back,0,0
+Sweden Women's,Other,Cross,0,0
+Sweden Women's,Other,Other linked pass,0,0
+Sweden Women's,Other,No linked key pass,0,0
+Switzerland Women's,Open play,Cut-back,1,0.34860763
+Switzerland Women's,Open play,Cross,2,0.41577858
+Switzerland Women's,Open play,Other linked pass,12,0.74869167
+Switzerland Women's,Open play,No linked key pass,6,1.49814189
+Switzerland Women's,Set piece,Cut-back,0,0
+Switzerland Women's,Set piece,Cross,3,0.47455836
+Switzerland Women's,Set piece,Other linked pass,5,0.33094286
+Switzerland Women's,Set piece,No linked key pass,1,0.0265975
+Switzerland Women's,Penalty,Cut-back,0,0
+Switzerland Women's,Penalty,Cross,0,0
+Switzerland Women's,Penalty,Other linked pass,0,0
+Switzerland Women's,Penalty,No linked key pass,1,0.7835
+Switzerland Women's,Other,Cut-back,0,0
+Switzerland Women's,Other,Cross,0,0
+Switzerland Women's,Other,Other linked pass,0,0
+Switzerland Women's,Other,No linked key pass,0,0
+United States Women's,Open play,Cut-back,3,0.4722827
+United States Women's,Open play,Cross,5,0.57683669
+United States Women's,Open play,Other linked pass,15,1.07313812
+United States Women's,Open play,No linked key pass,8,0.37280466
+United States Women's,Set piece,Cut-back,0,0
+United States Women's,Set piece,Cross,6,0.54348834
+United States Women's,Set piece,Other linked pass,28,2.11327718
+United States Women's,Set piece,No linked key pass,19,1.53405821
+United States Women's,Penalty,Cut-back,0,0
+United States Women's,Penalty,Cross,0,0
+United States Women's,Penalty,Other linked pass,0,0
+United States Women's,Penalty,No linked key pass,1,0.7835
+United States Women's,Other,Cut-back,0,0
+United States Women's,Other,Cross,0,0
+United States Women's,Other,Other linked pass,0,0
+United States Women's,Other,No linked key pass,1,0.412539
+Vietnam Women's,Open play,Cut-back,0,0
+Vietnam Women's,Open play,Cross,0,0
+Vietnam Women's,Open play,Other linked pass,2,0.08468504
+Vietnam Women's,Open play,No linked key pass,0,0
+Vietnam Women's,Set piece,Cut-back,0,0
+Vietnam Women's,Set piece,Cross,1,0.08221878
+Vietnam Women's,Set piece,Other linked pass,4,0.1813901
+Vietnam Women's,Set piece,No linked key pass,3,0.09364348
+Vietnam Women's,Penalty,Cut-back,0,0
+Vietnam Women's,Penalty,Cross,0,0
+Vietnam Women's,Penalty,Other linked pass,0,0
+Vietnam Women's,Penalty,No linked key pass,0,0
+Vietnam Women's,Other,Cut-back,0,0
+Vietnam Women's,Other,Cross,0,0
+Vietnam Women's,Other,Other linked pass,0,0
+Vietnam Women's,Other,No linked key pass,0,0
+Zambia W,Open play,Cut-back,0,0
+Zambia W,Open play,Cross,1,0.03167741
+Zambia W,Open play,Other linked pass,7,0.37522401
+Zambia W,Open play,No linked key pass,3,0.20140943
+Zambia W,Set piece,Cut-back,0,0
+Zambia W,Set piece,Cross,1,0.11523517
+Zambia W,Set piece,Other linked pass,7,0.70836049
+Zambia W,Set piece,No linked key pass,5,0.13904363
+Zambia W,Penalty,Cut-back,0,0
+Zambia W,Penalty,Cross,0,0
+Zambia W,Penalty,Other linked pass,0,0
+Zambia W,Penalty,No linked key pass,1,0.7835
+Zambia W,Other,Cut-back,0,0
+Zambia W,Other,Cross,0,0
+Zambia W,Other,Other linked pass,0,0
+Zambia W,Other,No linked key pass,0,0

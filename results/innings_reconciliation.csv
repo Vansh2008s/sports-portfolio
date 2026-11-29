@@ -1,0 +1,59 @@
+match_id,innings,batting_team,runs,wickets,legal_balls,raw_runs,raw_wickets,raw_legal_balls,passed
+1528557,1,Seattle Orcas,220,2,120,220,2,120,True
+1528557,2,Texas Super Kings,221,4,111,221,4,111,True
+1528559,1,Washington Freedom,216,10,120,216,10,120,True
+1528559,2,Seattle Orcas,219,5,106,219,5,106,True
+1528560,1,Texas Super Kings,152,9,120,152,9,120,True
+1528560,2,San Francisco Unicorns,153,3,107,153,3,107,True
+1528561,1,Washington Freedom,245,5,120,245,5,120,True
+1528561,2,MI New York,215,6,120,215,6,120,True
+1528562,1,Los Angeles Knight Riders,196,10,120,196,10,120,True
+1528562,2,Seattle Orcas,115,10,93,115,10,93,True
+1528563,1,Texas Super Kings,158,10,116,158,10,116,True
+1528563,2,MI New York,162,2,106,162,2,106,True
+1528564,1,Texas Super Kings,161,8,120,161,8,120,True
+1528564,2,San Francisco Unicorns,139,10,106,139,10,106,True
+1528565,1,Seattle Orcas,227,6,120,227,6,120,True
+1528565,2,Washington Freedom,139,10,98,139,10,98,True
+1528566,1,MI New York,127,9,120,127,9,120,True
+1528566,2,Texas Super Kings,132,4,114,132,4,114,True
+1528567,1,Seattle Orcas,191,10,116,191,10,116,True
+1528567,2,San Francisco Unicorns,192,8,118,192,8,118,True
+1528568,1,MI New York,144,6,120,144,6,120,True
+1528568,2,Los Angeles Knight Riders,103,10,107,103,10,107,True
+1528569,1,Texas Super Kings,185,4,120,185,4,120,True
+1528569,2,Washington Freedom,187,9,120,187,9,120,True
+1528570,1,Seattle Orcas,154,7,120,154,7,120,True
+1528570,2,Los Angeles Knight Riders,134,8,120,134,8,120,True
+1528571,1,Washington Freedom,190,4,120,190,4,120,True
+1528571,2,San Francisco Unicorns,193,2,91,193,2,91,True
+1528572,1,Los Angeles Knight Riders,108,10,107,108,10,107,True
+1528572,2,Washington Freedom,110,4,103,110,4,103,True
+1528573,1,MI New York,132,8,120,132,8,120,True
+1528573,2,Seattle Orcas,127,9,120,127,9,120,True
+1528574,1,Texas Super Kings,173,5,120,173,5,120,True
+1528574,2,Los Angeles Knight Riders,175,4,112,175,4,112,True
+1528575,1,San Francisco Unicorns,126,10,117,126,10,117,True
+1528575,2,Washington Freedom,129,5,109,129,5,109,True
+1528576,1,Los Angeles Knight Riders,165,6,120,165,6,120,True
+1528576,2,MI New York,168,4,119,168,4,119,True
+1528577,1,Seattle Orcas,121,9,120,121,9,120,True
+1528577,2,Texas Super Kings,112,9,120,112,9,120,True
+1528578,1,MI New York,104,10,120,104,10,120,True
+1528578,2,San Francisco Unicorns,105,5,101,105,5,101,True
+1528579,1,MI New York,143,9,120,143,9,120,True
+1528579,2,San Francisco Unicorns,146,1,94,146,1,94,True
+1528580,1,Los Angeles Knight Riders,192,8,120,192,8,120,True
+1528580,2,Washington Freedom,174,8,120,174,8,120,True
+1528581,1,MI New York,179,8,120,179,8,120,True
+1528581,2,Seattle Orcas,162,6,120,162,6,120,True
+1528582,1,Los Angeles Knight Riders,184,7,120,184,7,120,True
+1528582,2,San Francisco Unicorns,173,10,115,173,10,115,True
+1528583,1,Texas Super Kings,165,10,120,165,10,120,True
+1528583,2,Washington Freedom,166,7,118,166,7,118,True
+1528584,1,Seattle Orcas,190,7,120,190,7,120,True
+1528584,2,San Francisco Unicorns,194,4,114,194,4,114,True
+1528585,1,MI New York,187,8,120,187,8,120,True
+1528585,2,Washington Freedom,190,5,111,190,5,111,True
+1528586,1,Texas Super Kings,171,9,120,171,9,120,True
+1528586,2,Los Angeles Knight Riders,172,4,115,172,4,115,True

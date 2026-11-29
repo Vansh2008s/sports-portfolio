@@ -1,0 +1,39 @@
+match_id,scope,metric,expected,computed,difference,passed,scorecard_url
+1528557,Seattle Orcas,runs,220,220,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,wickets,2,2,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,legal_balls,120,120,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,wides,7,7,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,noballs,4,4,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,byes,4,4,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,legbyes,2,2,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,powerplay_runs,57,57,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,powerplay_wickets,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Seattle Orcas,powerplay_legal_balls,36,36,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,runs,221,221,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,wickets,4,4,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,legal_balls,111,111,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,wides,4,4,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,noballs,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,byes,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,legbyes,1,1,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,powerplay_runs,89,89,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,powerplay_wickets,1,1,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Texas Super Kings,powerplay_legal_balls,36,36,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,PWA Mulder,legal_balls,12,12,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,PWA Mulder,bowler_runs,31,31,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,PWA Mulder,bowler_wickets,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,AF Milne,legal_balls,24,24,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,AF Milne,bowler_runs,41,41,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,AF Milne,bowler_wickets,1,1,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,N Burger,legal_balls,24,24,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,N Burger,bowler_runs,27,27,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,N Burger,bowler_wickets,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Amshi de Silva,legal_balls,24,24,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Amshi de Silva,bowler_runs,35,35,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Amshi de Silva,bowler_wickets,1,1,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Mohammad Mohsin,legal_balls,24,24,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Mohammad Mohsin,bowler_runs,51,51,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Mohammad Mohsin,bowler_wickets,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Shubham Ranjane,legal_balls,12,12,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Shubham Ranjane,bowler_runs,29,29,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026
+1528557,Shubham Ranjane,bowler_wickets,0,0,0,True,https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026

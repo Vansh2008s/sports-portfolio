@@ -1,0 +1,5 @@
+game_id,play_id,quarter,clock,yards_to_go,yardline_100,decision,converted,passed,source
+2024_01_BAL_KC,1265,2,09:45,3,50,go,0,True,https://static.www.nfl.com/image/upload/v1725620489/gamecenter/7d3e8f84-1312-11ef-afd1-646009f18b2e.pdf
+2024_01_BAL_KC,3584,4,06:34,1,22,go,1,True,https://static.www.nfl.com/image/upload/v1725620489/gamecenter/7d3e8f84-1312-11ef-afd1-646009f18b2e.pdf
+2024_01_BAL_KC,3684,4,04:58,4,14,field_goal,0,True,https://static.www.nfl.com/image/upload/v1725620489/gamecenter/7d3e8f84-1312-11ef-afd1-646009f18b2e.pdf
+2023_01_DET_KC,386,1,09:27,2,83,go,1,True,https://www.detroitlions.com/news/recap-lions-at-chiefs-goff-montgomery-branch

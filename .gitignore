@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+data/sports/soccer-local/
+.tools/
+/downloads/

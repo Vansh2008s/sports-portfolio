@@ -1,0 +1,30 @@
+bowler,phase,innings_bowled,legal_balls,phase_team_legal_balls,workload_share_pct,bowler_runs,economy,bowler_wickets,wickets_per_24_balls,sample_note
+AF Milne,Death,7,66,244,27.04918033,117,10.63636364,4,1.45454545,24+ legal balls
+AF Milne,Middle,2,18,540,3.33333333,11,3.66666667,1,1.33333333,small sample (<24 legal balls)
+AF Milne,Powerplay,8,96,360,26.66666667,98,6.125,5,1.25,24+ legal balls
+AJ Hosein,Death,1,6,244,2.45901639,6,6.0,3,12.0,small sample (<24 legal balls)
+AJ Hosein,Middle,4,48,540,8.88888889,45,5.625,3,1.5,24+ legal balls
+AJ Hosein,Powerplay,4,36,360,10.0,56,9.33333333,1,0.66666667,24+ legal balls
+AR Lamba,Death,2,18,244,7.37704918,38,12.66666667,0,0.0,small sample (<24 legal balls)
+AR Lamba,Middle,7,90,540,16.66666667,81,5.4,7,1.86666667,24+ legal balls
+AR Lamba,Powerplay,6,48,360,13.33333333,64,8.0,0,0.0,24+ legal balls
+Amshi de Silva,Death,8,61,244,25.0,95,9.3442623,5,1.96721311,24+ legal balls
+Amshi de Silva,Middle,10,84,540,15.55555556,105,7.5,4,1.14285714,24+ legal balls
+Amshi de Silva,Powerplay,9,66,360,18.33333333,106,9.63636364,4,1.45454545,24+ legal balls
+D Ferreira,Middle,7,84,540,15.55555556,84,6.0,4,1.14285714,24+ legal balls
+D Ferreira,Powerplay,4,30,360,8.33333333,42,8.4,0,0.0,24+ legal balls
+D Forrester,Death,2,18,244,7.37704918,22,7.33333333,1,1.33333333,small sample (<24 legal balls)
+D Forrester,Middle,4,60,540,11.11111111,69,6.9,3,1.2,24+ legal balls
+GC Viljoen,Death,3,19,244,7.78688525,37,11.68421053,1,1.26315789,small sample (<24 legal balls)
+GC Viljoen,Middle,5,42,540,7.77777778,50,7.14285714,4,2.28571429,24+ legal balls
+GC Viljoen,Powerplay,4,30,360,8.33333333,68,13.6,1,0.8,24+ legal balls
+Milind Kumar,Death,1,5,244,2.04918033,10,12.0,0,0.0,small sample (<24 legal balls)
+Mohammad Mohsin,Death,1,6,244,2.45901639,11,11.0,0,0.0,small sample (<24 legal balls)
+Mohammad Mohsin,Middle,2,30,540,5.55555556,54,10.8,0,0.0,24+ legal balls
+N Burger,Death,1,6,244,2.45901639,8,8.0,0,0.0,small sample (<24 legal balls)
+N Burger,Middle,1,6,540,1.11111111,6,6.0,0,0.0,small sample (<24 legal balls)
+N Burger,Powerplay,2,24,360,6.66666667,26,6.5,1,1.0,24+ legal balls
+PWA Mulder,Death,5,39,244,15.98360656,78,12.0,2,1.23076923,24+ legal balls
+PWA Mulder,Middle,6,66,540,12.22222222,118,10.72727273,1,0.36363636,24+ legal balls
+PWA Mulder,Powerplay,3,30,360,8.33333333,48,9.6,1,0.8,24+ legal balls
+Shubham Ranjane,Middle,1,12,540,2.22222222,29,14.5,0,0.0,small sample (<24 legal balls)

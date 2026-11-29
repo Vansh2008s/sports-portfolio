@@ -1,0 +1,35 @@
+match_id,date,match_number,stage,team1,team2,decision
+1528557,2026-06-18,1,regular,Seattle Orcas,Texas Super Kings,included
+1528558,2026-06-19,2,regular,San Francisco Unicorns,Los Angeles Knight Riders,shortened allocation
+1528559,2026-06-19,3,regular,Washington Freedom,Seattle Orcas,included
+1528560,2026-06-20,4,regular,Texas Super Kings,San Francisco Unicorns,included
+1528561,2026-06-20,5,regular,Washington Freedom,MI New York,included
+1528562,2026-06-21,6,regular,Los Angeles Knight Riders,Seattle Orcas,included
+1528563,2026-06-21,7,regular,Texas Super Kings,MI New York,included
+1528564,2026-06-24,8,regular,Texas Super Kings,San Francisco Unicorns,included
+1528565,2026-06-25,9,regular,Seattle Orcas,Washington Freedom,included
+1528566,2026-06-26,10,regular,MI New York,Texas Super Kings,included
+1528567,2026-06-26,11,regular,Seattle Orcas,San Francisco Unicorns,included
+1528568,2026-06-27,12,regular,MI New York,Los Angeles Knight Riders,included
+1528569,2026-06-27,13,regular,Texas Super Kings,Washington Freedom,included
+1528570,2026-06-28,14,regular,Seattle Orcas,Los Angeles Knight Riders,included
+1528571,2026-06-28,15,regular,Washington Freedom,San Francisco Unicorns,included
+1528572,2026-07-01,16,regular,Los Angeles Knight Riders,Washington Freedom,included
+1528573,2026-07-02,17,regular,MI New York,Seattle Orcas,included
+1528574,2026-07-03,18,regular,Texas Super Kings,Los Angeles Knight Riders,included
+1528575,2026-07-04,19,regular,San Francisco Unicorns,Washington Freedom,included
+1528576,2026-07-04,20,regular,Los Angeles Knight Riders,MI New York,included
+1528577,2026-07-05,21,regular,Seattle Orcas,Texas Super Kings,included
+1528578,2026-07-05,22,regular,MI New York,San Francisco Unicorns,included
+1528579,2026-07-08,23,regular,MI New York,San Francisco Unicorns,included
+1528580,2026-07-09,24,regular,Los Angeles Knight Riders,Washington Freedom,included
+1528581,2026-07-10,25,regular,MI New York,Seattle Orcas,included
+1528582,2026-07-10,26,regular,Los Angeles Knight Riders,San Francisco Unicorns,included
+1528583,2026-07-11,27,regular,Texas Super Kings,Washington Freedom,included
+1528584,2026-07-11,28,regular,Seattle Orcas,San Francisco Unicorns,included
+1528585,2026-07-12,29,regular,MI New York,Washington Freedom,included
+1528586,2026-07-12,30,regular,Texas Super Kings,Los Angeles Knight Riders,included
+1528587,2026-07-15,,Qualifier,Los Angeles Knight Riders,San Francisco Unicorns,playoff
+1528588,2026-07-15,,Eliminator,MI New York,Washington Freedom,playoff
+1528589,2026-07-16,,Eliminator,Washington Freedom,San Francisco Unicorns,playoff
+1528590,2026-07-18,,Final,Los Angeles Knight Riders,Washington Freedom,playoff

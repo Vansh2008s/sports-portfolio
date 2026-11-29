@@ -1,0 +1,110 @@
+match_id,season,date,team1,team2,match_number,stage
+1381361,2023,2023-07-13,Texas Super Kings,Los Angeles Knight Riders,1,regular
+1381362,2023,2023-07-14,San Francisco Unicorns,MI New York,2,regular
+1381363,2023,2023-07-14,Washington Freedom,Seattle Orcas,3,regular
+1381364,2023,2023-07-15,Seattle Orcas,San Francisco Unicorns,4,regular
+1381365,2023,2023-07-16,Washington Freedom,Texas Super Kings,5,regular
+1381366,2023,2023-07-16,MI New York,Los Angeles Knight Riders,6,regular
+1381367,2023,2023-07-17,Texas Super Kings,MI New York,7,regular
+1381368,2023,2023-07-18,San Francisco Unicorns,Los Angeles Knight Riders,8,regular
+1381369,2023,2023-07-20,Los Angeles Knight Riders,Washington Freedom,9,regular
+1381370,2023,2023-07-21,Texas Super Kings,Seattle Orcas,10,regular
+1381371,2023,2023-07-22,Washington Freedom,San Francisco Unicorns,11,regular
+1381372,2023,2023-07-23,Seattle Orcas,Los Angeles Knight Riders,12,regular
+1381373,2023,2023-07-23,Washington Freedom,MI New York,13,regular
+1381374,2023,2023-07-24,San Francisco Unicorns,Texas Super Kings,14,regular
+1381375,2023,2023-07-25,MI New York,Seattle Orcas,15,regular
+1381376,2023,2023-07-27,MI New York,Washington Freedom,,Eliminator
+1381377,2023,2023-07-27,Texas Super Kings,Seattle Orcas,,Qualifier 1
+1381378,2023,2023-07-28,Texas Super Kings,MI New York,,Qualifier 2
+1381379,2023,2023-07-30,Seattle Orcas,MI New York,,Final
+1432726,2024,2024-07-05,Seattle Orcas,MI New York,1,regular
+1432727,2024,2024-07-05,Los Angeles Knight Riders,Texas Super Kings,2,regular
+1432728,2024,2024-07-06,MI New York,Washington Freedom,3,regular
+1432729,2024,2024-07-07,Los Angeles Knight Riders,San Francisco Unicorns,4,regular
+1432730,2024,2024-07-08,Texas Super Kings,Washington Freedom,5,regular
+1432731,2024,2024-07-09,Los Angeles Knight Riders,Seattle Orcas,6,regular
+1432732,2024,2024-07-10,San Francisco Unicorns,Texas Super Kings,7,regular
+1432733,2024,2024-07-11,Seattle Orcas,Washington Freedom,8,regular
+1432736,2024,2024-07-14,Los Angeles Knight Riders,Washington Freedom,11,regular
+1432737,2024,2024-07-14,Texas Super Kings,MI New York,12,regular
+1432738,2024,2024-07-15,San Francisco Unicorns,Seattle Orcas,13,regular
+1432739,2024,2024-07-16,Washington Freedom,MI New York,14,regular
+1432740,2024,2024-07-17,Seattle Orcas,Los Angeles Knight Riders,15,regular
+1432741,2024,2024-07-18,San Francisco Unicorns,MI New York,16,regular
+1432742,2024,2024-07-19,Washington Freedom,Texas Super Kings,17,regular
+1432743,2024,2024-07-20,Seattle Orcas,San Francisco Unicorns,18,regular
+1432744,2024,2024-07-21,Los Angeles Knight Riders,MI New York,19,regular
+1432745,2024,2024-07-22,Washington Freedom,San Francisco Unicorns,20,regular
+1432746,2024,2024-07-23,Texas Super Kings,Seattle Orcas,21,regular
+1432747,2024,2024-07-24,MI New York,Texas Super Kings,,Eliminator
+1432748,2024,2024-07-25,San Francisco Unicorns,Washington Freedom,,Qualifier
+1432749,2024,2024-07-26,San Francisco Unicorns,Texas Super Kings,,Challenger
+1432750,2024,2024-07-28,Washington Freedom,San Francisco Unicorns,,Final
+1481992,2025,2025-06-12,San Francisco Unicorns,Washington Freedom,1,regular
+1481993,2025,2025-06-13,Texas Super Kings,MI New York,2,regular
+1481994,2025,2025-06-14,San Francisco Unicorns,Los Angeles Knight Riders,3,regular
+1481995,2025,2025-06-14,Seattle Orcas,Washington Freedom,4,regular
+1481996,2025,2025-06-15,Texas Super Kings,Los Angeles Knight Riders,5,regular
+1481997,2025,2025-06-15,MI New York,San Francisco Unicorns,6,regular
+1481998,2025,2025-06-16,Texas Super Kings,Seattle Orcas,7,regular
+1481999,2025,2025-06-17,Washington Freedom,Los Angeles Knight Riders,8,regular
+1482000,2025,2025-06-18,Seattle Orcas,MI New York,9,regular
+1482001,2025,2025-06-20,Texas Super Kings,San Francisco Unicorns,10,regular
+1482002,2025,2025-06-21,MI New York,Washington Freedom,11,regular
+1482003,2025,2025-06-22,Seattle Orcas,Los Angeles Knight Riders,12,regular
+1482004,2025,2025-06-22,Texas Super Kings,Washington Freedom,13,regular
+1482005,2025,2025-06-23,San Francisco Unicorns,MI New York,14,regular
+1482006,2025,2025-06-24,Texas Super Kings,Los Angeles Knight Riders,15,regular
+1482007,2025,2025-06-25,San Francisco Unicorns,Seattle Orcas,16,regular
+1482008,2025,2025-06-26,Los Angeles Knight Riders,Washington Freedom,17,regular
+1482009,2025,2025-06-27,MI New York,Seattle Orcas,18,regular
+1482010,2025,2025-06-28,Washington Freedom,San Francisco Unicorns,19,regular
+1482011,2025,2025-06-28,Los Angeles Knight Riders,Seattle Orcas,20,regular
+1482012,2025,2025-06-29,Texas Super Kings,MI New York,21,regular
+1482013,2025,2025-07-01,San Francisco Unicorns,Seattle Orcas,22,regular
+1482014,2025,2025-07-02,Texas Super Kings,Washington Freedom,23,regular
+1482015,2025,2025-07-03,Los Angeles Knight Riders,MI New York,24,regular
+1482016,2025,2025-07-04,San Francisco Unicorns,Texas Super Kings,25,regular
+1482017,2025,2025-07-04,Seattle Orcas,Washington Freedom,26,regular
+1482018,2025,2025-07-05,MI New York,Los Angeles Knight Riders,27,regular
+1482019,2025,2025-07-05,Texas Super Kings,Seattle Orcas,28,regular
+1482020,2025,2025-07-06,MI New York,Washington Freedom,29,regular
+1482021,2025,2025-07-06,Los Angeles Knight Riders,San Francisco Unicorns,30,regular
+1482023,2025,2025-07-09,San Francisco Unicorns,MI New York,,Eliminator
+1482024,2025,2025-07-11,Texas Super Kings,MI New York,,Qualifier 2
+1482025,2025,2025-07-13,MI New York,Washington Freedom,,Final
+1528557,2026,2026-06-18,Seattle Orcas,Texas Super Kings,1,regular
+1528558,2026,2026-06-19,San Francisco Unicorns,Los Angeles Knight Riders,2,regular
+1528559,2026,2026-06-19,Washington Freedom,Seattle Orcas,3,regular
+1528560,2026,2026-06-20,Texas Super Kings,San Francisco Unicorns,4,regular
+1528561,2026,2026-06-20,Washington Freedom,MI New York,5,regular
+1528562,2026,2026-06-21,Los Angeles Knight Riders,Seattle Orcas,6,regular
+1528563,2026,2026-06-21,Texas Super Kings,MI New York,7,regular
+1528564,2026,2026-06-24,Texas Super Kings,San Francisco Unicorns,8,regular
+1528565,2026,2026-06-25,Seattle Orcas,Washington Freedom,9,regular
+1528566,2026,2026-06-26,MI New York,Texas Super Kings,10,regular
+1528567,2026,2026-06-26,Seattle Orcas,San Francisco Unicorns,11,regular
+1528568,2026,2026-06-27,MI New York,Los Angeles Knight Riders,12,regular
+1528569,2026,2026-06-27,Texas Super Kings,Washington Freedom,13,regular
+1528570,2026,2026-06-28,Seattle Orcas,Los Angeles Knight Riders,14,regular
+1528571,2026,2026-06-28,Washington Freedom,San Francisco Unicorns,15,regular
+1528572,2026,2026-07-01,Los Angeles Knight Riders,Washington Freedom,16,regular
+1528573,2026,2026-07-02,MI New York,Seattle Orcas,17,regular
+1528574,2026,2026-07-03,Texas Super Kings,Los Angeles Knight Riders,18,regular
+1528575,2026,2026-07-04,San Francisco Unicorns,Washington Freedom,19,regular
+1528576,2026,2026-07-04,Los Angeles Knight Riders,MI New York,20,regular
+1528577,2026,2026-07-05,Seattle Orcas,Texas Super Kings,21,regular
+1528578,2026,2026-07-05,MI New York,San Francisco Unicorns,22,regular
+1528579,2026,2026-07-08,MI New York,San Francisco Unicorns,23,regular
+1528580,2026,2026-07-09,Los Angeles Knight Riders,Washington Freedom,24,regular
+1528581,2026,2026-07-10,MI New York,Seattle Orcas,25,regular
+1528582,2026,2026-07-10,Los Angeles Knight Riders,San Francisco Unicorns,26,regular
+1528583,2026,2026-07-11,Texas Super Kings,Washington Freedom,27,regular
+1528584,2026,2026-07-11,Seattle Orcas,San Francisco Unicorns,28,regular
+1528585,2026,2026-07-12,MI New York,Washington Freedom,29,regular
+1528586,2026,2026-07-12,Texas Super Kings,Los Angeles Knight Riders,30,regular
+1528587,2026,2026-07-15,Los Angeles Knight Riders,San Francisco Unicorns,,Qualifier
+1528588,2026,2026-07-15,MI New York,Washington Freedom,,Eliminator
+1528589,2026,2026-07-16,Washington Freedom,San Francisco Unicorns,,Eliminator
+1528590,2026,2026-07-18,Los Angeles Knight Riders,Washington Freedom,,Final

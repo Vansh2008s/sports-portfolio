@@ -1,0 +1,7 @@
+side,phase,runs,wickets,innings_reached,legal_balls,runs_per_over,wickets_per_innings_reached,tsk_minus_benchmark_rpo
+Texas Super Kings,Powerplay,524,17,10,360,8.73333333,1.7,0.18819444
+Rest of league (excludes TSK),Powerplay,2461,84,48,1728,8.54513889,1.75,0.18819444
+Texas Super Kings,Middle,632,30,10,540,7.02222222,3.0,-1.10509259
+Rest of league (excludes TSK),Middle,3511,128,48,2592,8.12731481,2.66666667,-1.10509259
+Texas Super Kings,Death,474,25,10,281,10.12099644,2.5,0.26201106
+Rest of league (excludes TSK),Death,1911,116,48,1163,9.85898538,2.41666667,0.26201106

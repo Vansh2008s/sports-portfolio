@@ -1,0 +1,79 @@
+{
+  "archive_sha256": "0e54cad247f1f26e7ee803f6e69ce6100166e66022f3ac5818e227855502db0b",
+  "retrieval_date": "2026-11-28",
+  "seasons_available": {
+    "2023": 19,
+    "2024": 23,
+    "2025": 33,
+    "2026": 34
+  },
+  "season": "2026",
+  "expected_matches": 34,
+  "available_matches": 34,
+  "expected_regular_matches": 30,
+  "available_regular_matches": 30,
+  "eligible_matches": 29,
+  "eligible_innings": 58,
+  "excluded": [
+    {
+      "match_id": "1528558",
+      "date": "2026-06-19",
+      "match_number": 2,
+      "stage": "regular",
+      "team1": "San Francisco Unicorns",
+      "team2": "Los Angeles Knight Riders",
+      "decision": "shortened allocation"
+    },
+    {
+      "match_id": "1528587",
+      "date": "2026-07-15",
+      "match_number": "",
+      "stage": "Qualifier",
+      "team1": "Los Angeles Knight Riders",
+      "team2": "San Francisco Unicorns",
+      "decision": "playoff"
+    },
+    {
+      "match_id": "1528588",
+      "date": "2026-07-15",
+      "match_number": "",
+      "stage": "Eliminator",
+      "team1": "MI New York",
+      "team2": "Washington Freedom",
+      "decision": "playoff"
+    },
+    {
+      "match_id": "1528589",
+      "date": "2026-07-16",
+      "match_number": "",
+      "stage": "Eliminator",
+      "team1": "Washington Freedom",
+      "team2": "San Francisco Unicorns",
+      "decision": "playoff"
+    },
+    {
+      "match_id": "1528590",
+      "date": "2026-07-18",
+      "match_number": "",
+      "stage": "Final",
+      "team1": "Los Angeles Knight Riders",
+      "team2": "Washington Freedom",
+      "decision": "playoff"
+    }
+  ],
+  "scorecard_checks_passed": 38,
+  "reconciled_innings": 58,
+  "super_overs_excluded": 0,
+  "innings_penalty_awards": 0,
+  "delivery_penalty_runs": 0,
+  "dismissals": {
+    "caught": 267,
+    "caught and bowled": 11,
+    "lbw": 24,
+    "bowled": 73,
+    "run out": 20,
+    "hit wicket": 1,
+    "stumped": 4
+  },
+  "miscounted_overs": []
+}

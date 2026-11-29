@@ -1,0 +1,438 @@
+{
+  "retrieved": "2026-11-28",
+  "files": {
+    "data/sports/cricket/ipl_json.zip": {
+      "url": "https://cricsheet.org/downloads/ipl_json.zip",
+      "source_sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495",
+      "stored_sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495",
+      "redistribute": true
+    },
+    "data/sports/nfl/play_by_play_2023.csv.gz": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.csv.gz",
+      "source_sha256": "05c0db35e6e7276f11b4e8495dac0c4a08a1dbc1890b4ce3b840761e3ce7f553",
+      "stored_sha256": "05c0db35e6e7276f11b4e8495dac0c4a08a1dbc1890b4ce3b840761e3ce7f553",
+      "redistribute": true
+    },
+    "data/sports/nfl/play_by_play_2024.csv.gz": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.csv.gz",
+      "source_sha256": "323fe04d88243977fafb83749d797cf5aa742cd4056e24b1de9d3215db286b13",
+      "stored_sha256": "323fe04d88243977fafb83749d797cf5aa742cd4056e24b1de9d3215db286b13",
+      "redistribute": true
+    },
+    "data/sports/nfl/LICENSE.md": {
+      "url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md",
+      "source_sha256": "2a82ac9bbc3e3ee066908381e8d373896db5a6025d083fbd59692fe9ccfb9111",
+      "stored_sha256": "2a82ac9bbc3e3ee066908381e8d373896db5a6025d083fbd59692fe9ccfb9111",
+      "redistribute": true
+    },
+    "data/sports/nfl/dictionary.csv": {
+      "url": "https://raw.githubusercontent.com/nflverse/nflreadr/main/data-raw/dictionary_pbp.csv",
+      "source_sha256": "137f3c1ae4794e2a1a4bc55ac543d807d36c6c3c24c8088e0489dd7a5c156f33",
+      "stored_sha256": "137f3c1ae4794e2a1a4bc55ac543d807d36c6c3c24c8088e0489dd7a5c156f33",
+      "redistribute": true
+    },
+    "data/sports/soccer-local/matches.json": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/72/107.json",
+      "source_sha256": "55af7b1e0ba323e8b277467673856cf1549417159d677ba11718814bfa19f9b9",
+      "stored_sha256": "55af7b1e0ba323e8b277467673856cf1549417159d677ba11718814bfa19f9b9",
+      "redistribute": false
+    },
+    "data/sports/StatsBomb-LICENSE.pdf": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/LICENSE.pdf",
+      "source_sha256": "a5462e69aeb71a39268b760b110c5c2190a2e0cee3015ba976f66bd71f6c2bb4",
+      "stored_sha256": "a5462e69aeb71a39268b760b110c5c2190a2e0cee3015ba976f66bd71f6c2bb4",
+      "redistribute": true
+    },
+    "site/assets/statsbomb.png": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/img/SB%20-%20Icon%20Lockup%20-%20Colour%20positive.png",
+      "source_sha256": "8ba5480785f0dc4be2342ec47c70509483eb79287f85f92be1dfba36fc2872a7",
+      "stored_sha256": "8ba5480785f0dc4be2342ec47c70509483eb79287f85f92be1dfba36fc2872a7",
+      "redistribute": true
+    },
+    "data/sports/soccer-local/events/3893834.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893834.json",
+      "source_sha256": "1d4dafa5dfb04a0be8e636266f60260f368c65d4cf84429388a75fddb42858ef",
+      "stored_sha256": "d25eb6b5d3467ce4455114e27e766fbed016c608921561fbcf7d4cbcf02e5f8a",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893795.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893795.json",
+      "source_sha256": "691cbb1ed8dec8b4b9d87b42d79cb4be4af9381bd6267fb7a33368a89c84e1c8",
+      "stored_sha256": "e5158764d38e1e8e3d2e8a4f5e19fd64262ca2a0b4f285425a068db4d972d5cc",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893825.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893825.json",
+      "source_sha256": "13e8887c8da6b922783ac1bfef50f75ec956edbe7617e7ae30c2fcd8f6f19702",
+      "stored_sha256": "aeec86350770d27ca4325b32185041ab6766b95b3147c1034d80f6755cec7a23",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893798.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893798.json",
+      "source_sha256": "9ba1a592bec4930fe4822db4e6c3ede606941fff07f99a901ed566c48b3acab2",
+      "stored_sha256": "539056439d3829fb75c88b4fb65b20ec5099b346e6cdf1864e27cdd21c0cb176",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893808.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893808.json",
+      "source_sha256": "0df29c7963182ad158edc844aa4a797e316dc1dbd705456a53948dde7e4a7596",
+      "stored_sha256": "e858e1795ac6b05e6a946f5f6e19312e1d4b9f43eea0ecb519162078d67ac554",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893832.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893832.json",
+      "source_sha256": "2483ad130cb2f2b3882e48be777fa67c105afbaf7679d554cf7dfad1c5ad1f9e",
+      "stored_sha256": "331388e790df2dfe21e2a2accc7b4e0c2bd40242c762e6b0ac1678615fbf6022",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893829.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893829.json",
+      "source_sha256": "4ac8cf51cd0a4613754cc10c97a2c7b13f988767cf06356fa2fe314ed6b5c2c2",
+      "stored_sha256": "d1f0b4b25bbe5647d31b00b9a497c89effd2b86add437fe502e413ed17de2e54",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893805.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893805.json",
+      "source_sha256": "6a01a09fb4f4369259d4ddc6d575e4196514eaf3fe064500faeeb290b6f1d78e",
+      "stored_sha256": "6685600fb10b491a8c0ef83ae30dde01d92e1b754e6bfbc76036bf6d023d3f86",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901734.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901734.json",
+      "source_sha256": "8232cdd3de36ed72a68f6d2a8cbecba3538d5b097538a7464d3640cca5be443b",
+      "stored_sha256": "e9a2371289956efa2e3b228cfca97e618e9df1aa76ee8f79bff71d94e4331657",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893802.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893802.json",
+      "source_sha256": "cbc8d1848fbf2555feece8e55dd3512fe577402400a23a51bc057e70d419ba3d",
+      "stored_sha256": "b2e6c54105f5a664b660dcd17ca6e201df2e461b8e259c9496266b5f254e8545",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893818.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893818.json",
+      "source_sha256": "5b40b1f7844959aaa689f03aefd2648382fe0026d4459d45607e87d952d14cfd",
+      "stored_sha256": "6b1dfcd133c746ed400eb36b35ba6ec7d6b8bd2d28d4e31aebb85877a5a24073",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893824.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893824.json",
+      "source_sha256": "518b893c54984d9e3a34b01a02d367d2e195d8a3f1a670bd5ccac39c6c6e0b31",
+      "stored_sha256": "dcfaf35d57fb53e661da098c6cae3aa23354594e39a495dbf66468a87a6d39ad",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893799.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893799.json",
+      "source_sha256": "27b83b6319a47f151335a28872d8d1bedffaabe0d4d16eb2492df2fb23bba488",
+      "stored_sha256": "f68bc48e0c229eb424ce86bedfdf3cf2c90e213c0f2a50944c4475f42752794c",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893819.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893819.json",
+      "source_sha256": "6a5753f3c4b00b185ca9cbc8db6b6f5e6ff5e14c4f06e6530796ac398c96e614",
+      "stored_sha256": "5ac7861cf78d9249de8b6c851e7675077675163ca666e7df299b9997069bb263",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893815.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893815.json",
+      "source_sha256": "055f8744846d1524f4c1d9e15205b22de3309d7f0637640ff26ff298b0cfe3ab",
+      "stored_sha256": "119ec916c374b463306fef46bdbc833f9ab56b99d963226d8a1b7ccc88f99255",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893800.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893800.json",
+      "source_sha256": "bcc99d1d2cf2c8680969fbf4dd1fe62f5a8973ede904a411fb2f110850754d64",
+      "stored_sha256": "898f2871a272543db75619e2ce0002ee39e4e13031d9c852a2e2cdcefd50f656",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893827.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893827.json",
+      "source_sha256": "034b29cae15a3ebcbbf67c9c2836a07b641b62ca3ce82d3348a0b81d4969ff77",
+      "stored_sha256": "2fa9efa3924190babcd206959b7121fdae2c1ff094c7d61faa2aadd7d4e34498",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893816.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893816.json",
+      "source_sha256": "877c990cf6cd44bae292336101b6edc5eda31e8b55cbc47635de2cb00fff77c8",
+      "stored_sha256": "3548fe7c7c544b8f95006514b31c66f4c7423cee62cfdd6a63e6c66ba6fd72d0",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893830.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893830.json",
+      "source_sha256": "d52a7b6374fd503439155517aa4b833d588eaaa78416cb5c23570eacccb05f45",
+      "stored_sha256": "aaeafd9cf4ab9d4822d4bd67193ec458798d506607872404675fe504566c0ed1",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893833.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893833.json",
+      "source_sha256": "7ae88ec8d4e5e4a410b4a95d53a5c744d90bf98377e888a3cf92dc2b1fe7667d",
+      "stored_sha256": "aaf71067494589ce45f6903bfd13a9fbca1e8a0034387761ed0ad967da84cf32",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893793.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893793.json",
+      "source_sha256": "cad53a269d4af50422c53c82ba842fe57ee6c8a58026bc599cca2a702a7093ad",
+      "stored_sha256": "9dd1ddd5024c4ad30552faa3e21f39bb7fb4d4523540d4c9ffce11693973c14d",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893823.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893823.json",
+      "source_sha256": "2b1bc3beff0be0e5a45674d60303fe2c2f6bd2646b22e3d31e30ff830e3a6085",
+      "stored_sha256": "4bcc657c7426ddf3a50e7086fddb1f8bfa472f43ac79d3581ca33de077b18885",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893826.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893826.json",
+      "source_sha256": "a61d711068b0dd8f3f56a01032fd0802c60f61d5f1eb57bb8c7b9eeaf1cf70da",
+      "stored_sha256": "61a1059a7f77fc357e4e55ba2eddb4d85d714d568a7bd2a01ada569cce43115a",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3902968.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3902968.json",
+      "source_sha256": "605c25e4ce31d2d48b58be824b213d55e15e41f3a58c08e37866f58f33a9f123",
+      "stored_sha256": "121203d6d5f9a6704d1bc85cf93e6f57f1a012e125b2f53c17a98d7bc4d99c91",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901736.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901736.json",
+      "source_sha256": "32d1680dc7a20cd28dd438a678eec0e43eba6d441f791113c38b244a80c60ed8",
+      "stored_sha256": "437d154f2277b4c1adcba02d84c795b9a5cbef2b2b90bd06075209e8b5768bf1",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901833.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901833.json",
+      "source_sha256": "eb4f0ebac3662d2dc4ea386009f1fac4b597c2089142351a7cf055644fdb522d",
+      "stored_sha256": "08a66ee129685c0e5ae748394c28d231b3fa356d4633b410c8362458fcaab983",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893796.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893796.json",
+      "source_sha256": "136dcafbb168ec1e9631c5654858a6662735e5e73ab24e26dcf14fa13960d323",
+      "stored_sha256": "d2562507e3b4e84261dcedb55335742c0b77b54b844f2464a6ca5429961f99b8",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893790.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893790.json",
+      "source_sha256": "075bceb7555dd820434a564d258cca098f183e35005fa29983865a5f704082bc",
+      "stored_sha256": "49a82b73e418b910e80be5952dc2e204facbf73b7d98b7dabeded5a2d4c3d597",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893813.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893813.json",
+      "source_sha256": "8a668450510eab7f79ffb92609e8cc483d946700334861f97c39a091a5b66cce",
+      "stored_sha256": "dd75997b22c01f83652a98730e5314e4288b074e13d9329d0f0c240280900091",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893791.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893791.json",
+      "source_sha256": "5f01634c1a50348a9ea2d3eed7e6ea03ffce8dca33a84afae95ed99a06aa2834",
+      "stored_sha256": "0cd5beac9827abe1ec67709aeee9f70b6718be72e6b1021a6ec5a213a1584ac2",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893804.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893804.json",
+      "source_sha256": "9f94d13d4807f4c7fb4219175f65d6181111d6343896a5da5c53451c5b41c3e4",
+      "stored_sha256": "fbe3861a120dc7714948012cb99446131554084bdae64ed5c1e538aea888c4fe",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893831.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893831.json",
+      "source_sha256": "e5682f8a6c92805bc5cefa33236b52bf02a32a3cd7b8d98c097d90af069a3dab",
+      "stored_sha256": "ff2791457597fb709989eb02bc9c580c6a3edf4ca66453512ab1c8ef69631295",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901733.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901733.json",
+      "source_sha256": "0815f375ad27b178217196d1b18e4a338485a8e95889a77be881c2f36b02d878",
+      "stored_sha256": "d53df3fd503f3e93033a9608f33970e0b77cd4edbe89cd5afa9f2c433d3bc22c",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3906390.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3906390.json",
+      "source_sha256": "42ed44eb66f79f214bbeaa8bfba57ede42f5544a05c101bf844ced440999281a",
+      "stored_sha256": "f377da9c72cda2f0139a7f6eb2918864471b3ceab875bcbed2645cc5291e64ae",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893820.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893820.json",
+      "source_sha256": "73b0c27f6b2c763fcb7b4316a94ba578d4231800b9eb1f143c592cf1ca351c29",
+      "stored_sha256": "7435f233b2608e77e543892402cbb5289f26c2f467fbfe2e34b080a72c26f346",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893787.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893787.json",
+      "source_sha256": "ea1ddf4d1aff1f7f5ede0af972b165ebcfee5473833c8359d96a79d4d7735f36",
+      "stored_sha256": "22df0fabb440ba7498933d1522d938082ebdc89438ca1e543bbccecd20365d5e",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3904629.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3904629.json",
+      "source_sha256": "67feebf407c377999153b4b195f705d4effccc1a68eaa566af4c358c8f5426ce",
+      "stored_sha256": "63fb4bcde28be7f2572abf5a106e0ce62cf98ba84fd30a3428e394139945d278",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893810.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893810.json",
+      "source_sha256": "98844e67faf3f570d6f884c449b1c644b3ed744f49a3032b04328dc8b242f5c7",
+      "stored_sha256": "d4aeda6f74c3774f75cb7574310878ceb0c9baa662e1767d5991423937cbed79",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893817.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893817.json",
+      "source_sha256": "7fd33ffe2d5ad3a41467780fb389fed0bdd1b2e436f5e769eebe08dfba19a9a1",
+      "stored_sha256": "c66563f9e498cee4d2b23aa7bda8e79995fdf73b5750f18f47b8c5e958f86d36",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3906389.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3906389.json",
+      "source_sha256": "30768852f7f9924dae61780e432c05cf673f576055c4e87340ae206687b5daa2",
+      "stored_sha256": "e23dbe0ecad7b22acdc9eb8194abfbf62f06449327eeca878ce875351d57d998",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3904628.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3904628.json",
+      "source_sha256": "69be1318c3a57f2d788d1940b49c1d3adf3e551646d85e46c0a033e07a8381ca",
+      "stored_sha256": "b35dc65994a352e9b52bec78ad3f13ba2c41b541692657cb26a0fdf4e9e0976e",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893821.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893821.json",
+      "source_sha256": "69794eda779e48101ba46c27ac5b1b810f0961c06698cff251ff3ae7afc1d712",
+      "stored_sha256": "d57045eb1bf30fbc20f210712d32fcee3f916c0e98251b5a140782fe584f3771",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893806.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893806.json",
+      "source_sha256": "4142e3ab41601f20734d7dc3e8c74f92a6a38498ccdf53e0a411fcb74db951ee",
+      "stored_sha256": "ed009efc142537662123c4850b42b8814ba1eab4e3092a9a034e2363b92a9308",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893801.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893801.json",
+      "source_sha256": "5970a310da617dff714abc94a7ebabb6e35d1bb2c53ecbfba9d86e49ee7bbdc4",
+      "stored_sha256": "4e0b4e0118d7c25371183422c0264ecd35b28a318333b6e963d71c265c3d8739",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893797.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893797.json",
+      "source_sha256": "e25a3ae4b9f53945fece957c77846bdae4c2369605d20758b55a95a9ed7c858e",
+      "stored_sha256": "5b46e4fce23465f4f6208d6ba1a6c7b67c6784b67f286f905b52e689ec243484",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893814.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893814.json",
+      "source_sha256": "f6cc0e92e314b960c6c8579251f260f3ca55e1701c670a73c37034c5d9c1a1a4",
+      "stored_sha256": "15cdd85d30de0a048d7c23c5502ca0e71b50eaf16dd5865614b86399058edb2a",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3902967.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3902967.json",
+      "source_sha256": "f0c6124e775c6161d8857fa948a9545caf0d06c66e48e4ae77625b0803db824b",
+      "stored_sha256": "d761e133626f1b83c95d710c773cac1f9ad4f7913447ab2b3d81b529a9f395e7",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901832.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901832.json",
+      "source_sha256": "256b89a55572f23012c7afe15ff41a9c0b69d72c4b0825c8648b31c99357e1cf",
+      "stored_sha256": "445c852172e9d41f8f3ff2c416d82118ebf9d853769258d772222125ca521cac",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901797.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901797.json",
+      "source_sha256": "1b2b85223d09e1eebe81020dc2ed5c8d1431d244f5c2ec721889c0f269142f56",
+      "stored_sha256": "4dd276796ee7a0bc8cf1bcbaf251178733ae4c3c0f1cb5ba9777e59a61d483e3",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3902240.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3902240.json",
+      "source_sha256": "5accdcecad40b447ffa5f4ac24154fcdf33b89a93c84a74b5f56541c45a2306f",
+      "stored_sha256": "756dfb9655712c0fa5da383cd91e0bddf18dfd2dbac5b071437a22232f3a7414",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893822.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893822.json",
+      "source_sha256": "24c812c5ce88a2657e775c08396a57915a25012e19af0d8547e9c5f812a7e1f6",
+      "stored_sha256": "65b4fa2ce37d021530006073833002e9e65a232b5cf3f8fdff01a193fb01938c",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893811.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893811.json",
+      "source_sha256": "f3020c7cfd769cdb00c0af056b00680f942160bc53de9f125702e309fa859f33",
+      "stored_sha256": "c5e25b4df34884c7b774c3e8471daa3a78bab073177ca317c960fa2aeebe8934",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3902239.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3902239.json",
+      "source_sha256": "2157591f4a612336338dc341324bfc72b4b48ba646321bf5813e3c6ae2e91a34",
+      "stored_sha256": "ae5aaeab8cb8472e64026216b4ae4751b502256b56e45733af3a82aeeddbd895",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901735.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901735.json",
+      "source_sha256": "0fdbd6e74b69be62c5791c87a56763e5d8fde3545a4749279c2fd45b2d9cd61e",
+      "stored_sha256": "9e2cfae8fcd8762e6955d080a4eb7a37b1d0433af317c152a1daa0653f350ff7",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3901796.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3901796.json",
+      "source_sha256": "940efe61f70044ed84d2bfd2152dc4883b72f2182c4908f1b1e383da69eff078",
+      "stored_sha256": "7f7ec81e105c698860a6eaa8b68ad301bb37a23d45ce63e698529349fe9e31f0",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893807.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893807.json",
+      "source_sha256": "3144ddff09a25dfe0986cd8fdfc404752cae2f508f683692c37431a9a50c6994",
+      "stored_sha256": "2a9e4c72a1bb13d0ace66135c39d2285f3dd521fe8c17adede2d3e2741080daf",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893809.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893809.json",
+      "source_sha256": "6991d417744238903f877eb405cae7691939b6053fb5bd47a9af0ce35e63b170",
+      "stored_sha256": "49db0cb8cb4ec9237101396d8fdc3f1c2f6b35195288a20cc564a5cc28f0fda1",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893812.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893812.json",
+      "source_sha256": "13185cfe9589b9552ede74da3cc406de4c7b8c9996d1ea89b309f90d8fbe84e9",
+      "stored_sha256": "5855d00a003172eb0820d6312d75105306fd4bd6a691d524e5533f1831889817",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893794.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893794.json",
+      "source_sha256": "2f7ca6fb91b8de41dd928c01aef1c6e2919aa1de0e11a613c31c399c0f242ecc",
+      "stored_sha256": "a39dbc4b8ee8389fc042d93e78bdabedab4a18c7f2590b223ddd3b42127a4330",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893788.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893788.json",
+      "source_sha256": "c674346c39ed85dedfd577925177df2761bd58c4f94b44ea11aed304802e59e2",
+      "stored_sha256": "de96dac5dfee609d1e332b26c677f3927172c4cc8c159ee0c895fa45df4baeae",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893789.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893789.json",
+      "source_sha256": "e9b6bcc8ab07aa2a54daf553a99530311cfcbfb4ba77a9b92d3e724f6ed6476d",
+      "stored_sha256": "ff7d3a08dc7ab49183e74040a399a66bbbf40aac989fc0c69121d87e5e63d25b",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893792.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893792.json",
+      "source_sha256": "038e96c31d3ba47c9834c1a2063e3be12e7b3d5659d8d591b1fb2a785387d536",
+      "stored_sha256": "0a21bbccf4f14ffec5f76e6a274f1eedaff612a0d98962a43193152f9a54b913",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893828.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893828.json",
+      "source_sha256": "91730a164ff67cd196d375cc419aed3faa7b76532e4c54b5b4e49cddc9a37679",
+      "stored_sha256": "392b0b53889fd8da21159552c189415923af36b0f491d00b82358cb49b44fc4c",
+      "redistribute": false
+    },
+    "data/sports/soccer-local/events/3893803.json.gz": {
+      "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3893803.json",
+      "source_sha256": "593f8e5c822fc44739b8ba3eb2b8ea48d82cda7251b60eb375340e8640d804f4",
+      "stored_sha256": "dc63b46a5cdea46e2fc4fa4fba7f659b259aa09c06d65d5c412bd15b98b2b5c4",
+      "redistribute": false
+    }
+  },
+  "statsbomb_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb"
+}

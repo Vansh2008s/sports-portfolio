@@ -1,0 +1,78 @@
+{
+  "competition": "IPL",
+  "train_seasons": [
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "holdout_season": "2025",
+  "training_matches": 215,
+  "holdout_matches": 68,
+  "holdout_snapshots": 1270,
+  "model_brier": 0.148177143364719,
+  "baseline_brier": 0.2504772054846817,
+  "model_log_loss": 0.4597689049833299,
+  "baseline_log_loss": 0.6941017880296767,
+  "baseline_probability": 0.4883720930232558,
+  "coefficients": [
+    3.1192112199753512,
+    -3.1145741474065103,
+    1.2299592907657673,
+    -2.499941775051885
+  ],
+  "ridge": 1.0,
+  "iterations": 6,
+  "calibration": [
+    {
+      "low": 0,
+      "high": 0.2,
+      "snapshots": 232,
+      "matches": 27,
+      "mean_probability": 0.10751544376908927,
+      "observed_win_fraction": 0.08189655172413793
+    },
+    {
+      "low": 0.2,
+      "high": 0.4,
+      "snapshots": 327,
+      "matches": 45,
+      "mean_probability": 0.30240202798000526,
+      "observed_win_fraction": 0.2415902140672783
+    },
+    {
+      "low": 0.4,
+      "high": 0.6000000000000001,
+      "snapshots": 270,
+      "matches": 48,
+      "mean_probability": 0.5014579776786093,
+      "observed_win_fraction": 0.5111111111111111
+    },
+    {
+      "low": 0.6,
+      "high": 0.8,
+      "snapshots": 263,
+      "matches": 40,
+      "mean_probability": 0.7033965672106417,
+      "observed_win_fraction": 0.8403041825095057
+    },
+    {
+      "low": 0.8,
+      "high": 1.0,
+      "snapshots": 178,
+      "matches": 27,
+      "mean_probability": 0.868260160281997,
+      "observed_win_fraction": 0.9382022471910112
+    }
+  ],
+  "archive_season_counts": {
+    "2022": 74,
+    "2023": 74,
+    "2024": 71,
+    "2025": 74
+  },
+  "excluded": {
+    "shortened or revised target": 5,
+    "no completed ordinary result": 4,
+    "tie (including super-over resolution)": 1
+  }
+}

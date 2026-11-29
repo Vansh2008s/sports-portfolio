@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-labelledby="title desc">
+<title id="title">Italy Women&#x27;s: open-play and set-piece shot creation</title><desc id="desc">Full-pitch shot locations, attacking to the right. Circle size reflects StatsBomb xG; dark outlines mark goals. Open-play and non-penalty set-piece passages shown separately. Penalties and Other are reported separately in the results table.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="960" height="580" fill="#fff"/>
+<text x="28" y="30" font-size="30" fill="#142c3c" font-weight="700" text-anchor="start">Italy</text>
+<text x="28" y="61" font-size="20" fill="#4c6270" font-weight="400" text-anchor="start">3 matches · 270 nominal minutes</text>
+<text x="28" y="90" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Attack right · larger circle = higher xG</text>
+<text x="28" y="134" font-size="22" fill="#08766c" font-weight="700" text-anchor="start">Open play · 19 shots</text>
+<rect x="28" y="154" width="428" height="285.3333333333333" rx="3" fill="#f2f8f5"/>
+<line x1="28.0" y1="154.0" x2="456.0" y2="154.0" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="28.0" y1="439.3333333333333" x2="456.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="28.0" y1="154.0" x2="28.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="456.0" y1="154.0" x2="456.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="242.0" y1="154.0" x2="242.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="391.8" y1="218.2" x2="456.0" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="391.8" y1="375.1333333333333" x2="456.0" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="391.8" y1="218.2" x2="391.8" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="28.0" y1="218.2" x2="92.2" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="28.0" y1="375.1333333333333" x2="92.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="92.2" y1="218.2" x2="92.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="261.0" x2="456.0" y2="261.0" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="332.3333333333333" x2="456.0" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="261.0" x2="434.59999999999997" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<circle cx="242.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#93b5a9"/>
+<text x="456" y="150" font-size="15" fill="#4c6270" font-weight="400" text-anchor="end">Opponent goal</text>
+<circle cx="420.690" cy="309.150" r="8.789" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="434.600" cy="260.287" r="6.724" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="425.683" cy="310.220" r="6.226" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="422.117" cy="317.353" r="5.359" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="409.990" cy="322.347" r="5.028" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="402.500" cy="314.143" r="4.938" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="414.983" cy="305.583" r="4.812" fill="#08766c" fill-opacity="0.58" stroke="#142c3c" stroke-width="2"/>
+<circle cx="424.970" cy="350.523" r="4.608" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="415.697" cy="300.233" r="4.594" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="446.370" cy="329.837" r="4.291" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="377.890" cy="275.980" r="4.202" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="410.347" cy="356.943" r="4.132" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="367.903" cy="307.367" r="4.109" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="387.520" cy="358.013" r="3.774" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="352.210" cy="326.983" r="3.703" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="357.560" cy="288.463" r="3.665" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="378.603" cy="334.473" r="3.571" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="345.790" cy="342.320" r="3.204" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<circle cx="407.137" cy="366.573" r="3.195" fill="#08766c" fill-opacity="0.58" stroke="#08766c" stroke-width="0.5"/>
+<text x="28" y="468.3333333333333" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">1.50 xG · 0.079 xG/shot</text>
+<text x="28" y="495.3333333333333" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">12/19 inside the penalty area</text>
+<text x="504" y="134" font-size="22" fill="#ab421c" font-weight="700" text-anchor="start">Set piece · 21 shots</text>
+<rect x="504" y="154" width="428" height="285.3333333333333" rx="3" fill="#f2f8f5"/>
+<line x1="504.0" y1="154.0" x2="932.0" y2="154.0" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="504.0" y1="439.3333333333333" x2="932.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="504.0" y1="154.0" x2="504.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="932.0" y1="154.0" x2="932.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="718.0" y1="154.0" x2="718.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="867.8" y1="218.2" x2="932.0" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="867.8" y1="375.1333333333333" x2="932.0" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="867.8" y1="218.2" x2="867.8" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="504.0" y1="218.2" x2="568.2" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="504.0" y1="375.1333333333333" x2="568.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="568.2" y1="218.2" x2="568.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="261.0" x2="932.0" y2="261.0" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="332.3333333333333" x2="932.0" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="261.0" x2="910.5999999999999" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
+<circle cx="718.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#93b5a9"/>
+<text x="932" y="150" font-size="15" fill="#4c6270" font-weight="400" text-anchor="end">Opponent goal</text>
+<circle cx="920.230" cy="293.457" r="9.548" fill="#ab421c" fill-opacity="0.58" stroke="#142c3c" stroke-width="2"/>
+<circle cx="918.447" cy="304.870" r="6.867" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="912.383" cy="298.093" r="6.363" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="898.117" cy="280.260" r="6.250" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="907.747" cy="298.093" r="6.105" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="898.117" cy="292.743" r="5.539" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="917.020" cy="274.553" r="5.278" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="891.697" cy="273.483" r="5.169" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="904.893" cy="278.120" r="4.920" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="864.947" cy="341.607" r="4.855" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="890.270" cy="287.393" r="4.800" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="894.550" cy="325.200" r="4.688" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="880.283" cy="323.773" r="4.571" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="847.470" cy="330.907" r="4.369" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="849.610" cy="270.630" r="4.313" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="853.890" cy="238.530" r="4.233" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="889.200" cy="307.723" r="4.122" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="880.283" cy="275.980" r="4.029" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="852.463" cy="252.083" r="3.958" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="924.510" cy="347.670" r="3.323" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<circle cx="876.360" cy="364.790" r="3.220" fill="#ab421c" fill-opacity="0.58" stroke="#ab421c" stroke-width="0.5"/>
+<text x="504" y="468.3333333333333" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">2.13 xG · 0.101 xG/shot</text>
+<text x="504" y="495.3333333333333" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">16/21 inside the penalty area</text>
+<text x="28" y="543" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Dark outline: goal · penalties excluded from maps</text>
+<text x="28" y="569" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Source: StatsBomb Open Data · WWC 2023</text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "chase": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "215 training matches; 68 held out; Brier 0.1482 vs 0.2505",
+    "verified": "20 tests; fresh-project reproduction; browser checks recorded in sports-qa.md"
+  },
+  "nfl": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "7488 classified decisions from 544 games; 4 published plays verified",
+    "verified": "20 tests; fresh-project reproduction; browser checks recorded in sports-qa.md"
+  },
+  "soccer": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "64/64 matches, 1635 shots; 159 Spain shots; raw cache excluded from redistribution",
+    "verified": "20 tests; fresh-project reproduction; browser checks recorded in sports-qa.md"
+  },
+  "website": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "Two sports landing pages, seven project pages, published interview and preserved cricket evidence generated",
+    "verified": "20 tests; fresh-project reproduction; browser checks recorded in sports-qa.md"
+  },
+  "logger": {
+    "state": "complete with verification limit",
+    "summary": "Local video, timestamps, editing, persistence, keyboard S and CSV preview checked; native blob save-to-disk helper confirmation unavailable",
+    "details": "docs/sports-qa.md"
+  },
+  "published_interview": {
+    "state": "complete",
+    "summary": "Supplied link/title/channel verified by YouTube oEmbed; user-provided production credits displayed"
+  },
+  "legacy_cricket": {
+    "state": "complete",
+    "summary": "Three analyses preserved; 38 independent scorecard checks and 58 innings reconciliations pass"
+  }
+}

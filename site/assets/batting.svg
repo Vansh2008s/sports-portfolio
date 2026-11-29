@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 460" role="img" aria-labelledby="title desc">
+<title id="title">TSK scoring by innings phase — MLC 2026</title><desc id="desc">Pooled team runs per six legal balls; TSK versus all other eligible teams. Powerplay: 8.73 versus 8.55. Middle: 7.02 versus 8.13. Death: 10.12 versus 9.86. </desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="940" height="460" fill="#fff"/>
+<text x="28" y="34" font-size="25" fill="#142c3c" font-weight="700" text-anchor="start">TSK scored slowest relative to the league in overs 7–15</text>
+<rect x="28" y="56" width="14" height="14" rx="0" fill="#08766c"/>
+<text x="52" y="69" font-size="18" fill="#142c3c" font-weight="400" text-anchor="start">Texas Super Kings</text>
+<rect x="270" y="56" width="14" height="14" rx="0" fill="#4965a1"/>
+<text x="294" y="69" font-size="18" fill="#142c3c" font-weight="400" text-anchor="start">Rest of league (excludes TSK)</text>
+<line x1="185" y1="94" x2="185" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="185" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">0</text>
+<line x1="275" y1="94" x2="275" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="275" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">2</text>
+<line x1="365" y1="94" x2="365" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="365" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">4</text>
+<line x1="455" y1="94" x2="455" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="455" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">6</text>
+<line x1="545" y1="94" x2="545" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="545" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">8</text>
+<line x1="635" y1="94" x2="635" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="635" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">10</text>
+<line x1="725" y1="94" x2="725" y2="382" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="725" y="408" font-size="17" fill="#4c6270" font-weight="400" text-anchor="middle">12</text>
+<text x="28" y="131" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">Powerplay</text>
+<text x="28" y="157" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">Overs 1–6</text>
+<rect x="185" y="110" width="392.99999999999994" height="21" rx="3" fill="#08766c"/>
+<text x="588.0" y="127" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">8.73</text>
+<rect x="185" y="139" width="384.53125" height="21" rx="3" fill="#4965a1"/>
+<text x="579.53125" y="156" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">8.55</text>
+<text x="918" y="129" font-size="22" fill="#142c3c" font-weight="700" text-anchor="end">Δ +0.19</text>
+<text x="918" y="157" font-size="17" fill="#4c6270" font-weight="400" text-anchor="end">n=10 / 48</text>
+<text x="28" y="227" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">Middle</text>
+<text x="28" y="253" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">Overs 7–15</text>
+<rect x="185" y="206" width="316.0" height="21" rx="3" fill="#08766c"/>
+<text x="511.0" y="223" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">7.02</text>
+<rect x="185" y="235" width="365.7291666666667" height="21" rx="3" fill="#4965a1"/>
+<text x="560.7291666666667" y="252" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">8.13</text>
+<text x="918" y="225" font-size="22" fill="#ab421c" font-weight="700" text-anchor="end">Δ -1.11</text>
+<text x="918" y="253" font-size="17" fill="#4c6270" font-weight="400" text-anchor="end">n=10 / 48</text>
+<text x="28" y="323" font-size="21" fill="#142c3c" font-weight="700" text-anchor="start">Death</text>
+<text x="28" y="349" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">Overs 16–20</text>
+<rect x="185" y="302" width="455.4448398576513" height="21" rx="3" fill="#08766c"/>
+<text x="650.4448398576512" y="319" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">10.12</text>
+<rect x="185" y="331" width="443.65434221840064" height="21" rx="3" fill="#4965a1"/>
+<text x="638.6543422184006" y="348" font-size="18" fill="#142c3c" font-weight="700" text-anchor="start">9.86</text>
+<text x="918" y="321" font-size="22" fill="#142c3c" font-weight="700" text-anchor="end">Δ +0.26</text>
+<text x="918" y="349" font-size="17" fill="#4c6270" font-weight="400" text-anchor="end">n=10 / 48</text>
+<text x="185" y="441" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">Team runs per over (6 × runs / legal balls)</text>
+<text x="918" y="441" font-size="17" fill="#4c6270" font-weight="400" text-anchor="end">n = innings reached</text>
+</svg>

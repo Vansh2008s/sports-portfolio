@@ -1,0 +1,385 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "runs",
+      "expected": 220,
+      "computed": 220,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "wickets",
+      "expected": 2,
+      "computed": 2,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "legal_balls",
+      "expected": 120,
+      "computed": 120,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "wides",
+      "expected": 7,
+      "computed": 7,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "noballs",
+      "expected": 4,
+      "computed": 4,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "byes",
+      "expected": 4,
+      "computed": 4,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "legbyes",
+      "expected": 2,
+      "computed": 2,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "powerplay_runs",
+      "expected": 57,
+      "computed": 57,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "powerplay_wickets",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Seattle Orcas",
+      "metric": "powerplay_legal_balls",
+      "expected": 36,
+      "computed": 36,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "runs",
+      "expected": 221,
+      "computed": 221,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "wickets",
+      "expected": 4,
+      "computed": 4,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "legal_balls",
+      "expected": 111,
+      "computed": 111,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "wides",
+      "expected": 4,
+      "computed": 4,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "noballs",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "byes",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "legbyes",
+      "expected": 1,
+      "computed": 1,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "powerplay_runs",
+      "expected": 89,
+      "computed": 89,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "powerplay_wickets",
+      "expected": 1,
+      "computed": 1,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Texas Super Kings",
+      "metric": "powerplay_legal_balls",
+      "expected": 36,
+      "computed": 36,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "PWA Mulder",
+      "metric": "legal_balls",
+      "expected": 12,
+      "computed": 12,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "PWA Mulder",
+      "metric": "bowler_runs",
+      "expected": 31,
+      "computed": 31,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "PWA Mulder",
+      "metric": "bowler_wickets",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "AF Milne",
+      "metric": "legal_balls",
+      "expected": 24,
+      "computed": 24,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "AF Milne",
+      "metric": "bowler_runs",
+      "expected": 41,
+      "computed": 41,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "AF Milne",
+      "metric": "bowler_wickets",
+      "expected": 1,
+      "computed": 1,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "N Burger",
+      "metric": "legal_balls",
+      "expected": 24,
+      "computed": 24,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "N Burger",
+      "metric": "bowler_runs",
+      "expected": 27,
+      "computed": 27,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "N Burger",
+      "metric": "bowler_wickets",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Amshi de Silva",
+      "metric": "legal_balls",
+      "expected": 24,
+      "computed": 24,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Amshi de Silva",
+      "metric": "bowler_runs",
+      "expected": 35,
+      "computed": 35,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Amshi de Silva",
+      "metric": "bowler_wickets",
+      "expected": 1,
+      "computed": 1,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Mohammad Mohsin",
+      "metric": "legal_balls",
+      "expected": 24,
+      "computed": 24,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Mohammad Mohsin",
+      "metric": "bowler_runs",
+      "expected": 51,
+      "computed": 51,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Mohammad Mohsin",
+      "metric": "bowler_wickets",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Shubham Ranjane",
+      "metric": "legal_balls",
+      "expected": 12,
+      "computed": 12,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Shubham Ranjane",
+      "metric": "bowler_runs",
+      "expected": 29,
+      "computed": 29,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    },
+    {
+      "match_id": "1528557",
+      "scope": "Shubham Ranjane",
+      "metric": "bowler_wickets",
+      "expected": 0,
+      "computed": 0,
+      "difference": 0,
+      "passed": true,
+      "scorecard_url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026"
+    }
+  ]
+}

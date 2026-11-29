@@ -1,0 +1,15 @@
+{
+  "retrieval_date": "2026-11-28",
+  "sources": [
+    {"purpose": "Raw ball-by-ball JSON and embedded notices", "url": "https://cricsheet.org/downloads/mlc_json.zip", "local_file": "data/raw/mlc_json.zip"},
+    {"purpose": "Independent schedule transcription: 30 regular fixtures and four playoff date slots", "url": "https://www.wisden.com/cricket-news/mlc-2026-schedule-full-fixtures-list-match-timings-venues-for-major-league-cricket", "local_file": "data/reference/fixtures_2026.csv"},
+    {"purpose": "Independent innings, extras, legal-ball and bowler figures; published powerplay subtotals", "url": "https://www.cricbuzz.com/live-cricket-scorecard/150623/tsk-vs-sor-1st-match-major-league-cricket-2026", "local_file": "data/reference/scorecard_expected.json"},
+    {"purpose": "Corroborating scorecard and published powerplay runs/wickets; explicitly reports Seattle 120 balls", "url": "https://www.cricketworld.com/cricket/texas-super-kings-vs-seattle-orcas/match/scorecard/96289", "local_file": "data/reference/scorecard_expected.json"},
+    {"purpose": "Team's primary-source confirmation of the 14-over rain reduction for match 1528558", "url": "https://www.sfunicorns.com/san-francisco-unicorns-chased-down-by-la-knight-riders/"},
+    {"purpose": "Official match identity and June 18 local date", "url": "https://www.majorleaguecricket.com/news/264"},
+    {"purpose": "JSON schema and accounting fields", "url": "https://cricsheet.org/format/json/"},
+    {"purpose": "Data redistribution license and attribution", "url": "https://cricsheet.org/licensing/", "local_file": "data/raw/LICENSE.txt"}
+  ],
+  "independence_note": "The scorecard publishers are independent of this local pipeline. Their shared feed lineage, if any, was not audited. Cricsheet-derived analytics sites were not used as independent scorecard evidence.",
+  "scope_note": "Store only transcribed factual expectations, not full copyrighted articles. Original Cricsheet data and its notices are preserved under ODC-By 1.0."
+}

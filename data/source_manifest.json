@@ -1,0 +1,14 @@
+{
+  "url": "https://cricsheet.org/downloads/mlc_json.zip",
+  "retrieval_date": "2026-11-28",
+  "sha256": "0e54cad247f1f26e7ee803f6e69ce6100166e66022f3ac5818e227855502db0b",
+  "selected_season": "2026",
+  "selection_rule": "Most recent completed season with all 30 regular-season fixtures and 34 total records. Selected from metadata and fixture coverage before computing performance.",
+  "expected_total_matches": 34,
+  "expected_regular_matches": 30,
+  "fixture_source": "https://www.wisden.com/cricket-news/mlc-2026-schedule-full-fixtures-list-match-timings-venues-for-major-league-cricket",
+  "scouting_opponent": "Seattle Orcas",
+  "opponent_selection": "Ten full-length regular-season batting innings, including two against TSK; selected for complete sample and relevance, before calculating powerplay dot-ball rates.",
+  "scouting_metric": "Powerplay team dot-ball percentage: legal deliveries with total team runs = 0 divided by legal deliveries, times 100.",
+  "shortened_policy": "Exclude the entire fixture if either innings has a recorded target allocation below 20 overs, info.overs below 20, or a D/L outcome. Retain ordinary completed chases and all-out innings."
+}

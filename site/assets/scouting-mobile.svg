@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 820" role="img" aria-labelledby="title desc">
+<title id="title">Seattle powerplay dot-ball rate by match — MLC 2026</title><desc id="desc">Ten matches, 36 legal balls in each powerplay. Seattle pooled dot-ball rate 39.72%; other teams 42.25%. Match rates range from 19.44% to 63.89%. Lower means fewer scoreless legal deliveries.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="820" fill="#fff"/>
+<text x="16" y="31" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">Seattle: fewer dots overall,</text>
+<text x="16" y="61" font-size="22" fill="#142c3c" font-weight="700" text-anchor="start">but large match-to-match swings</text>
+<text x="16" y="93" font-size="19" fill="#4c6270" font-weight="400" text-anchor="start">Seattle 39.7% · other teams 42.2%</text>
+<line x1="100.0" y1="138" x2="100.0" y2="709" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="100.0" y="740" font-size="19" fill="#4c6270" font-weight="400" text-anchor="middle">0</text>
+<line x1="157.5" y1="138" x2="157.5" y2="709" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="157.5" y="740" font-size="19" fill="#4c6270" font-weight="400" text-anchor="middle">20</text>
+<line x1="215.0" y1="138" x2="215.0" y2="709" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="215.0" y="740" font-size="19" fill="#4c6270" font-weight="400" text-anchor="middle">40</text>
+<line x1="272.5" y1="138" x2="272.5" y2="709" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="272.5" y="740" font-size="19" fill="#4c6270" font-weight="400" text-anchor="middle">60</text>
+<line x1="330.0" y1="138" x2="330.0" y2="709" stroke="#e8eef1" stroke-dasharray=""/>
+<text x="330.0" y="740" font-size="19" fill="#4c6270" font-weight="400" text-anchor="middle">80</text>
+<line x1="221.45543981481484" y1="138" x2="221.45543981481484" y2="709" stroke="#4965a1" stroke-dasharray="6 5"/>
+<text x="14" y="163" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/18</text>
+<text x="14" y="186" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v TSK</text>
+<line x1="100" y1="160" x2="219.79166666666663" y2="160" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="219.79166666666663" cy="160" r="6" fill="#08766c"/>
+<text x="232.79166666666663" y="166" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">41.7%</text>
+<text x="14" y="220" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/19</text>
+<text x="14" y="243" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v WF</text>
+<line x1="100" y1="217" x2="155.90277777777777" y2="217" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="155.90277777777777" cy="217" r="6" fill="#08766c"/>
+<text x="168.90277777777777" y="223" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">19.4%</text>
+<text x="14" y="277" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/21</text>
+<text x="14" y="300" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v LAKR</text>
+<line x1="100" y1="274" x2="235.76388888888889" y2="274" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="235.76388888888889" cy="274" r="6" fill="#08766c"/>
+<text x="248.76388888888889" y="280" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">47.2%</text>
+<text x="14" y="334" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/25</text>
+<text x="14" y="357" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v WF</text>
+<line x1="100" y1="331" x2="171.875" y2="331" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="171.875" cy="331" r="6" fill="#08766c"/>
+<text x="184.875" y="337" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">25.0%</text>
+<text x="14" y="391" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/26</text>
+<text x="14" y="414" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v SFU</text>
+<line x1="100" y1="388" x2="171.875" y2="388" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="171.875" cy="388" r="6" fill="#08766c"/>
+<text x="184.875" y="394" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">25.0%</text>
+<text x="14" y="448" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">06/28</text>
+<text x="14" y="471" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v LAKR</text>
+<line x1="100" y1="445" x2="283.68055555555554" y2="445" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="283.68055555555554" cy="445" r="6" fill="#08766c"/>
+<text x="296.68055555555554" y="451" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">63.9%</text>
+<text x="14" y="505" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">07/02</text>
+<text x="14" y="528" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v MINY</text>
+<line x1="100" y1="502" x2="235.76388888888889" y2="502" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="235.76388888888889" cy="502" r="6" fill="#08766c"/>
+<text x="248.76388888888889" y="508" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">47.2%</text>
+<text x="14" y="562" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">07/05</text>
+<text x="14" y="585" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v TSK</text>
+<line x1="100" y1="559" x2="283.68055555555554" y2="559" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="283.68055555555554" cy="559" r="6" fill="#08766c"/>
+<text x="296.68055555555554" y="565" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">63.9%</text>
+<text x="14" y="619" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">07/10</text>
+<text x="14" y="642" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v MINY</text>
+<line x1="100" y1="616" x2="187.84722222222223" y2="616" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="187.84722222222223" cy="616" r="6" fill="#08766c"/>
+<text x="200.84722222222223" y="622" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">30.6%</text>
+<text x="14" y="676" font-size="20" fill="#142c3c" font-weight="400" text-anchor="start">07/11</text>
+<text x="14" y="699" font-size="18" fill="#4c6270" font-weight="400" text-anchor="start">v SFU</text>
+<line x1="100" y1="673" x2="195.83333333333334" y2="673" stroke="#98c7bd" stroke-dasharray=""/>
+<circle cx="195.83333333333334" cy="673" r="6" fill="#08766c"/>
+<text x="208.83333333333334" y="679" font-size="19" fill="#142c3c" font-weight="700" text-anchor="start">33.3%</text>
+<text x="16" y="759" font-size="17" fill="#4c6270" font-weight="400" text-anchor="start">Powerplay legal balls with zero team runs (%)</text>
+<text x="16" y="790" font-size="16" fill="#4c6270" font-weight="400" text-anchor="start">Dashed line: other teams · 48 innings, 1,728 balls</text>
+</svg>

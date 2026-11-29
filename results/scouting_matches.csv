@@ -1,0 +1,11 @@
+match_id,date,opponent,venue,innings,runs,wickets,legal_balls,team_dot_balls,dot_ball_pct,runs_per_over
+1528557,2026-06-18,Texas Super Kings,"Grand Prairie Stadium, Dallas",1,57,0,36,15,41.66666667,9.5
+1528559,2026-06-19,Washington Freedom,"Grand Prairie Stadium, Dallas",2,78,1,36,7,19.44444444,13.0
+1528562,2026-06-21,Los Angeles Knight Riders,"Grand Prairie Stadium, Dallas",2,43,4,36,17,47.22222222,7.16666667
+1528565,2026-06-25,Washington Freedom,"Oakland Coliseum, Oakland",1,59,0,36,9,25.0,9.83333333
+1528567,2026-06-26,San Francisco Unicorns,"Oakland Coliseum, Oakland",1,83,1,36,9,25.0,13.83333333
+1528570,2026-06-28,Los Angeles Knight Riders,"Oakland Coliseum, Oakland",1,32,3,36,23,63.88888889,5.33333333
+1528573,2026-07-02,MI New York,"Knight Riders Cricket Ground, Pomona",2,29,2,36,17,47.22222222,4.83333333
+1528577,2026-07-05,Texas Super Kings,"Knight Riders Cricket Ground, Pomona",1,31,3,36,23,63.88888889,5.16666667
+1528581,2026-07-10,MI New York,"Grand Prairie Stadium, Dallas",2,46,1,36,11,30.55555556,7.66666667
+1528584,2026-07-11,San Francisco Unicorns,"Grand Prairie Stadium, Dallas",1,65,3,36,12,33.33333333,10.83333333

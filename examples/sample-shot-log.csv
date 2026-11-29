@@ -1,0 +1,4 @@
+time_seconds,timecode,tag,note,source,video_name
+42.5,00:00:42.500,Shot,Fictional sample: wide shot from the left channel.,sample,
+88,00:01:28.000,Save,Fictional sample: goalkeeper parries the effort.,sample,
+142.25,00:02:22.250,Chance,Fictional sample: cut-back into the penalty area.,sample,

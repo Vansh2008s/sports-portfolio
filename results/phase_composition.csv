@@ -1,0 +1,13 @@
+innings_number,side,phase,runs,wickets,innings_reached,legal_balls,runs_per_over,wickets_per_innings_reached
+1,Texas Super Kings,Powerplay,361,12,7,252,8.5952381,1.71428571
+1,Texas Super Kings,Middle,455,23,7,378,7.22222222,3.28571429
+1,Texas Super Kings,Death,349,20,7,206,10.16504854,2.85714286
+2,Texas Super Kings,Powerplay,163,5,3,108,9.05555556,1.66666667
+2,Texas Super Kings,Middle,177,7,3,162,6.55555556,2.33333333
+2,Texas Super Kings,Death,125,5,3,75,10.0,1.66666667
+1,Rest of league,Powerplay,1141,36,22,792,8.64393939,1.63636364
+1,Rest of league,Middle,1617,60,22,1188,8.16666667,2.72727273
+1,Rest of league,Death,983,73,22,640,9.215625,3.31818182
+2,Rest of league,Powerplay,1320,48,26,936,8.46153846,1.84615385
+2,Rest of league,Middle,1894,68,26,1404,8.09401709,2.61538462
+2,Rest of league,Death,928,43,26,523,10.64627151,1.65384615

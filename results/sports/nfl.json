@@ -1,0 +1,71 @@
+{
+  "decisions": 7488,
+  "attempts": 1525,
+  "conversions": 836,
+  "go_rate": 0.20365918803418803,
+  "conversion_rate": 0.5481967213114755,
+  "coverage": [
+    {
+      "season": 2023,
+      "expected_games": 272,
+      "available_games": 272,
+      "teams": 32,
+      "games_per_team": 17
+    },
+    {
+      "season": 2024,
+      "expected_games": 272,
+      "available_games": 272,
+      "teams": 32,
+      "games_per_team": 17
+    }
+  ],
+  "raw_regular_fourth_downs": 8400,
+  "exclusions": [
+    {
+      "season": 2023,
+      "reason": "kneel, spike or aborted",
+      "plays": 15
+    },
+    {
+      "season": 2023,
+      "reason": "no-play or unclassified",
+      "plays": 13
+    },
+    {
+      "season": 2023,
+      "reason": "penalty flag (including declined/offset)",
+      "plays": 424
+    },
+    {
+      "season": 2024,
+      "reason": "kneel, spike or aborted",
+      "plays": 5
+    },
+    {
+      "season": 2024,
+      "reason": "no-play or unclassified",
+      "plays": 16
+    },
+    {
+      "season": 2024,
+      "reason": "penalty flag (including declined/offset)",
+      "plays": 439
+    }
+  ],
+  "short_yardage": {
+    "decisions": 859,
+    "attempts": 591,
+    "conversions": 422,
+    "go_rate": 0.6880093131548312,
+    "conversion_rate": 0.7140439932318104
+  },
+  "seven_plus_yards": {
+    "decisions": 3785,
+    "attempts": 276,
+    "conversions": 68,
+    "go_rate": 0.07291941875825628,
+    "conversion_rate": 0.2463768115942029
+  },
+  "verified_plays": 4
+}
