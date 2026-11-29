@@ -56,7 +56,7 @@ class PagesDeployment(unittest.TestCase):
         self.assertNotIn('site/assets/raw.json', files)
         self.assertNotIn('stale.py', files)
         self.assertEqual({name for name in files if name.endswith('.json')}, {
-            f'site/assets/data/{name}.json' for name in ('chase', 'nfl', 'soccer')})
+            f'site/assets/data/{name}.json' for name in ('chase', 'nfl', 'soccer', 'nfl-early-downs')})
         self.assertIn('index.html', files)
         self.assertIn('.nojekyll', files)
         self.assertIn('site/assets/logger.mjs', files)
@@ -97,7 +97,10 @@ class PagesDeployment(unittest.TestCase):
                  'results/sports/nfl_plays.csv', 'results/scorecard_check.csv',
                  'downloads/sports-portfolio.zip', 'downloads/cricket-analytics-portfolio.zip',
                  'archive/refs/heads/main.zip',
-                 'docs/checkpoints.json', 'site/assets/data/', 'src/private.py']
+                 'docs/checkpoints.json', 'site/assets/data/', 'src/private.py',
+                 'src/nba_shots.py', 'src/nba_lineups.py', 'src/powerplay_recovery.py', 'src/nfl_early_downs.py',
+                 'results/sports/nba-shot-zones.csv', 'results/sports/nfl-early-down-plays.csv',
+                 'data/expansion/raw/shotdetail_2023.tar.xz', 'data/expansion/raw/icc_womens_t20_world_cup_json.zip']
         for path in paths:
             for method in ('GET', 'HEAD'):
                 with self.assertRaises(HTTPError, msg=f'{method} {path}') as caught:

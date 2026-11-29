@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve the exact upstream bytes used by the extension source manifest.
+data/expansion/licenses/* -text
+data/expansion/reference/* -text

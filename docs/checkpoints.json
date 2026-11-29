@@ -20,8 +20,8 @@
   "website": {
     "state": "complete",
     "date": "2026-11-28",
-    "summary": "Two sports landing pages, seven project pages, published interview and preserved cricket evidence generated",
-    "verified": "20 tests; fresh-project reproduction; browser checks recorded in sports-qa.md"
+    "summary": "NBA, Cricket (IPL/International/MLC), NFL and women's soccer; separate Sports Media; 120 runtime files and four approved demo datasets",
+    "verified": "41 tests; Pages-prefix HTTP checks and forbidden URLs return 404; desktop/mobile previews recorded in sports-qa.md"
   },
   "logger": {
     "state": "complete with verification limit",
@@ -35,5 +35,29 @@
   "legacy_cricket": {
     "state": "complete",
     "summary": "Three analyses preserved; 38 independent scorecard checks and 58 innings reconciliations pass"
+  },
+  "nba_shot_profile": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "Boston 2023\u201324, 82/82 games, 7396 shots; all 1230 league games; season totals independently reconciled",
+    "verified": "Raw-input reproduction and ledgers; all 41 tests pass; desktop 1280x900 and mobile 390x844 previews; docs/expansion-methods.md and sports-qa.md"
+  },
+  "nba_lineups": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "82 games, 3966 team minutes; top-five usage order independently reproduced; 12 seconds unassigned; small samples flagged",
+    "verified": "Raw-input reproduction and ledgers; all 41 tests pass; desktop 1280x900 and mobile 390x844 previews; docs/expansion-methods.md and sports-qa.md"
+  },
+  "international_powerplay": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "23/23 first innings, 2024 Women's T20 World Cup; complete 24-ball recovery windows; ICC final progression reconciled",
+    "verified": "Raw-input reproduction and ledgers; all 41 tests pass; desktop 1280x900 and mobile 390x844 previews; docs/expansion-methods.md and sports-qa.md"
+  },
+  "nfl_early_downs": {
+    "state": "complete",
+    "date": "2026-11-28",
+    "summary": "Baltimore 2024: 764/806 eligible plays supported; 51.7% run share vs 46.9% standardized comparator; four NFL play checks",
+    "verified": "Raw-input reproduction and ledgers; all 41 tests pass; desktop 1280x900 and mobile 390x844 previews; docs/expansion-methods.md and sports-qa.md"
   }
 }

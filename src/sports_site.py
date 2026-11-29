@@ -10,9 +10,13 @@ from .charts import SVG, TEAL, BLUE, MUTED, INK
 SITE = ROOT / 'site'
 INTERVIEW = 'https://www.youtube.com/watch?v=xYkKd8FuZAs'
 PROJECTS = [
+    ('nba-shots', 'Boston’s shot profile', 'Shot selection and shot-making, separately.', 'nba-shot-profile.html', 'Analytics', 'NBA · Boston · 2023–24'),
+    ('nba-lineups', 'Boston’s five-player rotations', 'Usage, quarter timing and observed performance.', 'nba-lineups.html', 'Analytics', 'NBA · Boston · 2023–24'),
     ('soccer', 'Women’s soccer chance creation', 'Where did shots come from?', 'soccer.html', 'Analytics', 'StatsBomb · WWC 2023'),
     ('chase', 'Cricket chase win probability', 'A state-based model, tested on a later season.', 'chase.html', 'Analytics', 'Cricsheet · IPL 2022–2025'),
+    ('powerplay', 'Powerplay wickets and the next four overs', 'Match-level recovery at the 2024 Women’s T20 World Cup.', 'powerplay-recovery.html', 'Analytics', 'Cricsheet · International · 2024'),
     ('nfl', 'NFL fourth-down explorer', 'Choices, conversions and the denominators behind them.', 'nfl.html', 'Analytics', 'nflverse · 2023–2024'),
+    ('nfl-early', 'Baltimore’s early-down calls', 'Runs, dropbacks and results in comparable situations.', 'nfl-early-downs.html', 'Analytics', 'nflverse · Baltimore · 2024'),
     ('batting', 'TSK batting phases', 'Where Texas lost scoring momentum.', 'tsk-batting.html', 'Analytics', 'Cricsheet · MLC 2026'),
     ('bowling', 'TSK bowling usage', 'Who carried each phase, and how they performed.', 'tsk-bowling.html', 'Analytics', 'Cricsheet · MLC 2026'),
     ('scouting', 'Seattle Orcas scouting', 'A powerplay tendency, with match-level context.', 'seattle-scouting.html', 'Analytics', 'Cricsheet · MLC 2026'),
@@ -24,11 +28,15 @@ PROJECTS = [
 SPORTS = (('nba', 'NBA'), ('cricket', 'Cricket'), ('nfl', 'NFL'))
 CRICKET_COMPETITIONS = (('ipl', 'IPL'), ('international', 'International'), ('mlc', 'MLC'))
 PROJECT_GROUPS = {
+    'nba-shots': ('nba', None),
+    'nba-lineups': ('nba', None),
     'chase': ('cricket', 'ipl'),
+    'powerplay': ('cricket', 'international'),
     'batting': ('cricket', 'mlc'),
     'bowling': ('cricket', 'mlc'),
     'scouting': ('cricket', 'mlc'),
     'nfl': ('nfl', None),
+    'nfl-early': ('nfl', None),
     'soccer': ('soccer', None),
 }
 
@@ -39,7 +47,7 @@ def sport_projects(sport, competition=None):
 
 
 def sport_card(sport, label, projects):
-    route = 'cricket.html' if sport == 'cricket' else projects[0][3]
+    route = {'cricket': 'cricket.html', 'nba': 'nba.html', 'nfl': 'nfl-analytics.html'}.get(sport, projects[0][3])
     if sport == 'cricket':
         visual = '<img src="assets/batting.svg" alt="" loading="lazy">'
         description = 'Chase probabilities, batting phases, bowling workload and opponent scouting.'
@@ -87,9 +95,9 @@ def build_cricket_index():
 def base(title, body, script=None, section=''):
     css_version=hashlib.sha256((ASSETS/'portfolio.css').read_bytes()).hexdigest()[:10]
     bundle=(ASSETS/script).read_bytes() if script else b''
-    for core in ('logger-core.mjs','nfl-core.mjs'):
+    for core in ('logger-core.mjs','nfl-core.mjs','early-down-core.mjs'):
         bundle+=(ASSETS/core).read_bytes()
-    dataset={'chase-view.mjs':'chase.json','nfl-view.mjs':'nfl.json','soccer-view.mjs':'soccer.json'}.get(script)
+    dataset={'chase-view.mjs':'chase.json','nfl-view.mjs':'nfl.json','soccer-view.mjs':'soccer.json','early-down-view.mjs':'nfl-early-downs.json'}.get(script)
     if dataset:
         bundle+=(ASSETS/'data'/dataset).read_bytes()
     script_version=hashlib.sha256(bundle).hexdigest()[:10]
@@ -98,7 +106,7 @@ def base(title, body, script=None, section=''):
 <link rel="stylesheet" href="assets/portfolio.css?v={css_version}"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="wrap nav"><a class="wordmark" href="index.html">SHREYANSH <span>MAHESHWARI</span><small>SPORTS PORTFOLIO</small></a>
 <nav aria-label="Main navigation"><a {'aria-current="page"' if section=='analytics' else ''} href="analytics.html">Sports Analytics</a><a {'aria-current="page"' if section=='media' else ''} href="media.html">Sports Media</a><a href="index.html#about">About</a></nav></div></header>
-<main id="main">{body}</main><footer><div class="wrap footer"><div><strong>Shreyansh Maheshwari</strong><p>Questions worth asking.<br>Stories worth telling.</p></div><div><a href="analytics.html">Sports Analytics</a><br><a href="media.html">Sports Media</a><br><a href="cricket.html">Cricket projects</a></div><div><p>Sources: Cricsheet · nflverse · StatsBomb</p><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Independent portfolio. No affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
+<main id="main">{body}</main><footer><div class="wrap footer"><div><strong>Shreyansh Maheshwari</strong><p>Questions worth asking.<br>Stories worth telling.</p></div><div><a href="analytics.html">Sports Analytics</a><br><a href="media.html">Sports Media</a><br><a href="cricket.html">Cricket projects</a></div><div><p>Sources: NBA · Cricsheet · nflverse · StatsBomb</p><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Independent portfolio. No affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
 {f'<script type="module" src="assets/{script}?v={script_version}"></script>' if script else ''}</body></html>'''
 
 
@@ -116,7 +124,7 @@ def links(items):
 
 def card(project, featured=False):
     slug, title, subtitle, route, category, source = project
-    art = {'soccer': 'soccer-spain-women-s.svg', 'batting': 'batting.svg', 'bowling': 'bowling.svg', 'scouting': 'scouting.svg', 'chase': 'calibration.svg'}.get(slug)
+    art = {'nfl-early': 'nfl-early-downs.svg', 'powerplay': 'powerplay-recovery.svg', 'nba-lineups': 'nba-lineups.svg', 'nba-shots': 'nba-shot-profile.svg', 'soccer': 'soccer-spain-women-s.svg', 'batting': 'batting.svg', 'bowling': 'bowling.svg', 'scouting': 'scouting.svg', 'chase': 'calibration.svg'}.get(slug)
     visual = f'<img src="assets/{art}" alt="" loading="lazy">' if art else f'<span class="card-symbol" aria-hidden="true">{dict(nfl="4TH &amp; 1",logger="00:42.500",interview="OFF THE PITCH").get(slug, "SPORT")}</span>'
     return f'<article id="{"featured-" if featured else ""}{slug}" class="work-card {"featured-card" if featured else ""}" data-category="{category}"><a href="{route}" class="card-art {slug}">{visual}<span class="art-label">{category}</span></a><div class="card-content"><p class="eyebrow">{source}</p><h3><a href="{route}">{title}</a></h3><p>{subtitle}</p><a class="card-link" href="{route}">{"Watch the interview" if slug=="interview" else "Explore the project"}</a></div></article>'
 
@@ -155,7 +163,7 @@ def build_sports_site(legacy, chase, nfl, soccer):
     home = f'''<section class="home-hero"><div class="wrap hero-layout"><div><p class="eyebrow">SPORTS ANALYTICS &amp; SPORTS MEDIA</p><h1>Reading the game.<br><em>Telling its stories.</em></h1><p class="hero-name">Shreyansh Maheshwari</p><p class="lede">I study ECE at UT Austin, co-founded Off The Pitch Cricket, and capture women’s soccer footage from the sidelines with TSTV Sports. I bring data and production to the same sporting questions.</p><div class="actions"><a class="button" href="analytics.html">Sports Analytics</a><a class="button outline" href="media.html">Sports Media</a></div></div>
 <div class="hero-visual"><div class="pitch-mark" aria-hidden="true"><span></span><i></i><b></b></div><p class="eyebrow">FROM THE TOUCHLINE TO THE DATA</p><p class="visual-number">{soccer['available_matches']} matches.<br><span>Different ways to see the game.</span></p><p class="fine">Women’s World Cup 2023 · public event data</p><a href="soccer.html">Explore chance creation</a></div></div></section>
 <section class="wrap section"><div class="section-heading"><div><p class="eyebrow">FEATURED WORK</p><h2>Start with a question.</h2></div><p>Analysis, applied tools, and published work.</p></div><div class="card-grid">{featured}</div></section>
-<section class="section catalog"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">ALL WORK</p><h2>Explore the portfolio.</h2></div><div class="filter-tabs" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="Analytics" aria-pressed="false">Analytics</button><button data-filter="Media" aria-pressed="false">Media</button></div></div><p id="project-count" class="fine" aria-live="polite">7 projects and 1 published work sample</p><div class="card-grid all-work">{all_cards}</div></div></section>
+<section class="section catalog"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">ALL WORK</p><h2>Explore the portfolio.</h2></div><div class="filter-tabs" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="Analytics" aria-pressed="false">Analytics</button><button data-filter="Media" aria-pressed="false">Media</button></div></div><p id="project-count" class="fine" aria-live="polite">{len(PROJECTS)-1} projects and 1 published work sample</p><div class="card-grid all-work">{all_cards}</div></div></section>
 <section id="about" class="wrap section about-grid"><div><p class="eyebrow">ABOUT</p><h2>At home in the numbers.<br>Close to the game.</h2></div><div><p>I’m Shreyansh Maheshwari, an ECE student at UT Austin and co-founder of Off The Pitch Cricket. For the show, I work on episode planning, interview research, question development, video editing and publishing.</p><p>I also capture women’s soccer footage from the sidelines with TSTV Sports. This portfolio brings that media work together with reproducible sports analysis and tools for the production workflow.</p><p class="fine">Engineering work is kept in a separate portfolio.</p>{links([('media.html','See media work'),('analytics.html','Explore the analysis'),('sources.html','Sources & credits')])}</div></section>'''
     save('index.html','Sports portfolio',home,'portfolio.mjs')
     build_analytics_index()
@@ -171,6 +179,8 @@ def build_sports_site(legacy, chase, nfl, soccer):
     build_soccer_page(soccer)
     build_logger_page()
     build_sources()
+    from .new_projects_site import build_extensions
+    build_extensions()
 
 
 def build_chase_page(c):
@@ -216,5 +226,6 @@ def build_logger_page():
 def build_sources():
     body=intro('SOURCES &amp; CREDITS','Make the work<br>easy to check.','Public sources, explicit attribution and honest production credits.')
     body+='''<section class="wrap section reading"><h2>Cricket</h2><p>Ball-by-ball data: <a href="https://cricsheet.org/">Cricsheet</a>, under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>. The three MLC analyses retain their <a href="evidence.html">independent scorecard verification</a> and <a href="method.html">coverage audit</a>. The IPL replay explains the chronological split, model and exclusions.</p><h2>NFL</h2><p><a href="https://nflverse.nflverse.com/">nflverse</a> play-by-play, 2023 and 2024 regular seasons, retrieved November 28, 2026. Underlying files are covered by <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Four published play checks link to the official NFL gamebook and Detroit Lions recap. This portfolio is independent of the NFL and nflverse.</p><h2>Women’s soccer</h2><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p><a href="https://github.com/statsbomb/open-data">StatsBomb Open Data</a>, 2023 Women’s World Cup, competition 72 / season 107. Data and logo credited to StatsBomb. The current <a href="https://github.com/statsbomb/open-data#terms--conditions">Public Data User Agreement</a> governs use; it is not a CC-BY dataset. The website presents aggregate analysis and annotated figures, with credit to StatsBomb.</p><h2>Media &amp; background</h2><p>Shreyansh supplied the <a href="https://www.youtube.com/watch?v=xYkKd8FuZAs">Aakarshit Gomel interview</a> and his credits: Off The Pitch Cricket co-founder, episode planning, research, question development, video editing and publishing. UT Austin ECE studies and women’s soccer sideline capture with TSTV Sports were supplied by the user. No TSTV clip is represented as a work sample without a provided link. The logger’s example events and its test video are explicitly synthetic.</p><p>The interview opens on its original YouTube page. Charts, fonts and demos load locally; the published video remains on YouTube.</p>'''
+    body+='''<h2>NBA</h2><p>Boston’s 2023–24 shot records and event clocks originate with NBA Stats and are archived in Vladislav Shufinskiy’s <a href="https://github.com/shufinskiy/nba_data">NBA data archive</a>, distributed under Apache 2.0. Five-player lineup aggregates and inferred event lineups come from <a href="https://github.com/sportsdataverse/hoopR-nba-stats-data">SportsDataverse’s hoopR NBA Stats data</a>, whose data license is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original graphics and aggregates credit both archives and describe the filtering, joins and verification. The <a href="nba-shot-profile.html">shot profile</a> reconciles Boston’s published season totals; the <a href="nba-lineups.html">rotation project</a> discloses the unmatched 12-second interval and minute-capture differences.</p><h2>New international cricket and NFL analysis</h2><p>The <a href="powerplay-recovery.html">2024 Women’s T20 World Cup project</a> uses Cricsheet under ODC-By 1.0 and checks the full revised ICC schedule plus the final’s innings progression. The <a href="nfl-early-downs.html">Baltimore early-down project</a> uses the pinned 2024 nflverse release under CC BY 4.0, with four additional official gamebook checks. Source datasets are filtered and transformed into original derived summaries. Every project states coverage, sample sizes and observational limits; no data-provider affiliation is implied.</p>'''
     body+=links([('analytics.html','Sports Analytics'),('media.html','Sports Media')])+'</section>'
     save('sources.html','Sources and credits',body)

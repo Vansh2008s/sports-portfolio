@@ -1,0 +1,164 @@
+{
+  "status": "verified",
+  "team": "Boston Celtics",
+  "season": "2023-24",
+  "games": 82,
+  "periods": 334,
+  "team_minutes": 3966,
+  "allocated_minutes": 3965.8,
+  "unresolved": [
+    {
+      "game_id": "0022300659",
+      "period": 1,
+      "event": "79",
+      "seconds": 12.0
+    }
+  ],
+  "lineup_event_rows": 36695,
+  "identical_event_duplicates": 1909,
+  "observed_groups": 390,
+  "published_groups": 75,
+  "published_group_minutes": 2850.0,
+  "top_lineups": [
+    {
+      "rank": 1,
+      "group_id": "201950-204001-1627759-1628369-1628401",
+      "players": "J. Holiday - K. Porzingis - J. Brown - J. Tatum - D. White",
+      "games": 37,
+      "minutes": 623.0,
+      "reconstructed_minutes": 624.6,
+      "minute_difference": 1.6000000000000227,
+      "possessions": 1317,
+      "off_rating": 120.3,
+      "def_rating": 109.4,
+      "net_rating": 11.0,
+      "small_sample": false,
+      "quarter_minutes": {
+        "1": 218.65,
+        "2": 80.56666666666666,
+        "3": 218.56666666666666,
+        "4": 101.81666666666666,
+        "5": 5.0
+      },
+      "quarter_games": {
+        "1": 37,
+        "2": 30,
+        "3": 35,
+        "4": 22,
+        "5": 1
+      }
+    },
+    {
+      "rank": 2,
+      "group_id": "201143-201950-1627759-1628369-1628401",
+      "players": "A. Horford - J. Holiday - J. Brown - J. Tatum - D. White",
+      "games": 32,
+      "minutes": 311.0,
+      "reconstructed_minutes": 309.3,
+      "minute_difference": -1.6999999999999886,
+      "possessions": 661,
+      "off_rating": 118.5,
+      "def_rating": 115.8,
+      "net_rating": 2.7,
+      "small_sample": false,
+      "quarter_minutes": {
+        "1": 73.76666666666667,
+        "2": 48.71666666666667,
+        "3": 98.05,
+        "4": 78.76666666666667,
+        "5": 10.0
+      },
+      "quarter_games": {
+        "1": 14,
+        "2": 18,
+        "3": 22,
+        "4": 21,
+        "5": 2
+      }
+    },
+    {
+      "rank": 3,
+      "group_id": "201143-204001-1627759-1628369-1628401",
+      "players": "A. Horford - K. Porzingis - J. Brown - J. Tatum - D. White",
+      "games": 20,
+      "minutes": 118.0,
+      "reconstructed_minutes": 117.08333333333333,
+      "minute_difference": -0.9166666666666714,
+      "possessions": 257,
+      "off_rating": 123.7,
+      "def_rating": 107.5,
+      "net_rating": 16.2,
+      "small_sample": false,
+      "quarter_minutes": {
+        "1": 25.9,
+        "2": 45.71666666666667,
+        "3": 29.85,
+        "4": 15.616666666666667,
+        "5": 0.0
+      },
+      "quarter_games": {
+        "1": 5,
+        "2": 16,
+        "3": 9,
+        "4": 5,
+        "5": 0
+      }
+    },
+    {
+      "rank": 4,
+      "group_id": "201143-201950-1628369-1630202-1630573",
+      "players": "A. Horford - J. Holiday - J. Tatum - P. Pritchard - S. Hauser",
+      "games": 32,
+      "minutes": 105.0,
+      "reconstructed_minutes": 105.36666666666666,
+      "minute_difference": 0.36666666666666003,
+      "possessions": 210,
+      "off_rating": 123.8,
+      "def_rating": 107.0,
+      "net_rating": 16.8,
+      "small_sample": false,
+      "quarter_minutes": {
+        "1": 36.93333333333333,
+        "2": 38.96666666666667,
+        "3": 18.95,
+        "4": 10.516666666666667,
+        "5": 0.0
+      },
+      "quarter_games": {
+        "1": 19,
+        "2": 13,
+        "3": 7,
+        "4": 3,
+        "5": 0
+      }
+    },
+    {
+      "rank": 5,
+      "group_id": "201950-1628369-1628436-1630202-1630573",
+      "players": "J. Holiday - J. Tatum - L. Kornet - P. Pritchard - S. Hauser",
+      "games": 22,
+      "minutes": 96.0,
+      "reconstructed_minutes": 96.36666666666666,
+      "minute_difference": 0.36666666666666003,
+      "possessions": 188,
+      "off_rating": 126.6,
+      "def_rating": 92.9,
+      "net_rating": 33.7,
+      "small_sample": true,
+      "quarter_minutes": {
+        "1": 23.85,
+        "2": 47.583333333333336,
+        "3": 14.066666666666666,
+        "4": 10.866666666666667,
+        "5": 0.0
+      },
+      "quarter_games": {
+        "1": 9,
+        "2": 16,
+        "3": 4,
+        "4": 2,
+        "5": 0
+      }
+    }
+  ]
+}

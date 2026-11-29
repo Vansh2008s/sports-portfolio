@@ -3,11 +3,13 @@
 A dedicated sports portfolio with direct application links:
 
 - Sports Analytics: `site/analytics.html`
-- Cricket (IPL and MLC): `site/cricket.html`
+- NBA: `site/nba.html`
+- Cricket (IPL, International and MLC): `site/cricket.html`
+- NFL: `site/nfl-analytics.html`
 - Sports Media: `site/media.html`
 - Home: `site/index.html`
 
-Seven projects plus the published Off The Pitch Cricket interview with Aakarshit
+Eleven projects plus the published Off The Pitch Cricket interview with Aakarshit
 Gomel. Engineering work stays separate. No contact or engineering URL is invented.
 
 ## Open the finished preview
@@ -46,7 +48,7 @@ existing project URLs keep working. `cricket.html` is now the cricket index;
 its old batting, bowling, scouting and about fragments remain. The combined MLC
 analysis also remains available at `site/mlc.html`.
 
-`build_pages.py` copies HTML, CSS, browser JavaScript, charts, images and the three
+`build_pages.py` copies HTML, CSS, browser JavaScript, charts, images and the four
 approved interactive JSON datasets. It validates page links and rejects source,
 build-file and dataset download anchors. Python, raw data, result CSVs, tests,
 guides, project ZIPs and Git metadata remain outside the artifact. Code and build
@@ -63,11 +65,27 @@ it is not used by Pages or the public preview.
 groups. The analytics index features completed NBA, Cricket and NFL work in that
 order, omitting empty sports. Women's soccer remains directly accessible from
 the index. Cricket groups are IPL, International and MLC; empty competitions are
-also omitted. NBA and International currently have no completed project entries
-and remain hidden until their actual projects are added. Sports Media stays on
-its own page.
+also omitted. NBA now has shot-profile and rotation projects. International
+cricket contains the verified 2024 Women's T20 World Cup recovery project.
+Sports Media stays on its own page. Existing project URLs are preserved.
 
 ## Regenerate and verify
+
+The four new projects can be reproduced independently, in the requested order:
+
+```powershell
+python fetch_projects.py
+python analyze_projects.py
+python build_site.py
+python build_pages.py
+python -m unittest discover -s tests -v
+```
+
+The new input manifest pins hashes and source URLs. Raw extension caches are
+ignored and excluded from Pages. Analysis uses only Python's standard library;
+the finished site rebuilds from committed derived results without raw inputs.
+See [extension methods and rights](docs/expansion-methods.md) for sources,
+independent checks, sample definitions and limitations for each project.
 
 Analysis requirements: **Python 3.10+**, standard library only. Tested with Python
 3.15.2 on Windows. **Node 18+** is used only for JavaScript verification; no npm or
@@ -97,6 +115,26 @@ parity checks and exercises the actual bundle under `/sports-portfolio/`,
 including 404 checks for former source, dataset and ZIP URLs.
 
 ## What shipped
+
+- **NBA shot profile:** Boston, 2023–24; 82/82 games and 7,396 attempts.
+  Threes were 47.1% of its shots versus 39.2% for the other 29 teams. The shot
+  chart encodes attempt counts separately from accuracy; zone tables retain
+  small-sample flags and the complete season totals.
+- **NBA rotations:** Boston's five most-used five-player groups, verified
+  against all 82 games and 3,966 team minutes. The leading group played 623
+  published minutes with a +11.0 net rating. Independent clock reconstruction
+  leaves one unmatched 12-second interval unassigned; both minute estimates
+  are shown. Small samples and observational limits are explicit.
+- **International cricket recovery:** all 23 first innings at the 2024 Women's
+  T20 World Cup. Overs 7–10 averaged 21.3 runs after no powerplay wickets (n=7)
+  and 21.4 after two (n=9), with substantial match variation. The 3+ group has
+  only one innings and is flagged. All match windows and an ICC final check
+  accompany the main dot plot.
+- **NFL early-down calling:** Baltimore 2024, all 17 games. Designed runs
+  were 51.7% of 764 supported plays versus a situation-standardized 46.9%
+  comparator; 42 of 806 eligible plays are outside support. Sacks and scrambles
+  remain dropbacks. Four situational filters and type-specific outcome
+  comparisons use aggregate cells only; all 720 filter combinations match Python.
 
 - **Three preserved MLC 2026 analyses:** TSK batting, TSK bowling and Seattle
   scouting, now with individual pages. Original charts, CSVs, source and 38-check

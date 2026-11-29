@@ -1,0 +1,5 @@
+bucket,label,innings,teams,mean_runs,median_runs,min_runs,max_runs,mean_wickets,legal_balls,small_sample
+0,0,7,5,21.28571429,20,15,37,1.28571429,168,False
+1,1,6,5,22.5,22.5,17,27,0.33333333,144,False
+2,2,9,7,21.44444444,20,12,28,0.88888889,216,False
+3,3+,1,1,25,25,25,25,1,24,True

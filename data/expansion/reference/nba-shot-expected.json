@@ -1,0 +1,14 @@
+{
+  "season": "2023-24",
+  "team": "Boston Celtics",
+  "games": 82,
+  "fga": 7396,
+  "fgm": 3601,
+  "three_attempts": 3482,
+  "three_made": 1351,
+  "league_games": 1230,
+  "teams": 30,
+  "source": "https://www.basketball-reference.com/teams/BOS/stats_basic_totals.html",
+  "corroborating_source": "https://basketball.realgm.com/nba/teams/Boston-Celtics/2/stats/2024/Totals/Qualified/points/All/desc/1/Regular_Season",
+  "retrieved": "2026-11-28"
+}

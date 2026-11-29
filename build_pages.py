@@ -7,7 +7,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 ASSET_SUFFIXES = {'.css', '.mjs', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.woff2'}
-DEMO_DATA = ('chase.json', 'nfl.json', 'soccer.json')
+DEMO_DATA = ('chase.json', 'nfl.json', 'soccer.json', 'nfl-early-downs.json')
 
 
 class PageLinks(HTMLParser):

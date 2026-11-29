@@ -1,0 +1,11 @@
+{
+  "game_id": "2024_01_BAL_KC",
+  "source": "https://static.www.nfl.com/image/upload/v1725620489/gamecenter/7d3e8f84-1312-11ef-afd1-646009f18b2e.pdf",
+  "notes": "NFL gamebook, September 5, 2024, play-by-play pp. 8–9. Run and pass yardage, sack, and explicitly described scramble checked independently. Sack yardage is intentionally not compared: sack -7 plus fumble recovery one yard forward gives provider net yards_gained -6. Provider flags, rather than text inference, classify scrambles throughout the full analysis.",
+  "plays": {
+    "60": {"kind":"run","qtr":1,"down":1,"yards_to_go":10,"clock":"15:00","scramble":0,"sack":0,"yards":2},
+    "118": {"kind":"dropback","qtr":1,"down":2,"yards_to_go":13,"clock":"13:55","scramble":0,"sack":0,"yards":2},
+    "921": {"kind":"dropback","qtr":2,"down":1,"yards_to_go":10,"clock":"14:53","scramble":0,"sack":1},
+    "1624": {"kind":"dropback","qtr":2,"down":1,"yards_to_go":10,"clock":"04:36","scramble":1,"sack":0,"yards":13}
+  }
+}

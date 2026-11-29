@@ -1,0 +1,6 @@
+rank,group_id,players,games,minutes,reconstructed_minutes,minute_difference,possessions,off_rating,def_rating,net_rating,small_sample
+1,201950-204001-1627759-1628369-1628401,J. Holiday - K. Porzingis - J. Brown - J. Tatum - D. White,37,623.0,624.6,1.6,1317,120.3,109.4,11.0,False
+2,201143-201950-1627759-1628369-1628401,A. Horford - J. Holiday - J. Brown - J. Tatum - D. White,32,311.0,309.3,-1.7,661,118.5,115.8,2.7,False
+3,201143-204001-1627759-1628369-1628401,A. Horford - K. Porzingis - J. Brown - J. Tatum - D. White,20,118.0,117.08333333,-0.91666667,257,123.7,107.5,16.2,False
+4,201143-201950-1628369-1630202-1630573,A. Horford - J. Holiday - J. Tatum - P. Pritchard - S. Hauser,32,105.0,105.36666667,0.36666667,210,123.8,107.0,16.8,False
+5,201950-1628369-1628436-1630202-1630573,J. Holiday - J. Tatum - L. Kornet - P. Pritchard - S. Hauser,22,96.0,96.36666667,0.36666667,188,126.6,92.9,33.7,True

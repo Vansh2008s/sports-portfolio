@@ -1,0 +1,70 @@
+{
+  "files": {
+    "data/expansion/licenses/nba-LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/46488f0f8e1cab58fc1256511ea808166a443a15/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/reference/nba-fields.md": {
+      "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/46488f0f8e1cab58fc1256511ea808166a443a15/description_fields.md",
+      "sha256": "003b485fffa9df32d18e29916a6c48074f9071f25d07686d9970231990ee473f",
+      "bytes": 6363,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/raw/shotdetail_2023.tar.xz": {
+      "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/46488f0f8e1cab58fc1256511ea808166a443a15/datasets/shotdetail_2023.tar.xz",
+      "sha256": "303e71f967c199568b345cd73a75e595f1f99532cca3e6ce59afb286b63f840d",
+      "bytes": 2812692,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/reference/hoopr-lineups.md": {
+      "url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/c2e35f74fed5ca5429be77a819c152bd8bb40c8e/docs/datasets/lineups.md",
+      "sha256": "9396d1127aded78c05cf4fddf6b8164c49985b98e7a10a9b7e488fab9b209d85",
+      "bytes": 7447,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/licenses/hoopr-stats-LICENSE.md": {
+      "url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/c2e35f74fed5ca5429be77a819c152bd8bb40c8e/LICENSE.md",
+      "sha256": "c235233e43b46d6227f312b573a84685075572a018e52e490ab647014c861194",
+      "bytes": 1067,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/raw/nba_lineups_2024.csv.gz": {
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_game_lineups/nba_lineups_2024.csv.gz",
+      "sha256": "8443643b3c856af58f466ff8a10c0d110e93166439fcad87dee3431e04c0f4fc",
+      "bytes": 2044402,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/raw/lineups_2024.csv": {
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_lineups/lineups_2024.csv",
+      "sha256": "958c3cd490664f825fa909268f35310d89b0a5bfbfce35a3dbe41546b7abf720",
+      "bytes": 21333082,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/reference/hoopr-lineup-builder.R": {
+      "url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/c2e35f74fed5ca5429be77a819c152bd8bb40c8e/R/nba_stats_02_scrape_pbp_to_lineup.R",
+      "sha256": "3baae09839f79d7ea1357102a33023c8fd4209d696da9916446bf1408773e432",
+      "bytes": 4616,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/raw/nbastats_2023.tar.xz": {
+      "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/46488f0f8e1cab58fc1256511ea808166a443a15/datasets/nbastats_2023.tar.xz",
+      "sha256": "ec0029c0d45a90b769d173010f60b73c6c8866acf1d4d914a72476373ce3a913",
+      "bytes": 8480776,
+      "retrieved": "2026-11-28"
+    },
+    "data/expansion/raw/icc_womens_t20_world_cup_json.zip": {
+      "url": "https://cricsheet.org/downloads/icc_womens_t20_world_cup_json.zip",
+      "sha256": "93c9f8975e8fa6fc966e27bd56f953e3cb1d4625418ceb713322b78465c64194",
+      "bytes": 704587,
+      "retrieved": "2026-11-28"
+    },
+    "data/sports/nfl/play_by_play_2024.csv.gz": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.csv.gz",
+      "sha256": "323fe04d88243977fafb83749d797cf5aa742cd4056e24b1de9d3215db286b13",
+      "bytes": 19571405,
+      "retrieved": "2026-11-28"
+    }
+  }
+}

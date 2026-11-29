@@ -78,7 +78,7 @@ The ZIP integrity check confirms no soccer-local raw events or .tools binaries.
 
 ## GitHub Pages website-only deployment
 
-Current local verification on November 28, 2026:
+Earlier deployment verification on November 28, 2026 (superseded by the expansion below):
 
 - Analytics now features completed sports. Cricket has IPL and MLC sections;
   NBA and International are hidden pending completed projects. Women's soccer
@@ -116,3 +116,47 @@ Current local verification on November 28, 2026:
   The one-time remote setting is Settings → Pages → Build and deployment →
   Source: change Deploy from a branch to GitHub Actions, then run the workflow
   on main. Deployment has been prepared locally, not pushed or run on GitHub.
+
+## Four-project expansion — November 28, 2026
+
+The projects were completed and verified in order: Boston shot profile, Boston
+five-player rotations, international T20 powerplay recovery, then Baltimore
+early-down calling. See `expansion-methods.md` for all sources, input hashes,
+reuse bases, exclusions and independent verification references.
+
+- Full site build (`build_site.py` then `build_pages.py`) passes. The deployment
+  artifact now has 120 runtime files and four approved interactive JSON files.
+  New NBA and International categories are visible because they now have
+  completed work. The NFL hub links both projects and preserves `nfl.html`.
+- All **41 tests pass**, including exact raw reproduction for all four new
+  projects, independent season/gamebook/final-score checks, ledger conservation,
+  small/incomplete-sample handling, all 720 new NFL filter combinations and
+  existing analysis tests. HTTP checks serve the deployment bundle under
+  `/sports-portfolio/` and verify every published local file/reference.
+- Source, result CSV, raw-input, build and ZIP URLs return **404 on GET and HEAD**.
+  Synthetic forbidden files do not enter the artifact. Only preaggregated cells
+  feed the new NFL interactive view; no raw play rows are published by it.
+- Browser previews were checked at **1280×900** and **390×844**. All four new
+  project pages load the correct desktop/mobile SVG variant without page-wide
+  horizontal overflow. Desktop charts and the mobile cricket dot plot and NFL
+  controls were visually inspected. Wide data tables scroll within their regions.
+- NFL filters reproduce second-and-4–6: **74/79 supported plays**, run shares
+  **66.2% vs 48.8%**, and type-specific outcomes with small-sample flags.
+  An unsupported filter displays no estimated rates; reset restores
+  **764/806 supported plays**, **51.7% vs 46.9%**. Mobile filters work too.
+- The cricket disclosure contains **23 match-level rows**. The dot plot shows
+  every innings and flags the one-innings 3+ group. The NBA lineup page keeps
+  published/reconstructed minutes separate and discloses the missing 12 seconds.
+- Root redirect and sport navigation work. NBA has two project cards; cricket
+  has IPL, International and MLC; NFL has two projects. Soccer stays on the
+  analytics index and Sports Media remains separate.
+- Existing demos were rechecked: IPL advances to **12/0 at 59.4%**; the fourth-down
+  explorer's 2024 / one-yard / own-territory filter gives **78/171 attempts** and
+  **52/78 conversions**; selecting England changes the soccer map; the logger
+  loads its three fictional entries. Media links retain the original interview.
+- Browser console inspection reported no warnings or errors. No CDN/font or
+  new external script dependency was added. The preview server remains at
+  `http://127.0.0.1:8767/sports-portfolio/site/analytics.html` for this session.
+- Pages still requires the one-time source selection **GitHub Actions** if the
+  repository is currently set to publish `main` from `/(root)`. This task prepared
+  local commit-ready files; it did not push or initiate a remote deployment.
