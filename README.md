@@ -3,6 +3,7 @@
 A dedicated sports portfolio with direct application links:
 
 - Sports Analytics: `site/analytics.html`
+- Cricket (IPL and MLC): `site/cricket.html`
 - Sports Media: `site/media.html`
 - Home: `site/index.html`
 
@@ -17,29 +18,54 @@ Double-click **preview.cmd**, or open PowerShell in this folder:
 python preview.py --open
 ```
 
-Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/); the root entry opens `./site/`.
-Use `--port 8766` if needed; Ctrl+C stops the server. Serve the **project root**,
-so links to results/source files work. The interactive demos need HTTP, so use the
-preview rather than opening HTML files directly. All runtime assets load locally;
-External citations, the published YouTube interview and GitHub ZIP downloads
-require internet.
+Open [http://127.0.0.1:8765/sports-portfolio/](http://127.0.0.1:8765/sports-portfolio/).
+Use `--port 8766` if needed; Ctrl+C stops the server. The preview regenerates the
+pages and builds `_site/`, then serves **only that deployment bundle**, using the
+same `/sports-portfolio/` URL prefix as GitHub Pages. Its root entry opens `./site/`.
+The interactive demos need HTTP, so use the preview rather than opening HTML
+files directly. Runtime assets load locally; external citations and the published
+YouTube interview require internet.
 
 ## Publish on GitHub Pages
 
-Push this project to [vansh2008s/sports-portfolio](https://github.com/vansh2008s/sports-portfolio)
-on the `main` branch. In the repository's **Settings → Pages**, choose **Deploy
-from a branch**, then **main** and **/(root)**.
+The previous Pages setup published `main` from `/(root)`. The new
+[Pages workflow](.github/workflows/pages.yml) builds the website from the included
+verified results, runs the tests and uploads **only `_site/`** as its Pages artifact.
+Pull requests build and test; pushes to `main` and manual runs on `main` also deploy.
+
+**One-time setting change:** after pushing the workflow to
+[vansh2008s/sports-portfolio](https://github.com/vansh2008s/sports-portfolio), open
+**Settings → Pages → Build and deployment → Source** and change **Deploy from a
+branch** to **GitHub Actions**. Then run **Publish portfolio to GitHub Pages** from
+the Actions tab on `main` (or push the next commit). Do not select a branch folder
+for this deployment. See [GitHub's publishing-source instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow).
 
 The published entry is [https://vansh2008s.github.io/sports-portfolio/](https://vansh2008s.github.io/sports-portfolio/).
-The root `index.html` opens `./site/`, and `.nojekyll` serves the checked-in files
-without Jekyll processing. Keep `site/`, `results/`, `src/` and the other project
-folders together at the repository root so existing relative links keep working.
+The bundle retains the root `index.html`, `.nojekyll` and the `site/` path, so
+existing project URLs keep working. `cricket.html` is now the cricket index;
+its old batting, bowling, scouting and about fragments remain. The combined MLC
+analysis also remains available at `site/mlc.html`.
 
-All website ZIP buttons use [GitHub's main-branch source archive](https://github.com/vansh2008s/sports-portfolio/archive/refs/heads/main.zip).
-They work after the repository is published, without checking in generated ZIPs.
-`/downloads/`, `.tools/` and the local StatsBomb cache remain ignored. GitHub's
-archive extracts to `sports-portfolio-main`; `python package_project.py` still
-creates the separate portable bundle locally.
+`build_pages.py` copies HTML, CSS, browser JavaScript, charts, images and the three
+approved interactive JSON datasets. It validates page links and rejects source,
+build-file and dataset download anchors. Python, raw data, result CSVs, tests,
+guides, project ZIPs and Git metadata remain outside the artifact. Code and build
+instructions remain in this repository. The shot logger still exports the
+visitor's own clip list; project and dataset download buttons are removed.
+
+`/_site/`, `/downloads/`, `.tools/` and the local StatsBomb cache are ignored.
+`python package_project.py` remains an optional local development bundle tool;
+it is not used by Pages or the public preview.
+
+## Adding completed work
+
+`src/sports_site.py` defines the completed projects and their sport/competition
+groups. The analytics index features completed NBA, Cricket and NFL work in that
+order, omitting empty sports. Women's soccer remains directly accessible from
+the index. Cricket groups are IPL, International and MLC; empty competitions are
+also omitted. NBA and International currently have no completed project entries
+and remain hidden until their actual projects are added. Sports Media stays on
+its own page.
 
 ## Regenerate and verify
 
@@ -50,9 +76,8 @@ pip packages are required to run or regenerate the portfolio analyses.
 ```powershell
 python fetch_sports.py
 python run.py
-python package_project.py
+python build_pages.py
 python -m unittest discover -s tests -v
-node tests/test_browser_logic.mjs
 python preview.py --open
 ```
 
@@ -65,16 +90,17 @@ Changed upstream bytes stop reproduction rather than silently changing results.
 
 `run.py` runs the original MLC verification gate and analyses, then the chase,
 NFL and soccer pipelines, charts and website generation. For presentation-only edits, `python build_site.py` uses the included verified
-results without downloading raw data. Repackage after edits:
-`downloads/sports-portfolio.zip` contains the complete portable site and source.
-The old download name remains an alias. Source folder naming is retained for
-compatibility; the extracted bundle is named `sports-portfolio`.
+results without downloading raw data. Follow it with `python build_pages.py` to
+refresh the deployment artifact. The Pages workflow uses these two commands;
+it never downloads or regenerates raw sports data. The test suite includes Node
+parity checks and exercises the actual bundle under `/sports-portfolio/`,
+including 404 checks for former source, dataset and ZIP URLs.
 
 ## What shipped
 
 - **Three preserved MLC 2026 analyses:** TSK batting, TSK bowling and Seattle
   scouting, now with individual pages. Original charts, CSVs, source and 38-check
-  scorecard verification remain. `site/cricket.html` retains the original page;
+  scorecard verification remain. `site/mlc.html` retains the combined analysis;
   the old home fragment IDs still point to their project cards. See
   [the original guide](docs/cricket-README.md) for its worked phase calculation.
 - **IPL chase probability:** 215 training matches from 2022–2024; 68 whole-match
@@ -113,7 +139,8 @@ shootouts and own-goal events are excluded. Per-90 exposure uses 90/120 nominal
 minutes, excluding stoppage time. Missing linked passes are not called self-created.
 One x=120.5 source coordinate is clamped **only on figures**, retaining its count/xG.
 
-Project pages contain full definitions, limitations, data links and source code.
+Project pages contain full definitions, limitations, findings and original-source
+citations. Source code and detailed reproduction files are kept in GitHub.
 [QA notes](docs/sports-qa.md) record automated and desktop/mobile browser checks.
 
 ## Layout and sources
@@ -122,6 +149,9 @@ Project pages contain full definitions, limitations, data links and source code.
 src/                  Shared cricket parser, analyses and site/chart builders
 site/                 Personal home, two landing pages, project/evidence pages
 site/assets/          Local CSS, JS, charts and generated demo JSON
+_site/                Generated website-only Pages artifact (ignored)
+build_pages.py        Artifact allowlist and public-link validation
+.github/workflows/    Tested GitHub Pages build and deployment
 results/sports/       New CSV/JSON results, eligibility, coverage and checks
 results/              Preserved MLC results and delivery ledger
 data/raw/             Preserved MLC ZIP and original license notices

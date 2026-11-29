@@ -28,4 +28,4 @@ try{
  }
  $('chase-match').onchange=()=>{$('chase-over').value=0;render();};$('chase-over').oninput=render;
  $('chase-prev').onclick=()=>{$('chase-over').value=Number($('chase-over').value)-1;render();};$('chase-next').onclick=()=>{$('chase-over').value=Number($('chase-over').value)+1;render();};render();
-}catch(error){$('chase-live').textContent=error.message+' Start python preview.py; interactive pages require a local HTTP preview.';}
+}catch(error){$('chase-live').textContent=error.message+' Please reload the page to try again.';}

@@ -16,9 +16,9 @@ try{
    const track=document.createElement('div');track.className='bar-track';const bar=document.createElement('div');bar.className=`bar ${type}`;bar.style.width=`${result.decisions?100*count/result.decisions:0}%`;track.append(bar);
    const number=document.createElement('strong');number.textContent=`${count.toLocaleString()} (${result.decisions?(100*count/result.decisions).toFixed(1):'—'}${result.decisions?'%':''})`;row.append(name,track,number);$('nfl-chart').append(row);
   }
-  $('nfl-plays').replaceChildren();selected.slice(0,30).forEach(r=>{const row=document.createElement('tr');for(const text of [`${r.game_id} / ${r.play_id}`,`${r.yards_to_go} to go · ${r.yardline_100} from goal`,r.decision.replace('_',' '),r.decision==='go'?(r.converted?'Converted':'Failed'):'Kick decision',r.description]){const td=document.createElement('td');td.textContent=text;row.append(td);}$('nfl-plays').append(row);});$('nfl-export').disabled=!selected.length;
+  $('nfl-plays').replaceChildren();selected.slice(0,30).forEach(r=>{const row=document.createElement('tr');for(const text of [`${r.game_id} / ${r.play_id}`,`${r.yards_to_go} to go · ${r.yardline_100} from goal`,r.decision.replace('_',' '),r.decision==='go'?(r.converted?'Converted':'Failed'):'Kick decision',r.description]){const td=document.createElement('td');td.textContent=text;row.append(td);}$('nfl-plays').append(row);});
  }
  for(const id of ['nfl-distance','nfl-territory','nfl-season'])$(id).onchange=render;
  $('nfl-reset').onclick=()=>{$('nfl-season').value='all';$('nfl-distance').value='1,99';$('nfl-territory').value='all';render();};
- $('nfl-export').onclick=()=>{const keys=['season','game_id','play_id','yards_to_go','yardline_100','decision','converted','description'];const quote=x=>'"'+String(x).replaceAll('"','""')+'"';const text=[keys,...selected.map(r=>keys.map(k=>r[k]))].map(r=>r.map(quote).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([text],{type:'text/csv'})),a=document.createElement('a');a.href=url;a.download='nfl-fourth-down-filter.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};render();
-}catch(error){$('nfl-status').textContent=error.message+' Start python preview.py to use the local demo.';}
+ render();
+}catch(error){$('nfl-status').textContent=error.message+' Please reload the page to try again.';}

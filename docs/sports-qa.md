@@ -76,22 +76,43 @@ CSV/JSON/SVG/HTML/CSS/JS artifacts matched byte for byte. All 136 local HTTP
 link/asset targets returned 200, including every team map and demo dataset.
 The ZIP integrity check confirms no soccer-local raw events or .tools binaries.
 
-## GitHub Pages preparation
+## GitHub Pages website-only deployment
 
-- Added a root HTML entry that opens `./site/` and an empty `.nojekyll` file.
-  The local preview now serves that same entry instead of a server-only redirect.
-- Added `/downloads/` to `.gitignore`, preserving `.tools/`, the local StatsBomb
-  cache exclusion and all other existing patterns.
-- All four ZIP links, including the legacy cricket page, use the
-  `vansh2008s/sports-portfolio` main-branch GitHub source archive. Both page
-  generators use the same archive URL, so rebuilding preserves the links.
-- Rebuilt the presentation from stored results. All 20 Python tests pass,
-  including JavaScript parity checks. Every one of 144 local HTTP targets returns
-  200 both at the repository root and with a simulated `/sports-portfolio/`
-  deployment prefix; these include all assets, results and linked source files.
-- Browser checks confirm the root redirect, the updated GitHub ZIP link, the
-  homepage Analytics filter and the soccer selector loading England's 94-shot
-  summary. No browser warnings or errors were recorded during these checks.
-- The public site and GitHub archive still require publishing the repository's
-  `main` branch and enabling Pages from `/(root)`; live deployment was not part
-  of this local verification.
+Current local verification on November 28, 2026:
+
+- Analytics now features completed sports. Cricket has IPL and MLC sections;
+  NBA and International are hidden pending completed projects. Women's soccer
+  remains accessible from the analytics index, and Sports Media is separate.
+- Every existing individual project route remains. `cricket.html` is the cricket
+  index and preserves its old project/about fragments; `mlc.html` preserves the
+  combined MLC analysis. Findings, charts, full results tables and readable
+  methods remain available.
+- Both page generators remove source/build-file, dataset and project ZIP links.
+  Original-source citations remain. The NFL dataset export is removed; the
+  logger's visitor-created clip-list CSV preview/export still works.
+- `build_pages.py` creates `_site/` from an allowlist: root entry, `.nojekyll`,
+  HTML, styles, browser modules, charts/images and three approved demo JSON files.
+  The current artifact has 103 files. Python, raw data, results CSVs, tests,
+  README/build files and project ZIPs are absent. Synthetic disallowed files
+  and a stale output file were also tested and did not enter the bundle.
+- All 25 tests pass. The suite serves the actual artifact under
+  `/sports-portfolio/`, checks every published file and local page reference,
+  checks every dynamically selected team map and verifies former source,
+  dataset, guide and ZIP URLs return 404 for both GET and HEAD.
+- Browser navigation confirms the root redirect, sport index, IPL/MLC groups,
+  retained soccer route, separate media page and interview link. IPL replay
+  advances from 0/0 to 12/0 with an updated 59.4% probability and SVG chart.
+  NFL 2024 / fourth-and-1 / own territory still reports 78/171 attempts and
+  52/78 conversions. Selecting England loads its 94-shot summary and map.
+  MLC batting methodology expands to its six-row results table; batting and
+  bowling figures load. The shot logger loads three fictional entries and
+  creates the expected CSV preview and browser-local download URL.
+- The browser console reports no warnings/errors. At the browser's 304px
+  content width, the analytics and soccer pages have no horizontal overflow.
+  Normal media-page and analytics-card screenshots were inspected; full-page capture
+  was unavailable, so a full visual sweep was not independently completed.
+- The workflow regenerates pages from stored results, tests them, and uploads
+  only `_site/`. It does not run the raw-data downloader or the project ZIP tool.
+  The one-time remote setting is Settings → Pages → Build and deployment →
+  Source: change Deploy from a branch to GitHub Actions, then run the workflow
+  on main. Deployment has been prepared locally, not pushed or run on GitHub.

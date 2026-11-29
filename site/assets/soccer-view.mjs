@@ -14,4 +14,4 @@ try{
  const head=document.createElement('thead'),hr=document.createElement('tr');for(const label of ['Team','Matches','Shots','Shots / 90','xG / 90','Inside box']){const th=document.createElement('th');th.scope='col';th.textContent=label;hr.append(th);}head.append(hr);table.append(head);
  const tbody=document.createElement('tbody');data.teams.forEach(t=>{const row=document.createElement('tr');for(const text of [t.team.replace(" Women's",''),t.matches,t.shots,fmt(t.shots_per_90),fmt(t.xg_per_90),`${t.inside_box_shots}/${t.shots}`]){const td=document.createElement('td');td.textContent=text;row.append(td);}tbody.append(row);});table.append(tbody);wrap.append(table);$('soccer-all-table').append(wrap);
  $('soccer-team').onchange=render;render();
-}catch(error){$('soccer-team-summary').textContent=error.message+' Start python preview.py to use the local team selector.';}
+}catch(error){$('soccer-team-summary').textContent=error.message+' Please reload the page to try again.';}
