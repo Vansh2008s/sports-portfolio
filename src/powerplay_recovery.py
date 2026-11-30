@@ -8,7 +8,7 @@ from .cricket import deliveries, totals
 from .project_sources import ROOT, verify
 from .pipeline import write_csv, write_json
 from .sports_common import read_json
-from .charts import SVG, INK, MUTED, TEAL, ORANGE
+from .charts import SVG, INK, MUTED, TEAL, ORANGE, slug
 
 
 def matches():
@@ -89,12 +89,15 @@ def chart(data,path,mobile=False):
         records=[r for r in data['matches'] if r['eligible'] and r['bucket']==g['bucket']]
         for j,r in enumerate(records):
             jitter=0 if len(records)==1 else (j/(len(records)-1)-.5)*(32 if mobile else 70)
-            s.circle(x+jitter,y(r['recovery_runs']),5,TEAL)
+            s.begin(slug('pp',r['match_id']),'pt');s.circle(x+jitter,y(r['recovery_runs']),5,TEAL)
             title=escape(f'{r["batting_team"]} v {r["opponent"]}, {r["date"]}: PP {r["powerplay_runs"]}/{r["powerplay_wickets"]}; overs 7–10 {r["recovery_runs"]} runs, {r["recovery_wickets"]} wickets')
-            s.parts[-1]=s.parts[-1].replace('/>',f'><title>{title}</title></circle>')
+            s.parts[-1]=s.parts[-1].replace('/>',f'><title>{title}</title></circle>');s.end()
+        s.begin(slug('ppg',g['bucket']),'bar')
+        s.parts.append(f'<rect x="{x-26}" y="{y(g["mean_runs"])-9}" width="52" height="18" fill="#000" fill-opacity="0"/><rect x="{x-40}" y="{bottom+12}" width="80" height="52" fill="#000" fill-opacity="0"/>')
         s.line(x-15,y(g['mean_runs']),x+15,y(g['mean_runs']),ORANGE)
         s.text(x,bottom+31,g['label']+(' *' if g['small_sample'] else ''),18,weight=700,anchor='middle')
         s.text(x,bottom+56,f'n={g["innings"]}',16,MUTED,anchor='middle')
+        s.end()
     s.text(width/2,bottom+87,'Wickets lost in overs 1–6',17,weight=700,anchor='middle')
     s.text(18,height-43,'Dots = innings · orange bar = mean · line = range',14,MUTED)
     s.text(18,height-17,'* One innings: no stable three-plus-wicket estimate.',14,MUTED)

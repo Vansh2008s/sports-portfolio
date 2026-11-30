@@ -8,6 +8,6 @@ from src.figures import build_figures
 if __name__ == '__main__':
     legacy=read_json(ROOT/'results/analysis.json')
     build_presentation(legacy)
-    build_sports_site(legacy, *[read_json(ROOT/f'results/sports/{name}.json') for name in ('chase','nfl','soccer')])
     build_figures()
+    build_sports_site(legacy, *[read_json(ROOT/f'results/sports/{name}.json') for name in ('chase','nfl','soccer')])
     print('Rebuilt all portfolio pages from verified result files.')

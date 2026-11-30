@@ -5,7 +5,7 @@ import math
 from collections import Counter, defaultdict
 from .project_sources import ROOT, verify
 from .sports_common import OUT, ASSETS, write_csv, write_json, read_json
-from .charts import SVG, TEAL, BLUE, MUTED
+from .charts import SVG, TEAL, BLUE, MUTED, slug
 from .nfl import flag
 
 INPUT = 'data/sports/nfl/play_by_play_2024.csv.gz'
@@ -167,14 +167,18 @@ def chart(data, mobile=False):
     s.rect(left,80,12,12,BLUE); s.text(left+20,92,'Rest of league, reweighted',17)
     for i, r in enumerate(data['downs']):
         y = 135+i*(195 if mobile else 140)
+        s.begin(slug('ed',r['down']),'bar')
         s.text(left,y,LABELS['down'][r['down']],23,weight=700)
+        s.end()
         start = left if mobile else 200
         top = y+17 if mobile else y-15
         scale = 290 if mobile else 560
         for j, (key, color) in enumerate((('run_rate',TEAL),('expected_run_rate',BLUE))):
             width=r[key]*scale
+            s.begin(slug('ed',r['down'],'bal' if j==0 else 'rest'),'bar')
             s.rect(start,top+j*35,width,25,color,2)
             s.text(start+width+8,top+20+j*35,f'{r[key]:.1%}',19,weight=700)
+            s.end()
         s.text(left,y+111 if mobile else y+79,f'n={r["matched"]} Baltimore · Δ {r["gap"]*100:+.1f} pp',17,MUTED)
     s.text(left,535 if mobile else 428,'Run + dropback = 100% · regulation only',17,MUTED)
     s.shift(24)

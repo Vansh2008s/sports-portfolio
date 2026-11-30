@@ -20,46 +20,76 @@
 <text x="292" y="499" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">Other teams, excluding Seattle: 42.2%</text>
 <line x1="262" y1="516" x2="284" y2="516" stroke="#0f766e" stroke-dasharray="2 4"/>
 <text x="292" y="521" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">Seattle pooled: 39.7%</text>
+<g class="mk" data-mark="sc-1528557" data-kind="bar">
+<rect x="0" y="56" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="81" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/18 · v Texas Super Kings</text>
 <line x1="262" y1="76" x2="574.5" y2="76" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="574.5" cy="76" r="6" fill="#0f766e"/>
 <text x="586.5" y="81" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">41.7%</text>
+</g>
+<g class="mk" data-mark="sc-1528559" data-kind="bar">
+<rect x="0" y="94" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="119" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/19 · v Washington Freedom</text>
 <line x1="262" y1="114" x2="407.8333333333333" y2="114" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="407.8333333333333" cy="114" r="6" fill="#0f766e"/>
 <text x="419.8333333333333" y="119" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">19.4%</text>
+</g>
+<g class="mk" data-mark="sc-1528562" data-kind="bar">
+<rect x="0" y="132" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="157" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/21 · v Los Angeles Knight Riders</text>
 <line x1="262" y1="152" x2="616.1666666666667" y2="152" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="616.1666666666667" cy="152" r="6" fill="#0f766e"/>
 <text x="628.1666666666667" y="157" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">47.2%</text>
+</g>
+<g class="mk" data-mark="sc-1528565" data-kind="bar">
+<rect x="0" y="170" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="195" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/25 · v Washington Freedom</text>
 <line x1="262" y1="190" x2="449.5" y2="190" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="449.5" cy="190" r="6" fill="#0f766e"/>
 <text x="461.5" y="195" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">25.0%</text>
+</g>
+<g class="mk" data-mark="sc-1528567" data-kind="bar">
+<rect x="0" y="208" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="233" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/26 · v San Francisco Unicorns</text>
 <line x1="262" y1="228" x2="449.5" y2="228" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="449.5" cy="228" r="6" fill="#0f766e"/>
 <text x="461.5" y="233" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">25.0%</text>
+</g>
+<g class="mk" data-mark="sc-1528570" data-kind="bar">
+<rect x="0" y="246" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="271" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">06/28 · v Los Angeles Knight Riders</text>
 <line x1="262" y1="266" x2="741.1666666666666" y2="266" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="741.1666666666666" cy="266" r="6" fill="#0f766e"/>
 <text x="753.1666666666666" y="271" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">63.9%</text>
+</g>
+<g class="mk" data-mark="sc-1528573" data-kind="bar">
+<rect x="0" y="284" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="309" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/02 · v MI New York</text>
 <line x1="262" y1="304" x2="616.1666666666667" y2="304" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="616.1666666666667" cy="304" r="6" fill="#0f766e"/>
 <text x="628.1666666666667" y="309" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">47.2%</text>
+</g>
+<g class="mk" data-mark="sc-1528577" data-kind="bar">
+<rect x="0" y="322" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="347" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/05 · v Texas Super Kings</text>
 <line x1="262" y1="342" x2="741.1666666666666" y2="342" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="741.1666666666666" cy="342" r="6" fill="#0f766e"/>
 <text x="753.1666666666666" y="347" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">63.9%</text>
+</g>
+<g class="mk" data-mark="sc-1528581" data-kind="bar">
+<rect x="0" y="360" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="385" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/10 · v MI New York</text>
 <line x1="262" y1="380" x2="491.1666666666667" y2="380" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="491.1666666666667" cy="380" r="6" fill="#0f766e"/>
 <text x="503.1666666666667" y="385" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">30.6%</text>
+</g>
+<g class="mk" data-mark="sc-1528584" data-kind="bar">
+<rect x="0" y="398" width="940" height="34" fill="#000" fill-opacity="0"/>
 <text x="28" y="423" font-size="13.4" fill="#1f2328" font-weight="400" text-anchor="start">07/11 · v San Francisco Unicorns</text>
 <line x1="262" y1="418" x2="512.0" y2="418" stroke="#9ccfc8" stroke-dasharray=""/>
 <circle cx="512.0" cy="418" r="6" fill="#0f766e"/>
 <text x="524.0" y="423" font-size="12.6" fill="#1f2328" font-weight="600" text-anchor="start">33.3%</text>
+</g>
 <text x="28" y="550" font-size="12.5" fill="#57606a" font-weight="400" text-anchor="start">Every row is Seattle Orcas batting; the named opponent is the bowling side. Each powerplay is 36 legal balls.</text>
 <text x="28" y="572" font-size="12.5" fill="#57606a" font-weight="400" text-anchor="start">Benchmark: 48 other-team innings (1,728 balls) excluding Seattle, including Texas Super Kings. Lower = fewer scoreless legal deliveries.</text>
 </svg>

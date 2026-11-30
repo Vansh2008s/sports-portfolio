@@ -19,16 +19,26 @@
 <text x="68" y="76" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">100%</text>
 <text x="530" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">100%</text>
 <line x1="80" y1="370" x2="530" y2="70" stroke="#3f5f9e" stroke-dasharray="6 6"/>
+<g class="mk" data-mark="cal-0" data-kind="pt">
 <circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#0f766e"/>
 <text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=232</text>
+</g>
+<g class="mk" data-mark="cal-0-2" data-kind="pt">
 <circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#0f766e"/>
 <text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=327</text>
+</g>
+<g class="mk" data-mark="cal-0-4" data-kind="pt">
 <circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#0f766e"/>
 <text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=270</text>
+</g>
+<g class="mk" data-mark="cal-0-6" data-kind="pt">
 <circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#0f766e"/>
 <text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=263</text>
+</g>
+<g class="mk" data-mark="cal-0-8" data-kind="pt">
 <circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#0f766e"/>
 <text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=178</text>
+</g>
 <text x="80" y="429" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
 </g>
 </svg>

@@ -15,82 +15,224 @@
 <line x1="354" y1="90.0" x2="354" y2="189.39999999999998" stroke="#93a7af" stroke-dasharray=""/>
 <polyline points="228.0,126.75 227.9861836902405,127.6295012541876 227.9447483959916,128.50813454682077 227.87573500888624,129.3850327729184 227.77921163680537,130.25933053980052 227.65527353666386,131.13016502112646 227.5040430204033,131.99667680840028 227.32566933428492,132.8580107591032 227.12032851160166,133.71331684061593 226.8882231989544,134.56175096909843 226.6295824562643,135.40247584249852 226.34466153071833,136.23466176686816 226.03374160487104,137.05748747517097 225.69712951915147,137.87014093777384 225.33515746904857,138.67182016382202 224.9481826772743,139.4617339927073 224.5365870412282,140.23910287484802 224.10077675611043,141.0031596410104 223.64118191405643,141.7531502594119 223.15825607968773,142.48833457985967 222.65247584249852,143.20798706418924 222.12434034651932,143.91139750228334 221.57437079772208,144.5978717129633 221.00310994965287,145.26673222906226 220.41112156779954,145.91731896600328 219.79898987322335,146.54898987322332 219.16731896600328,147.1611215677995 218.51673222906226,147.75310994965287 217.84787171296333,148.3243707977221 217.16139750228334,148.87434034651932 216.45798706418924,149.40247584249852 215.73833457985964,149.90825607968773 215.0031502594119,150.39118191405643 214.25315964101037,150.8507767561104 213.48910287484802,151.2865870412282 212.7117339927073,151.6981826772743 211.92182016382205,152.08515746904854 211.12014093777384,152.44712951915147 210.307487475171,152.78374160487104 209.48466176686816,153.09466153071833 208.65247584249852,153.3795824562643 207.81175096909843,153.6382231989544 206.96331684061593,153.87032851160166 206.1080107591032,154.07566933428492 205.2466768084003,154.2540430204033 204.38016502112646,154.40527353666386 203.50933053980052,154.52921163680537 202.6350327729184,154.62573500888624 201.75813454682077,154.6947483959916 200.8795012541876,154.7361836902405 200.0,154.75 199.1204987458124,154.7361836902405 198.24186545317923,154.6947483959916 197.3649672270816,154.62573500888624 196.49066946019948,154.52921163680537 195.61983497887354,154.40527353666386 194.7533231915997,154.2540430204033 193.8919892408968,154.07566933428492 193.03668315938407,153.87032851160166 192.18824903090157,153.6382231989544 191.34752415750148,153.3795824562643 190.51533823313184,153.09466153071833 189.69251252482903,152.78374160487104 188.87985906222616,152.44712951915147 188.07817983617795,152.08515746904854 187.2882660072927,151.6981826772743 186.51089712515198,151.2865870412282 185.74684035898963,150.8507767561104 184.9968497405881,150.3911819140564 184.26166542014036,149.90825607968773 183.54201293581076,149.40247584249852 182.83860249771664,148.87434034651932 182.15212828703667,148.3243707977221 181.48326777093777,147.75310994965287 180.83268103399672,147.1611215677995 180.20101012677665,146.54898987322332 179.5888784322005,145.91731896600328 178.99689005034713,145.26673222906226 178.42562920227792,144.5978717129633 177.87565965348068,143.91139750228334 177.34752415750148,143.20798706418924 176.84174392031227,142.48833457985967 176.3588180859436,141.7531502594119 175.89922324388957,141.0031596410104 175.4634129587718,140.23910287484802 175.0518173227257,139.4617339927073 174.66484253095146,138.67182016382205 174.30287048084855,137.87014093777387 173.966258395129,137.057487475171 173.65533846928167,136.23466176686816 173.3704175437357,135.40247584249852 173.1117768010456,134.56175096909843 172.87967148839834,133.71331684061596 172.67433066571508,132.8580107591032 172.4959569795967,131.99667680840028 172.34472646333614,131.13016502112646 172.22078836319463,130.25933053980052 172.12426499111376,129.3850327729184 172.0552516040084,128.50813454682077 172.0138163097595,127.6295012541876 172.0,126.75" fill="none" stroke="#93a7af"/>
 <polyline points="352.5767065199619,192.77583681803227 350.42749747247575,197.53580722269334 348.1298346463161,202.22592058169965 345.6859855572923,206.84154831941018 343.0983619894056,211.37813536849922 340.36951761471005,215.83120466525818 337.5021454731459,220.1963615679167 334.499075314835,224.46929819362367 331.36327080745855,228.64579766980734 328.09782661147494,232.72173829571966 324.70596532606385,236.69309761005712 321.19103430880966,240.55595636064447 317.55650237226354,244.30650237226354 313.8059563606445,247.94103430880966 309.9430976100571,251.4559653260639 305.97173829571966,254.84782661147497 301.89579766980734,258.11327080745855 297.7192981936237,261.249075314835 293.4463615679167,264.2521454731459 289.0812046652582,267.11951761471 284.6281353684992,269.84836198940565 280.09154831941015,272.4359855572924 275.47592058169965,274.8798346463161 270.7858072226933,277.17749747247575 266.02583681803225,279.3267065199619 261.2007068838277,281.32534077892177 256.3151792407797,283.17142783864 251.374075314835,284.86314583406926 246.38227137902192,286.39882524379175 241.3446937411571,287.7769505376349 236.2663138821752,288.9961616723167 231.15214354987674,290.0552554336445 226.0072298129384,290.95318662394163 220.83665008006562,291.6890690935319 215.645507089203,292.26217661526204 210.4389238717484,292.67194360120016 205.22203869673885,292.9179656608029 200.0,293.0 194.77796130326118,292.9179656608029 189.56107612825164,292.67194360120016 184.35449291079698,292.26217661526204 179.16334991993443,291.68906909353194 173.99277018706164,290.95318662394163 168.8478564501233,290.0552554336445 163.73368611782482,288.99616167231676 158.65530625884287,287.7769505376349 153.61772862097817,286.3988252437918 148.62592468516505,284.8631458340693 143.68482075922032,283.17142783864 138.79929311617232,281.3253407789218 133.9741631819677,279.3267065199619 129.21419277730666,277.1774974724757 124.52407941830035,274.87983464631617 119.90845168058982,272.43598555729227 115.37186463150077,269.84836198940565 110.91879533474177,267.11951761471 106.55363843208328,264.2521454731459 102.28070180637636,261.249075314835 98.10420233019263,258.11327080745855 94.02826170428033,254.84782661147497 90.0569023899429,251.4559653260639 86.1940436393555,247.94103430880966 82.44349762773649,244.30650237226354 78.80896569119037,240.55595636064453 75.2940346739361,236.69309761005712 71.90217338852506,232.7217382957197 68.63672919254145,228.64579766980734 65.500924685165,224.46929819362367 62.49785452685414,220.19636156791674 59.63048238529003,215.83120466525824 56.901638010594354,211.37813536849922 54.31401444270768,206.84154831941015 51.87016535368386,202.22592058169965 49.57250252752429,197.53580722269336 47.42329348003818,192.77583681803236" fill="none" stroke="#93a7af"/>
+<g class="mk" data-mark="bin-2-22-2-25" data-kind="pt" data-value="2">
 <circle cx="40.39999999999999" cy="111.0" r="1.085303927655574" fill="#a5b1b6"><title>2-point bin: 3/5 made; rest 40/86</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-22-2-25" data-kind="pt" data-value="3">
 <circle cx="51.60000000000001" cy="111.0" r="4.853626716970755" fill="#b4541f"><title>3-point bin: 36/100 made; rest 1825/4639</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-22-3-75" data-kind="pt" data-value="2">
 <circle cx="40.39999999999999" cy="153.0" r="1.085303927655574" fill="#a5b1b6"><title>2-point bin: 3/5 made; rest 64/161</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-22-3-75" data-kind="pt" data-value="3">
 <circle cx="51.60000000000001" cy="153.0" r="7.581607298638543" fill="#0f766e"><title>3-point bin: 109/244 made; rest 2230/5831</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-22-9-75" data-kind="pt" data-value="2">
 <circle cx="40.39999999999999" cy="195.0" r="0.8406728074767075" fill="#a5b1b6"><title>2-point bin: 1/3 made; rest 32/74</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-22-9-75" data-kind="pt" data-value="3">
 <circle cx="51.60000000000001" cy="195.0" r="4.4484223651156976" fill="#0f766e"><title>3-point bin: 31/84 made; rest 780/2159</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-22-15-75" data-kind="pt" data-value="3">
 <circle cx="51.60000000000001" cy="237.0" r="5.783763746637917" fill="#b4541f"><title>3-point bin: 48/142 made; rest 1398/3863</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-22-21-75" data-kind="pt" data-value="3">
 <circle cx="51.60000000000001" cy="279.0" r="2.522018422430122" fill="#0f766e"><title>3-point bin: 12/27 made; rest 161/433</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-16-2-25" data-kind="pt" data-value="2">
 <circle cx="82.39999999999999" cy="111.0" r="1.534851533787301" fill="#a5b1b6"><title>2-point bin: 8/10 made; rest 148/360</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-16-3-75" data-kind="pt" data-value="2">
 <circle cx="82.39999999999999" cy="153.0" r="3.2918898009408606" fill="#0f766e"><title>2-point bin: 25/46 made; rest 383/990</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-16-9-75" data-kind="pt" data-value="2">
 <circle cx="82.39999999999999" cy="195.0" r="1.8798015443535112" fill="#a5b1b6"><title>2-point bin: 7/15 made; rest 291/685</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-16-15-75" data-kind="pt" data-value="2">
 <circle cx="82.39999999999999" cy="237.0" r="1.681345614953415" fill="#a5b1b6"><title>2-point bin: 6/12 made; rest 146/382</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-16-15-75" data-kind="pt" data-value="3">
 <circle cx="93.60000000000001" cy="237.0" r="3.7596030887070224" fill="#0f766e"><title>3-point bin: 23/60 made; rest 772/2159</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-16-21-75" data-kind="pt" data-value="3">
 <circle cx="93.60000000000001" cy="279.0" r="10.666942103815593" fill="#0f766e"><title>3-point bin: 200/483 made; rest 3173/8842</title></circle>
 <text x="93.60000000000001" y="284.0" font-size="14" fill="#fff" font-weight="600" text-anchor="middle">483</text>
+</g>
+<g class="mk" data-mark="bin-3-16-27-75" data-kind="pt" data-value="3">
 <circle cx="93.60000000000001" cy="321.0" r="2.9919764499278863" fill="#0f766e"><title>3-point bin: 13/38 made; rest 162/506</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-16-33-75" data-kind="pt" data-value="3">
 <circle cx="93.60000000000001" cy="363.0" r="0.6864064729836441" fill="#a5b1b6"><title>3-point bin: 1/2 made; rest 6/32</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-10-2-25" data-kind="pt" data-value="2">
 <circle cx="124.39999999999999" cy="111.0" r="1.3728129459672882" fill="#a5b1b6"><title>2-point bin: 2/8 made; rest 241/584</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-10-3-75" data-kind="pt" data-value="2">
 <circle cx="124.39999999999999" cy="153.0" r="3.821749498694182" fill="#b4541f"><title>2-point bin: 25/62 made; rest 1008/2466</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-10-9-75" data-kind="pt" data-value="2">
 <circle cx="124.39999999999999" cy="195.0" r="4.259040159111332" fill="#b4541f"><title>2-point bin: 32/77 made; rest 876/1990</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-10-15-75" data-kind="pt" data-value="2">
 <circle cx="124.39999999999999" cy="237.0" r="3.9431049850437563" fill="#b4541f"><title>2-point bin: 28/66 made; rest 775/1826</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-10-21-75" data-kind="pt" data-value="2">
 <circle cx="124.39999999999999" cy="279.0" r="1.6097658692636498" fill="#a5b1b6"><title>2-point bin: 3/11 made; rest 59/183</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-10-21-75" data-kind="pt" data-value="3">
 <circle cx="135.60000000000002" cy="279.0" r="7.066987172218986" fill="#0f766e"><title>3-point bin: 79/212 made; rest 1927/5242</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-10-27-75" data-kind="pt" data-value="3">
 <circle cx="135.60000000000002" cy="321.0" r="5.844540516255648" fill="#0f766e"><title>3-point bin: 52/145 made; rest 766/2232</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-4-2-25" data-kind="pt" data-value="2">
 <circle cx="166.4" cy="111.0" r="4.8292976077909495" fill="#0f766e"><title>2-point bin: 67/99 made; rest 2931/4698</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-4-3-75" data-kind="pt" data-value="2">
 <circle cx="166.4" cy="153.0" r="11.86907747046922" fill="#b4541f"><title>2-point bin: 288/598 made; rest 8669/17645</title></circle>
 <text x="166.4" y="158.0" font-size="14" fill="#fff" font-weight="600" text-anchor="middle">598</text>
+</g>
+<g class="mk" data-mark="bin-2-4-9-75" data-kind="pt" data-value="2">
 <circle cx="166.4" cy="195.0" r="5.783763746637917" fill="#0f766e"><title>2-point bin: 68/142 made; rest 2366/5255</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-4-15-75" data-kind="pt" data-value="2">
 <circle cx="166.4" cy="237.0" r="4.259040159111332" fill="#0f766e"><title>2-point bin: 36/77 made; rest 973/2251</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-4-21-75" data-kind="pt" data-value="2">
 <circle cx="166.4" cy="279.0" r="1.75" fill="#a5b1b6"><title>2-point bin: 7/13 made; rest 191/468</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-4-21-75" data-kind="pt" data-value="3">
 <circle cx="177.6" cy="279.0" r="2.276552724557968" fill="#0f766e"><title>3-point bin: 12/22 made; rest 307/855</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-4-27-75" data-kind="pt" data-value="3">
 <circle cx="177.6" cy="321.0" r="6.402373358012215" fill="#b4541f"><title>3-point bin: 55/174 made; rest 1541/4349</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-4-33-75" data-kind="pt" data-value="3">
 <circle cx="177.6" cy="363.0" r="0.8406728074767075" fill="#a5b1b6"><title>3-point bin: 0/3 made; rest 16/67</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-2-2-25" data-kind="pt" data-value="2">
 <circle cx="208.4" cy="111.0" r="11.967905799711545" fill="#0f766e"><title>2-point bin: 451/608 made; rest 14828/20237</title></circle>
 <text x="208.4" y="116.0" font-size="14" fill="#fff" font-weight="600" text-anchor="middle">608</text>
+</g>
+<g class="mk" data-mark="bin-2-2-3-75" data-kind="pt" data-value="2">
 <circle cx="208.4" cy="153.0" r="17.5" fill="#0f766e"><title>2-point bin: 870/1300 made; rest 23878/40505</title></circle>
 <text x="208.4" y="158.0" font-size="14" fill="#fff" font-weight="600" text-anchor="middle">1300</text>
+</g>
+<g class="mk" data-mark="bin-2-2-9-75" data-kind="pt" data-value="2">
 <circle cx="208.4" cy="195.0" r="6.439063477054599" fill="#b4541f"><title>2-point bin: 74/176 made; rest 3799/8297</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-2-15-75" data-kind="pt" data-value="2">
 <circle cx="208.4" cy="237.0" r="4.553105449115936" fill="#0f766e"><title>2-point bin: 44/88 made; rest 1419/3144</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-2-21-75" data-kind="pt" data-value="2">
 <circle cx="208.4" cy="279.0" r="1.4560880150912265" fill="#a5b1b6"><title>2-point bin: 4/9 made; rest 284/668</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-2-21-75" data-kind="pt" data-value="3">
 <circle cx="219.6" cy="279.0" r="1.941450686788302" fill="#a5b1b6"><title>3-point bin: 8/16 made; rest 180/497</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-2-27-75" data-kind="pt" data-value="3">
 <circle cx="219.6" cy="321.0" r="7.215434844830906" fill="#0f766e"><title>3-point bin: 87/221 made; rest 1909/5320</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-2-33-75" data-kind="pt" data-value="3">
 <circle cx="219.6" cy="363.0" r="0.970725343394151" fill="#a5b1b6"><title>3-point bin: 1/4 made; rest 18/98</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-8-2-25" data-kind="pt" data-value="2">
 <circle cx="250.40000000000003" cy="111.0" r="1.3728129459672882" fill="#a5b1b6"><title>2-point bin: 4/8 made; rest 228/569</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-8-3-75" data-kind="pt" data-value="2">
 <circle cx="250.40000000000003" cy="153.0" r="5.090526646473972" fill="#b4541f"><title>2-point bin: 44/110 made; rest 1819/4271</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-8-9-75" data-kind="pt" data-value="2">
 <circle cx="250.40000000000003" cy="195.0" r="4.755563543407302" fill="#0f766e"><title>2-point bin: 47/96 made; rest 1358/3046</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-8-15-75" data-kind="pt" data-value="2">
 <circle cx="250.40000000000003" cy="237.0" r="4.780267935844343" fill="#b4541f"><title>2-point bin: 38/97 made; rest 934/2283</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-8-21-75" data-kind="pt" data-value="2">
 <circle cx="250.40000000000003" cy="279.0" r="1.2841489249843498" fill="#a5b1b6"><title>2-point bin: 2/7 made; rest 120/299</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-8-21-75" data-kind="pt" data-value="3">
 <circle cx="261.59999999999997" cy="279.0" r="5.2275159566397384" fill="#b4541f"><title>3-point bin: 39/116 made; rest 1179/3170</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-8-27-75" data-kind="pt" data-value="3">
 <circle cx="261.59999999999997" cy="321.0" r="5.7633624000097505" fill="#0f766e"><title>3-point bin: 55/141 made; rest 1067/3010</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-8-33-75" data-kind="pt" data-value="3">
 <circle cx="261.59999999999997" cy="363.0" r="0.4853626716970755" fill="#a5b1b6"><title>3-point bin: 0/1 made; rest 7/39</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-8-39-75" data-kind="pt" data-value="3">
 <circle cx="261.59999999999997" cy="405.0" r="0.4853626716970755" fill="#a5b1b6"><title>3-point bin: 0/1 made; rest 1/8</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-14-2-25" data-kind="pt" data-value="2">
 <circle cx="292.40000000000003" cy="111.0" r="1.4560880150912265" fill="#a5b1b6"><title>2-point bin: 1/9 made; rest 275/608</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-14-3-75" data-kind="pt" data-value="2">
 <circle cx="292.40000000000003" cy="153.0" r="3.7908036493192716" fill="#b4541f"><title>2-point bin: 21/61 made; rest 672/1566</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-14-9-75" data-kind="pt" data-value="2">
 <circle cx="292.40000000000003" cy="195.0" r="3.107837487088706" fill="#0f766e"><title>2-point bin: 17/41 made; rest 493/1260</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-14-15-75" data-kind="pt" data-value="2">
 <circle cx="292.40000000000003" cy="237.0" r="2.658440838594625" fill="#0f766e"><title>2-point bin: 14/30 made; rest 341/892</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-14-15-75" data-kind="pt" data-value="3">
 <circle cx="303.59999999999997" cy="237.0" r="0.970725343394151" fill="#a5b1b6"><title>3-point bin: 2/4 made; rest 71/206</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-14-21-75" data-kind="pt" data-value="2">
 <circle cx="292.40000000000003" cy="279.0" r="0.4853626716970755" fill="#a5b1b6"><title>2-point bin: 0/1 made; rest 18/46</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-14-21-75" data-kind="pt" data-value="3">
 <circle cx="303.59999999999997" cy="279.0" r="10.689004055210557" fill="#0f766e"><title>3-point bin: 183/485 made; rest 3378/9285</title></circle>
 <text x="303.59999999999997" y="284.0" font-size="14" fill="#fff" font-weight="600" text-anchor="middle">485</text>
+</g>
+<g class="mk" data-mark="bin-3-14-27-75" data-kind="pt" data-value="3">
 <circle cx="303.59999999999997" cy="321.0" r="2.9919764499278863" fill="#0f766e"><title>3-point bin: 16/38 made; rest 291/884</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-14-33-75" data-kind="pt" data-value="3">
 <circle cx="303.59999999999997" cy="363.0" r="0.6864064729836441" fill="#a5b1b6"><title>3-point bin: 0/2 made; rest 4/31</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-20-2-25" data-kind="pt" data-value="2">
 <circle cx="334.40000000000003" cy="111.0" r="1.1888908858518255" fill="#a5b1b6"><title>2-point bin: 1/6 made; rest 62/156</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-2-25" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="111.0" r="3.59954591153256" fill="#b4541f"><title>3-point bin: 17/55 made; rest 566/1437</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-20-3-75" data-kind="pt" data-value="2">
 <circle cx="334.40000000000003" cy="153.0" r="1.534851533787301" fill="#a5b1b6"><title>2-point bin: 5/10 made; rest 117/297</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-3-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="153.0" r="4.259040159111332" fill="#0f766e"><title>3-point bin: 32/77 made; rest 1002/2585</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-20-9-75" data-kind="pt" data-value="2">
 <circle cx="334.40000000000003" cy="195.0" r="1.1888908858518255" fill="#a5b1b6"><title>2-point bin: 3/6 made; rest 63/163</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-9-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="195.0" r="4.118438837901865" fill="#0f766e"><title>3-point bin: 32/72 made; rest 606/1598</title></circle>
+</g>
+<g class="mk" data-mark="bin-2-20-15-75" data-kind="pt" data-value="2">
 <circle cx="334.40000000000003" cy="237.0" r="0.6864064729836441" fill="#a5b1b6"><title>2-point bin: 1/2 made; rest 5/16</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-15-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="237.0" r="6.493709974334335" fill="#0f766e"><title>3-point bin: 66/179 made; rest 1704/4653</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-21-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="279.0" r="4.175247574419068" fill="#0f766e"><title>3-point bin: 28/74 made; rest 670/1850</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-27-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="321.0" r="0.970725343394151" fill="#a5b1b6"><title>3-point bin: 0/4 made; rest 13/63</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-20-39-75" data-kind="pt" data-value="3">
 <circle cx="345.59999999999997" cy="405.0" r="0.4853626716970755" fill="#a5b1b6"><title>3-point bin: 0/1 made; rest 0/10</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-24-2-25" data-kind="pt" data-value="3">
 <circle cx="373.59999999999997" cy="111.0" r="3.031088913245535" fill="#0f766e"><title>3-point bin: 20/39 made; rest 711/1674</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-24-3-75" data-kind="pt" data-value="3">
 <circle cx="373.59999999999997" cy="153.0" r="5.964236362235771" fill="#0f766e"><title>3-point bin: 73/151 made; rest 1410/3656</title></circle>
+</g>
+<g class="mk" data-mark="bin-3-24-9-75" data-kind="pt" data-value="3">
 <circle cx="373.59999999999997" cy="195.0" r="3.5666726575554764" fill="#0f766e"><title>3-point bin: 20/54 made; rest 326/937</title></circle>
+</g>
 <circle cx="200" cy="126.75" r="5.25" fill="#1f2328"/>
 <circle cx="23" cy="455" r="5" fill="#0f766e"/>
 <text x="38" y="461" font-size="14.7" fill="#57606a" font-weight="400" text-anchor="start">Above rest-of-league FG%</text>

@@ -7,17 +7,29 @@
 <text x="48" y="65" font-size="14.3" fill="#1f2328" font-weight="400" text-anchor="start">Baltimore</text>
 <rect x="28" y="80" width="12" height="12" rx="0" fill="#3f5f9e"/>
 <text x="48" y="92" font-size="14.3" fill="#1f2328" font-weight="400" text-anchor="start">Rest of league, reweighted</text>
+<g class="mk" data-mark="ed-1" data-kind="bar">
 <text x="28" y="135" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">First down</text>
+</g>
+<g class="mk" data-mark="ed-1-bal" data-kind="bar">
 <rect x="200" y="120" width="312.5" height="25" rx="2" fill="#0f766e"/>
 <text x="520.5" y="140" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">55.8%</text>
+</g>
+<g class="mk" data-mark="ed-1-rest" data-kind="bar">
 <rect x="200" y="155" width="290.0497754326766" height="25" rx="2" fill="#3f5f9e"/>
 <text x="498.0497754326766" y="175" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">51.8%</text>
+</g>
 <text x="28" y="214" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">n=448 Baltimore · Δ +4.0 pp</text>
+<g class="mk" data-mark="ed-2" data-kind="bar">
 <text x="28" y="275" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">Second down</text>
+</g>
+<g class="mk" data-mark="ed-2-bal" data-kind="bar">
 <rect x="200" y="260" width="256.9620253164557" height="25" rx="2" fill="#0f766e"/>
 <text x="464.9620253164557" y="280" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">45.9%</text>
+</g>
+<g class="mk" data-mark="ed-2-rest" data-kind="bar">
 <rect x="200" y="295" width="223.14800259883341" height="25" rx="2" fill="#3f5f9e"/>
 <text x="431.1480025988334" y="315" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">39.8%</text>
+</g>
 <text x="28" y="354" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">n=316 Baltimore · Δ +6.0 pp</text>
 <text x="28" y="428" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">Run + dropback = 100% · regulation only</text>
 </g>

@@ -7,7 +7,7 @@ import tarfile
 from .project_sources import ROOT, verify
 from .pipeline import write_csv, write_json
 from .sports_common import read_json
-from .charts import SVG, INK, MUTED, TEAL, BLUE, ORANGE
+from .charts import SVG, INK, MUTED, TEAL, BLUE, ORANGE, slug
 
 TEAM = 'Boston Celtics'
 ZONES = ('Restricted Area', 'In The Paint (Non-RA)', 'Mid-Range', 'Left Corner 3',
@@ -92,6 +92,10 @@ def summarize(rows):
                 {'game_id': gid, 'date': date, **dict(c)} for (gid, date), c in sorted(game_rows.items())]
 
 
+def bin_id(b):
+    return slug('bin', b['value'], b['x'], b['y'])
+
+
 def chart(data, path, mobile=False):
     width = 400 if mobile else 940
     height = 690 if mobile else 720
@@ -114,6 +118,7 @@ def chart(data, path, mobile=False):
     # Two/three-point sub-bins are offset slightly so their counts remain distinct.
     for b in data['bins']:
         x,y=point(b['x']+(0.8 if b['value']==3 else -0.8),b['y'])
+        s.begin(bin_id(b),'pt',value=b['value'])
         enough=b['attempts']>=20 and b['rest_attempts']>=50 and b['fg_gap'] is not None
         color=TEAL if enough and b['fg_gap']>=0 else ORANGE if enough else '#a5b1b6'
         radius=2.5*scale*math.sqrt(b['attempts']/max(row['attempts'] for row in data['bins']))
@@ -121,6 +126,7 @@ def chart(data, path, mobile=False):
         s.parts[-1] = s.parts[-1].replace('/>', f'><title>{b["value"]}-point bin: {b["made"]}/{b["attempts"]} made; rest {b["rest_made"]}/{b["rest_attempts"]}</title></circle>')
         if b['attempts']>=400:
             s.text(x,y+5,b['attempts'],14 if mobile else 18,'#fff',700,'middle')
+        s.end()
     s.circle(*point(0,0), .75*scale, INK)
     lx,ly=(18,455) if mobile else (680,120)
     for i,(color,label) in enumerate([(TEAL,'Above rest-of-league FG%'),(ORANGE,'Below rest-of-league FG%'),('#a5b1b6','Small location sample')]):

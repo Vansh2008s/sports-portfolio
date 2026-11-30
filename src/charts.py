@@ -3,6 +3,7 @@
 Every chart has title/description text and a dedicated mobile rendering.
 The figures are generated directly from the analysis objects used for CSVs.
 """
+import re
 from html import escape
 from .cricket import PHASES, PHASE_OVERS, TSK
 
@@ -21,6 +22,10 @@ SHORT = {"AF Milne": "A. Milne", "AJ Hosein": "A. Hosein", "AR Lamba": "A. Lamba
          "N Burger": "N. Burger", "PWA Mulder": "W. Mulder", "Shubham Ranjane": "S. Ranjane"}
 
 
+def slug(*parts):
+    return re.sub(r"[^A-Za-z0-9]+", "-", "-".join(str(p) for p in parts)).strip("-")
+
+
 class SVG:
     """Chart canvas. Chart code keeps its original coordinates; this class applies one type scale
     (smaller, uniform sans text) and can crop an in-image headline that the page already supplies."""
@@ -31,6 +36,14 @@ class SVG:
                       f'<title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>',
                       f'<style>text{{font-family:{FONT};font-variant-numeric:tabular-nums}}</style>',
                       f'<rect width="{width}" height="{height}" fill="#fff"/>']
+
+    def begin(self, mark_id, kind="pt", **attrs):
+        """Open a selectable mark. The kit finds marks by data-mark; ids are stable semantic ids."""
+        extra = "".join(f' data-{k.replace("_", "-")}="{escape(str(v))}"' for k, v in attrs.items())
+        self.parts.append(f'<g class="mk" data-mark="{escape(mark_id)}" data-kind="{kind}"{extra}>')
+
+    def end(self):
+        self.parts.append("</g>")
 
     def shift(self, dy):
         """Crop dy units from the top (used after removing a redundant in-image headline)."""
@@ -77,12 +90,16 @@ def batting_chart(data, path, mobile=False):
         for i, phase in enumerate(PHASES):
             a, b = [r for r in data["batting"] if r["phase"] == phase]
             y = 110 + i * 166
+            s.begin(slug("bat", phase), "bar")
             s.text(16, y, f"{phase} · overs {PHASE_OVERS[phase]}", 22, weight=700)
+            s.text(16, y + 111, f'Δ {a["tsk_minus_benchmark_rpo"]:+.2f} R/over · n={a["innings_reached"]} / {b["innings_reached"]}', 19, MUTED)
+            s.end()
             for j, row in enumerate((a, b)):
                 barwidth = row["runs_per_over"] / 12 * 288
+                s.begin(slug("bat", phase, "tsk" if j == 0 else "rest"), "bar")
                 s.rect(16, y + 16 + j * 37, barwidth, 25, [TEAL, BLUE][j], 3)
                 s.text(25 + barwidth, y + 36 + j * 37, f'{row["runs_per_over"]:.2f}', 21, weight=700)
-            s.text(16, y + 111, f'Δ {a["tsk_minus_benchmark_rpo"]:+.2f} R/over · n={a["innings_reached"]} / {b["innings_reached"]}', 19, MUTED)
+                s.end()
         s.text(16, 621, "n = innings reaching each phase", 19, MUTED)
     else:
         s.rect(28, 56, 14, 14, TEAL); s.text(52, 69, "Texas Super Kings", 18)
@@ -94,13 +111,19 @@ def batting_chart(data, path, mobile=False):
         for i, phase in enumerate(PHASES):
             a, b = [r for r in data["batting"] if r["phase"] == phase]
             y = 110 + i * 96
+            s.begin(slug("bat", phase), "bar")
             s.text(28, y + 21, phase, 21, weight=700)
             s.text(28, y + 47, f"Overs {PHASE_OVERS[phase]}", 17, MUTED)
+            s.end()
             for j, row in enumerate((a, b)):
+                s.begin(slug("bat", phase, "tsk" if j == 0 else "rest"), "bar")
                 s.rect(x, y + j * 29, row["runs_per_over"] * scale, 21, [TEAL, BLUE][j], 3)
                 s.text(x + row["runs_per_over"] * scale + 10, y + j * 29 + 17, f'{row["runs_per_over"]:.2f}', 18, weight=700)
+                s.end()
+            s.begin(slug("bat", phase), "bar")
             s.text(918, y + 19, f'Δ {a["tsk_minus_benchmark_rpo"]:+.2f}', 22, ORANGE if i == 1 else INK, 700, "end")
             s.text(918, y + 47, f'n={a["innings_reached"]} / {b["innings_reached"]}', 17, MUTED, anchor="end")
+            s.end()
         s.text(185, 441, "Team runs per over (6 × runs / legal balls)", 18, MUTED)
         s.text(918, 441, "n = innings reached", 17, MUTED, anchor="end")
     s.shift(28)
@@ -121,11 +144,14 @@ def bowling_chart(data, path, mobile=False):
         s.text(x, 126, f'{total} balls', 17 if mobile else 18, MUTED, anchor="middle")
     for i, bowler in enumerate(bowlers):
         y = top + i * rowheight
+        s.begin(slug("bow", bowler), "bar", group=slug(bowler))
         s.text(14 if mobile else 28, y + (33 if mobile else 26), SHORT.get(bowler, bowler) if mobile else bowler, 19, weight=500)
+        s.end()
         for j, phase in enumerate(PHASES):
             row = lookup.get((bowler, phase))
             x = left + j * cell
             share = row["workload_share_pct"] if row else 0
+            s.begin(slug("bow", bowler, phase), "cell", group=slug(bowler), missing="0" if row else "1")
             if share >= 20: fill, textcolor = TEAL, "#fff"
             elif share >= 10: fill, textcolor = "#b5dcd5", INK
             else: fill, textcolor = "#edf4f3", INK
@@ -133,6 +159,7 @@ def bowling_chart(data, path, mobile=False):
             s.text(x + cell / 2, y + (26 if mobile else 19), f'{share:.1f}%' if row else '—', 21 if mobile else 19, textcolor, 700, "middle")
             if row:
                 s.text(x + cell / 2, y + (51 if mobile else 36), f'{row["legal_balls"]} b' + ("*" if row["legal_balls"] < 24 else ""), 18 if mobile else 15, textcolor, anchor="middle")
+            s.end()
     s.text(16 if mobile else 28, height - 29, "* <24 legal balls; small sample. b = legal balls.", 17 if mobile else 18, MUTED)
     s.shift(52)
     s.save(path)
@@ -171,6 +198,8 @@ def scouting_chart(data, path, mobile=False):
     s.line(lx, rows_end + 74, lx + 22, rows_end + 74, TEAL, "2 4"); s.text(lx + 30, rows_end + 79, f'Seattle pooled: {seattle["dot_ball_pct"]:.1f}%', 15, MUTED)
     for i, row in enumerate(matches):
         y = top + i * gap
+        s.begin(slug("sc", row["match_id"]), "bar")
+        s.parts.append(f'<rect x="0" y="{y - 6}" width="{width}" height="{gap - 4}" fill="#000" fill-opacity="0"/>')
         month, day = row["date"][5:].split("-")
         label = f'{month}/{day} · v {row["opponent"]}'
         value = row["dot_ball_pct"]
@@ -184,6 +213,7 @@ def scouting_chart(data, path, mobile=False):
         s.line(left, ly, x, ly, "#9ccfc8")
         s.circle(x, ly, 6, TEAL)
         s.text(x + 12, ly + 5, f"{value:.1f}%", 15, weight=700)
+        s.end()
     bench = f"{other['innings']} other-team innings ({other['legal_balls']:,} balls)"
     lines = (["Every row is Seattle batting; the named opponent", "is the bowling side. Each powerplay is 36 legal balls.",
               f"Benchmark: {bench}", "excluding Seattle, including Texas Super Kings.", "Lower = fewer scoreless legal deliveries."] if mobile else

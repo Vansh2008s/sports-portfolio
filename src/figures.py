@@ -16,7 +16,7 @@ COLOR_MAP = {'#142c3c': INK, '#4c6270': MUTED, '#08766c': TEAL, '#ab421c': ORANG
 def restyle_soccer_map(path):
     """Apply the shared type scale to an existing soccer map and drop its in-image headline."""
     svg = path.read_text(encoding='utf-8')
-    if 'data-v="2"' in svg.split('>', 1)[0]:
+    if 'data-v=' in svg.split('>', 1)[0]:
         return
     mobile = float(re.search(r'viewBox="0 0 ([\d.]+) ', svg).group(1)) <= 480
     # The first three <text> elements are the team name, sample line and legend hint, all in the page.
@@ -200,6 +200,35 @@ def build_figures():
         nfl_early_downs.chart(early, mobile)
     for path in sorted(ASSETS.glob('soccer-*.svg')):
         restyle_soccer_map(path)
+        annotate_soccer_map(path)
     thumb_nba_shots(shots); thumb_nba_lineups(lineups); thumb_chase(chase); thumb_powerplay(recovery)
     thumb_nfl_early(early); thumb_nfl(nfl); thumb_batting(legacy); thumb_bowling(legacy); thumb_scouting(legacy)
     thumb_soccer()
+
+
+def annotate_soccer_map(path):
+    """Mark each category panel and each inside/outside-the-box shot group (v2 -> v3, idempotent).
+
+    Groups are derived from the already-published map geometry; no shot-level values are added.
+    """
+    svg = path.read_text(encoding='utf-8')
+    if 'data-v="2"' not in svg.split('>', 1)[0]:
+        return
+    labels = [(m.start(), 'open' if m.group(1) == 'Open play' else 'set') for m in re.finditer(r'<text [^>]*>(Open play|Set piece) · \d+ shots</text>', svg)]
+    foot = re.search(r'<text [^>]*>Dark outline', svg).start()
+    bounds = [pos for pos, _ in labels] + [foot]
+    out = svg[:bounds[0]]
+    for (start, cat), end in zip(labels, bounds[1:]):
+        seg = svg[start:end]
+        x0, y0, w, h = map(float, re.search(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="3"', seg).groups())
+
+        def wrap(match):
+            px, py = (float(match.group(1)) - x0) / w * 120, (float(match.group(2)) - y0) / h * 80
+            inside = px >= 101.99 and 17.99 <= py <= 62.01
+            goal = 'stroke-width="2"' in match.group(0)
+            return (f'<g class="mk" data-mark="soc-{cat}-{"in" if inside else "out"}" data-kind="grp" data-goal="{int(goal)}">{match.group(0)}</g>')
+        seg = re.sub(r'<circle cx="([\d.]+)" cy="([\d.]+)" r="[\d.]+" fill="#[0-9a-f]{6}" fill-opacity="0.58"[^>]*/>', wrap, seg)
+        out += f'<g class="mk soccer-pn" data-mark="soc-{cat}" data-kind="panel">{seg}</g>'
+    out += svg[foot:]
+    out = out.replace('data-v="2"', 'data-v="3"', 1)
+    path.write_text(out, encoding='utf-8')

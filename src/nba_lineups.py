@@ -7,7 +7,7 @@ import tarfile
 from .nba_shots import shots
 from .project_sources import ROOT, verify
 from .pipeline import write_csv, write_json
-from .charts import SVG, INK, MUTED, TEAL, BLUE
+from .charts import SVG, INK, MUTED, TEAL, BLUE, slug
 
 
 def group_key(ids):
@@ -107,14 +107,19 @@ def chart(data,path,mobile=False):
     for i,r in enumerate(data['top_lineups']):
         y=140+i*(166 if mobile else 92)
         names=r['players'].split(' - ')
+        s.begin(slug('lu',r['group_id']),'bar')
+        s.parts.append(f'<rect x="0" y="{y-22}" width="{width if mobile else 450}" height="{58 if mobile else 52}" fill="#000" fill-opacity="0"/>')
         s.text(18,y,' · '.join(names[:3]),15 if mobile else 17,weight=700)
         s.text(18,y+24,' · '.join(names[3:]),15 if mobile else 17,weight=700)
+        s.end()
         start=18 if mobile else 460;bar_y=y+42 if mobile else y-15
         scale=(350 if mobile else 430)/max_minutes
         x=start
         for q,color in enumerate(colors,1):
             segment=r['quarter_minutes'][str(q)]*scale
-            s.rect(x,bar_y,segment,24,color);x+=segment
+            s.begin(slug('lu',r['group_id'],f'q{q}'),'bar');s.rect(x,bar_y,segment,24,color)
+            if segment<14:s.parts.append(f'<rect x="{x+segment/2-7}" y="{bar_y}" width="14" height="24" fill="#000" fill-opacity="0"/>')
+            s.end();x+=segment
         s.text(start,bar_y+49,f'{r["reconstructed_minutes"]:.1f} reconstructed min · {r["games"]} games',15,MUTED)
     s.text(18,height-65,'Timing = clock differences between recorded events.',16,MUTED)
     s.text(18,height-39,'12 seconds are unassigned; no lineup was guessed.',16,MUTED)
