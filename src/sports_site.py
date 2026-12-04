@@ -8,6 +8,7 @@ from .interactive import figure as ifigure
 from .chart_details import calibration_marks, calibration_keys
 from .sports_common import ASSETS, OUT, read_json, write_json
 from .charts import SVG, TEAL, BLUE, MUTED, INK, slug
+from .social import metadata, build_root_entry
 
 SITE = ROOT / 'site'
 INTERVIEW = 'https://www.youtube.com/watch?v=xYkKd8FuZAs'
@@ -258,6 +259,7 @@ def base(title, body, script=None, section='', name=''):
         active = 'cricket'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} | Shreyansh Maheshwari</title><meta name="description" content="Shreyansh Maheshwari’s sports analytics and sports media portfolio: reproducible analysis, statistical models, practical tools and published interviews.">
+{metadata(title + ' | Shreyansh Maheshwari', name or 'index.html')}
 <link rel="stylesheet" href="assets/portfolio.css?v={css_version}"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="wrap nav"><a class="wordmark" href="index.html">Shreyansh <span>Maheshwari</span></a>
 <nav aria-label="Main navigation"><a {'aria-current="page"' if section=='analytics' else ''} href="analytics.html">Sports Analytics</a><a {'aria-current="page"' if section=='media' else ''} href="media.html">Sports Media</a><a href="index.html#about">About</a></nav></div></header>
@@ -302,6 +304,7 @@ def calibration_chart(chase):
 
 
 def build_sports_site(legacy, chase, nfl, soccer):
+    build_root_entry()
     calibration_chart(chase)
     # Keep the entire old portfolio available; individual project cards retain old fragment IDs.
     old = (SITE / 'index.html').read_text(encoding='utf-8')

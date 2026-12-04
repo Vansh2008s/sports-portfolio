@@ -108,6 +108,24 @@ class PagesDeployment(unittest.TestCase):
                 self.assertEqual(caught.exception.code, 404, path)
                 caught.exception.close()
 
+    def test_crawlers_receive_static_social_tags_and_public_png(self):
+        for path in ('', 'site/', 'site/index.html', 'site/analytics.html'):
+            request = Request(urljoin(self.base, path), headers={'User-Agent': 'LinkedInBot/1.0'})
+            with urlopen(request, timeout=5) as response:
+                html = response.read().decode('utf-8')
+                head = html.split('</head>', 1)[0]
+                for key in ('og:title', 'og:description', 'og:image', 'og:url', 'og:type'):
+                    self.assertIn(f'property="{key}"', head)
+                self.assertIn('name="twitter:card" content="summary_large_image"', head)
+                self.assertIn('https://vansh2008s.github.io/sports-portfolio/site/assets/social-preview.png', head)
+        for method in ('GET', 'HEAD'):
+            request = Request(urljoin(self.base, 'site/assets/social-preview.png'), method=method,
+                              headers={'User-Agent': 'LinkedInBot/1.0'})
+            with urlopen(request, timeout=5) as response:
+                self.assertEqual(response.status, 200)
+                self.assertEqual(response.headers.get_content_type(), 'image/png')
+                self.assertEqual(int(response.headers['Content-Length']), (ROOT/'site/assets/social-preview.png').stat().st_size)
+
     def test_only_completed_sports_and_cricket_groups_are_visible(self):
         analytics = (self.output / 'site/analytics.html').read_text(encoding='utf-8')
         cricket = (self.output / 'site/cricket.html').read_text(encoding='utf-8')

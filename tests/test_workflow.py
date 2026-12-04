@@ -27,7 +27,9 @@ class Links(HTMLParser):
         for key in ('href', 'src', 'srcset'):
             if key in a:
                 self.refs.append(a[key])
-                if tag in {'script', 'img', 'source', 'link'} and urlsplit(a[key]).scheme:
+                # A canonical URL identifies the page; it is not a fetched asset.
+                runtime_asset = tag in {'script', 'img', 'source'} or tag == 'link' and a.get('rel') != 'canonical'
+                if runtime_asset and urlsplit(a[key]).scheme:
                     self.external_assets.append(a[key])
         if tag == 'img':
             self.images.append(a)
