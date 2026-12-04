@@ -18,11 +18,11 @@
 <meta name="twitter:description" content="Sports analytics, statistical models and interactive projects across NBA, NFL, cricket and soccer, plus sports media by Shreyansh Maheshwari.">
 <meta name="twitter:image" content="https://vansh2008s.github.io/sports-portfolio/site/assets/social-preview.png">
 <meta name="twitter:image:alt" content="Shreyansh Maheshwari’s sports analytics portfolio: statistical modeling and sports media across NBA, NFL, cricket and soccer, with a Boston shot-profile graphic.">
-<link rel="stylesheet" href="assets/portfolio.css?v=ab3305e4fb"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"></head><body>
+<link rel="stylesheet" href="assets/portfolio.css?v=46c0d161bd"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="wrap nav"><a class="wordmark" href="index.html">Shreyansh <span>Maheshwari</span></a>
-<nav aria-label="Main navigation"><a aria-current="page" href="analytics.html">Sports Analytics</a><a  href="media.html">Sports Media</a><a href="index.html#about">About</a></nav></div></header>
-<div class="subnav"><div class="wrap" role="navigation" aria-label="Sports"><span class="sub">Analytics</span><i class="sep"></i><a href="nba.html">NBA</a><a href="nfl-analytics.html">NFL</a><a href="cricket.html" aria-current="true">Cricket</a><a class="sub" href="cricket.html#ipl">IPL</a><a class="sub" href="cricket.html#international">International</a><a class="sub" href="cricket.html#mlc">MLC</a><a href="soccer.html">Soccer</a></div></div><div class="crumbs"><div class="wrap"><nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="analytics.html">Sports Analytics</a></li><li><a href="cricket.html">Cricket</a></li><li><a href="cricket.html#ipl">IPL</a></li><li><span aria-current="page">Cricket chase win probability</span></li></ol></nav></div></div>
-<main id="main"><section class="page-hero"><div class="wrap"><h1>How much of a chase<br>is still in the balance?</h1><p class="lede">An interpretable state-based model, tested on a later IPL season.</p><p class=meta>Train: 2022–2024 · Holdout: 2025 · Real ball-by-ball data</p></div></section><div class="facts-wrap"><div class="wrap"><dl class="facts"><div><dt>Data</dt><dd>Cricsheet · IPL 2022–2025</dd></div><div><dt>Skills</dt><dd>Logistic regression · Chronological holdout · Brier score · Calibration</dd></div></dl></div></div><section class="wrap section"><div class="finding"><p class="eyebrow">HELD-OUT RESULT</p><h2>Brier score 0.1482 vs 0.2505 for a constant baseline.</h2><p>The model is a ridge logistic regression on runs needed, legal balls remaining and wickets lost. It is compared with a constant baseline (the training chase-win rate, 48.8%) on <strong>68 held-out 2025 IPL matches</strong> and 1,270 nonterminal snapshots. Lower Brier score is better: the model’s is 41% lower, which is a reduction in squared probability error, not a 41% gain in accuracy. Match-balanced log loss was 0.4598, versus 0.6941 for the baseline.</p></div>
+<nav aria-label="Main navigation"><a aria-current="page" href="analytics.html">Analytics</a><a  href="media.html">Media</a><a href="index.html#about">About</a></nav></div></header>
+<div class="crumbs"><div class="wrap"><nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="analytics.html">Sports Analytics</a></li><li><a href="cricket.html">Cricket</a></li><li><a href="cricket.html#ipl">IPL</a></li><li><span aria-current="page">Cricket chase win probability</span></li></ol></nav></div></div>
+<main id="main"><section class="page-hero"><div class="wrap"><p class="eyebrow">SPORTS ANALYTICS / CRICKET MODEL</p><h1>How much of a chase<br>is still in the balance?</h1><p class="lede">An interpretable state-based model, tested on a later IPL season.</p><p class=meta>Train: 2022–2024 · Holdout: 2025 · Real ball-by-ball data</p></div></section><div class="facts-wrap"><div class="wrap"><dl class="facts"><div><dt>Data</dt><dd>Cricsheet · IPL 2022–2025</dd></div><div><dt>Skills</dt><dd>Logistic regression · Chronological holdout · Brier score · Calibration</dd></div></dl></div></div><section class="wrap section"><div class="finding"><p class="eyebrow">HELD-OUT RESULT</p><h2>Brier score 0.1482 vs 0.2505 for a constant baseline.</h2><p>The model is a ridge logistic regression on runs needed, legal balls remaining and wickets lost. It is compared with a constant baseline (the training chase-win rate, 48.8%) on <strong>68 held-out 2025 IPL matches</strong> and 1,270 nonterminal snapshots. Lower Brier score is better: the model’s is 41% lower, which is a reduction in squared probability error, not a 41% gain in accuracy. Match-balanced log loss was 0.4598, versus 0.6941 for the baseline.</p></div>
 <div class="demo-panel" id="chase-demo"><div class="demo-header"><div><p class="eyebrow">REAL HELD-OUT MATCH REPLAY</p><h2>Walk through a chase.</h2></div><label>Match<select id="chase-match"><option>Loading matches…</option></select></label></div><p id="chase-outcome" class="fine"></p>
 <p class="ichart-help"><strong>How to use:</strong> click or tap a point on the curve (or near it) to jump to that recorded state; hover or keyboard focus only previews. With the chart focused, ←/→ step through recorded states and Home/End jump to the first and last. Play steps through recorded states only; it never starts by itself. Marks are recorded snapshots, with no values between them.</p>
 <div class="chase-score"><div><span id="chase-teams">Loading match state…</span><strong id="chase-score">—</strong><span id="chase-state">—</span></div><div class="probability"><strong id="chase-prob">—</strong><span id="chase-prob-label">estimated chase-win chance</span></div></div>
@@ -34,88 +34,88 @@
 
 <rect width="600" height="416" fill="#fff"/>
 <g transform="translate(0,-34)">
-<line x1="80" y1="370" x2="530" y2="370" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="376" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">0%</text>
-<text x="80" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">0%</text>
-<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="301.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">25%</text>
-<text x="192.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">25%</text>
-<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="226.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">50%</text>
-<text x="305.0" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">50%</text>
-<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="151.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">75%</text>
-<text x="417.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">75%</text>
-<line x1="80" y1="70" x2="530" y2="70" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="76" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">100%</text>
-<text x="530" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">100%</text>
-<line x1="80" y1="370" x2="530" y2="70" stroke="#3f5f9e" stroke-dasharray="6 6"/>
+<line x1="80" y1="370" x2="530" y2="370" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="376" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">0%</text>
+<text x="80" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">0%</text>
+<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="301.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">25%</text>
+<text x="192.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">25%</text>
+<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="226.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">50%</text>
+<text x="305.0" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">50%</text>
+<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="151.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">75%</text>
+<text x="417.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">75%</text>
+<line x1="80" y1="70" x2="530" y2="70" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="76" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">100%</text>
+<text x="530" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">100%</text>
+<line x1="80" y1="370" x2="530" y2="70" stroke="#b9500e" stroke-dasharray="6 6"/>
 <g class="mk" data-mark="cal-0" data-kind="pt">
-<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#0f766e"/>
-<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=232</text>
+<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#1a2330"/>
+<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=232</text>
 </g>
 <g class="mk" data-mark="cal-0-2" data-kind="pt">
-<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#0f766e"/>
-<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=327</text>
+<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#1a2330"/>
+<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=327</text>
 </g>
 <g class="mk" data-mark="cal-0-4" data-kind="pt">
-<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#0f766e"/>
-<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=270</text>
+<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#1a2330"/>
+<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=270</text>
 </g>
 <g class="mk" data-mark="cal-0-6" data-kind="pt">
-<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#0f766e"/>
-<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=263</text>
+<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#1a2330"/>
+<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=263</text>
 </g>
 <g class="mk" data-mark="cal-0-8" data-kind="pt">
-<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#0f766e"/>
-<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=178</text>
+<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#1a2330"/>
+<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=178</text>
 </g>
-<text x="80" y="429" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
+<text x="80" y="429" font-size="14.3" fill="#566173" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
 </g>
 </svg></div><div class="v-mobile"><svg class="chart-svg" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 416" role="img" aria-labelledby="cal-mobile-t cal-mobile-d">
 <title id="cal-mobile-t">IPL 2025 holdout calibration</title><desc id="cal-mobile-d">Coarse snapshot calibration bins; points compare mean predicted probability with observed chase-win frequency. Snapshots from the same match are correlated.</desc>
 
 <rect width="600" height="416" fill="#fff"/>
 <g transform="translate(0,-34)">
-<line x1="80" y1="370" x2="530" y2="370" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="376" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">0%</text>
-<text x="80" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">0%</text>
-<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="301.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">25%</text>
-<text x="192.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">25%</text>
-<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="226.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">50%</text>
-<text x="305.0" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">50%</text>
-<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="151.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">75%</text>
-<text x="417.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">75%</text>
-<line x1="80" y1="70" x2="530" y2="70" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="76" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">100%</text>
-<text x="530" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">100%</text>
-<line x1="80" y1="370" x2="530" y2="70" stroke="#3f5f9e" stroke-dasharray="6 6"/>
+<line x1="80" y1="370" x2="530" y2="370" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="376" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">0%</text>
+<text x="80" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">0%</text>
+<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="301.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">25%</text>
+<text x="192.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">25%</text>
+<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="226.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">50%</text>
+<text x="305.0" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">50%</text>
+<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="151.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">75%</text>
+<text x="417.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">75%</text>
+<line x1="80" y1="70" x2="530" y2="70" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="76" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">100%</text>
+<text x="530" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">100%</text>
+<line x1="80" y1="370" x2="530" y2="70" stroke="#b9500e" stroke-dasharray="6 6"/>
 <g class="mk" data-mark="cal-0" data-kind="pt">
-<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#0f766e"/>
-<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=232</text>
+<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#1a2330"/>
+<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=232</text>
 </g>
 <g class="mk" data-mark="cal-0-2" data-kind="pt">
-<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#0f766e"/>
-<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=327</text>
+<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#1a2330"/>
+<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=327</text>
 </g>
 <g class="mk" data-mark="cal-0-4" data-kind="pt">
-<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#0f766e"/>
-<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=270</text>
+<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#1a2330"/>
+<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=270</text>
 </g>
 <g class="mk" data-mark="cal-0-6" data-kind="pt">
-<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#0f766e"/>
-<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=263</text>
+<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#1a2330"/>
+<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=263</text>
 </g>
 <g class="mk" data-mark="cal-0-8" data-kind="pt">
-<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#0f766e"/>
-<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=178</text>
+<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#1a2330"/>
+<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=178</text>
 </g>
-<text x="80" y="429" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
+<text x="80" y="429" font-size="14.3" fill="#566173" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
 </g>
 </svg></div></div><div class="ichart-detail"></div><figcaption>Snapshot calibration uses five coarse bins. Bin samples overlap by match; these are not independent trials.</figcaption><script type="application/json" class="ichart-data">{"marks": {"cal-0": {"label": "0%–20% bin", "tip": "0%–20%: predicted 10.8%, observed 8.2%, 232 snapshots from 27 matches", "html": "\u003ch3>Calibration bin\u003c/h3>\u003cdl class=\"detail-grid\">\u003cdiv>\u003cdt>Predicted-probability bin\u003c/dt>\u003cdd>0% to 20%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Mean predicted win probability\u003c/dt>\u003cdd>10.8%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Observed win fraction\u003c/dt>\u003cdd>8.2%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Snapshots\u003c/dt>\u003cdd>232\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Distinct matches\u003c/dt>\u003cdd>27\u003c/dd>\u003c/div>\u003c/dl>\u003cp class=\"fine\">Snapshots from the same match are correlated, so snapshot counts are not independent trials. No confidence intervals are shown. This is separate from the match replay.\u003c/p>", "rows": ["cal-0"]}, "cal-0-2": {"label": "20%–40% bin", "tip": "20%–40%: predicted 30.2%, observed 24.2%, 327 snapshots from 45 matches", "html": "\u003ch3>Calibration bin\u003c/h3>\u003cdl class=\"detail-grid\">\u003cdiv>\u003cdt>Predicted-probability bin\u003c/dt>\u003cdd>20% to 40%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Mean predicted win probability\u003c/dt>\u003cdd>30.2%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Observed win fraction\u003c/dt>\u003cdd>24.2%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Snapshots\u003c/dt>\u003cdd>327\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Distinct matches\u003c/dt>\u003cdd>45\u003c/dd>\u003c/div>\u003c/dl>\u003cp class=\"fine\">Snapshots from the same match are correlated, so snapshot counts are not independent trials. No confidence intervals are shown. This is separate from the match replay.\u003c/p>", "rows": ["cal-0-2"]}, "cal-0-4": {"label": "40%–60% bin", "tip": "40%–60%: predicted 50.1%, observed 51.1%, 270 snapshots from 48 matches", "html": "\u003ch3>Calibration bin\u003c/h3>\u003cdl class=\"detail-grid\">\u003cdiv>\u003cdt>Predicted-probability bin\u003c/dt>\u003cdd>40% to 60%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Mean predicted win probability\u003c/dt>\u003cdd>50.1%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Observed win fraction\u003c/dt>\u003cdd>51.1%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Snapshots\u003c/dt>\u003cdd>270\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Distinct matches\u003c/dt>\u003cdd>48\u003c/dd>\u003c/div>\u003c/dl>\u003cp class=\"fine\">Snapshots from the same match are correlated, so snapshot counts are not independent trials. No confidence intervals are shown. This is separate from the match replay.\u003c/p>", "rows": ["cal-0-4"]}, "cal-0-6": {"label": "60%–80% bin", "tip": "60%–80%: predicted 70.3%, observed 84.0%, 263 snapshots from 40 matches", "html": "\u003ch3>Calibration bin\u003c/h3>\u003cdl class=\"detail-grid\">\u003cdiv>\u003cdt>Predicted-probability bin\u003c/dt>\u003cdd>60% to 80%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Mean predicted win probability\u003c/dt>\u003cdd>70.3%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Observed win fraction\u003c/dt>\u003cdd>84.0%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Snapshots\u003c/dt>\u003cdd>263\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Distinct matches\u003c/dt>\u003cdd>40\u003c/dd>\u003c/div>\u003c/dl>\u003cp class=\"fine\">Snapshots from the same match are correlated, so snapshot counts are not independent trials. No confidence intervals are shown. This is separate from the match replay.\u003c/p>", "rows": ["cal-0-6"]}, "cal-0-8": {"label": "80%–100% bin", "tip": "80%–100%: predicted 86.8%, observed 93.8%, 178 snapshots from 27 matches", "html": "\u003ch3>Calibration bin\u003c/h3>\u003cdl class=\"detail-grid\">\u003cdiv>\u003cdt>Predicted-probability bin\u003c/dt>\u003cdd>80% to 100%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Mean predicted win probability\u003c/dt>\u003cdd>86.8%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Observed win fraction\u003c/dt>\u003cdd>93.8%\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Snapshots\u003c/dt>\u003cdd>178\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Distinct matches\u003c/dt>\u003cdd>27\u003c/dd>\u003c/div>\u003c/dl>\u003cp class=\"fine\">Snapshots from the same match are correlated, so snapshot counts are not independent trials. No confidence intervals are shown. This is separate from the match replay.\u003c/p>", "rows": ["cal-0-8"]}}}</script></figure></div>
 <details><summary>Scope, coefficients, calibration &amp; limitations</summary><p>Available archive records: 2022: 74, 2023: 74, 2024: 71, 2025: 74. These are archive records, not a complete fixture certification. Retain completed full-allocation ordinary chases, including all-outs and early wins. Exclude ties including super-over resolutions, no-results, shortened allocations, revised targets, missing data and unphased penalties. Eligibility rules are applied before the chronological split. No 2025 result was used to select model features, ridge strength or stopping rule.</p><p>logit(p) = 3.1192 -3.1146 × runs-needed/100 +1.2300 × balls-remaining/60 -2.4999 × wickets-lost/5. Ridge strength 1; intercept unpenalized. Terminal states are excluded from fitting. Predictions cover the start and ends of recorded overs; no within-over delivery forecasts are claimed.</p><div class="table-scroll" role="region" aria-label="2025 holdout calibration" tabindex="0"><table><caption>2025 holdout calibration</caption><thead><tr><th scope="col">Bin start</th><th scope="col">Bin end</th><th scope="col">Snapshots</th><th scope="col">Distinct matches</th><th scope="col">Mean prediction</th><th scope="col">Observed wins</th></tr></thead><tbody><tr data-row="cal-0"><th scope="row">0</th><td>0.20</td><td>232</td><td>27</td><td>0.11</td><td>0.08</td></tr><tr data-row="cal-0-2"><th scope="row">0.20</th><td>0.40</td><td>327</td><td>45</td><td>0.30</td><td>0.24</td></tr><tr data-row="cal-0-4"><th scope="row">0.40</th><td>0.60</td><td>270</td><td>48</td><td>0.50</td><td>0.51</td></tr><tr data-row="cal-0-6"><th scope="row">0.60</th><td>0.80</td><td>263</td><td>40</td><td>0.70</td><td>0.84</td></tr><tr data-row="cal-0-8"><th scope="row">0.80</th><td>1.00</td><td>178</td><td>27</td><td>0.87</td><td>0.94</td></tr></tbody></table></div><p>In the 60–80% bin, the model predicts about 70% while the observed rate is 84%. Calibration remains imperfect. Only 68 independent held-out matches support this evaluation. Venue, players and tactical matchups are omitted; performance may shift across seasons or competitions.</p></details>
-<div class="resources"><a href="cricket.html#ipl">More IPL work</a><a href="https://cricsheet.org/">Cricsheet data source</a></div></section></main><footer><div class="wrap footer"><div><strong>Shreyansh Maheshwari</strong><p>Sports analytics, statistical modeling and sports media.</p></div><div><a href="analytics.html">Sports Analytics</a><br><a href="media.html">Sports Media</a><br><a href="cricket.html">Cricket</a> · <a href="nba.html">NBA</a> · <a href="nfl-analytics.html">NFL</a> · <a href="soccer.html">Soccer</a></div><div><p>Sources: NBA Stats · Cricsheet · nflverse · StatsBomb</p><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Independent portfolio; no affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
-<script type="module" src="assets/static-figures.mjs?v=c14f97ebdf"></script><script type="module" src="assets/chase-view.mjs?v=c14f97ebdf"></script></body></html>
+<div class="resources"><a href="cricket.html#ipl">More IPL work</a><a href="https://cricsheet.org/">Cricsheet data source</a></div></section></main><footer><div class="wrap footer"><div class="footer-top"><strong>Shreyansh Maheshwari</strong><nav aria-label="Footer navigation"><a href="analytics.html">Sports Analytics</a><a href="media.html">Sports Media</a><a href="cricket.html">Cricket</a><a href="nba.html">NBA</a><a href="nfl-analytics.html">NFL</a><a href="soccer.html">Soccer</a></nav></div><div class="footer-credits"><img class="sb-logo" src="assets/statsbomb.png" alt="StatsBomb"><p class="fine">Data from NBA Stats, Cricsheet, nflverse and StatsBomb. Independent portfolio; no affiliation with data providers.<br><a href="sources.html">Sources, credits &amp; data terms</a></p></div></div></footer>
+<script type="module" src="assets/static-figures.mjs?v=2a7de9244f"></script><script type="module" src="assets/chase-view.mjs?v=2a7de9244f"></script></body></html>

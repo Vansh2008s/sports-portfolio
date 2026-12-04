@@ -104,9 +104,9 @@ def chart(data, path, mobile=False):
     scale = 7 if mobile else 12
     left, top = (25, 90) if mobile else (32, 90)
     def point(x, y): return left + (x+25)*scale, top + (y+5.25)*scale
-    s.rect(left, top, 50*scale, 47*scale, '#f5f8f9')
+    s.rect(left, top, 50*scale, 47*scale, '#f8f6f2')
     for x1,y1,x2,y2 in [(-25,-5.25,25,-5.25),(-25,41.75,25,41.75),(-25,-5.25,-25,41.75),(25,-5.25,25,41.75),(-8,-5.25,-8,13.75),(8,-5.25,8,13.75),(-8,13.75,8,13.75),(-22,-5.25,-22,8.95),(22,-5.25,22,8.95)]:
-        s.line(*point(x1,y1), *point(x2,y2), '#93a7af')
+        s.line(*point(x1,y1), *point(x2,y2), '#a5abae')
     for radius in (4,23.75):
         pts=[]
         for i in range(101):
@@ -114,13 +114,13 @@ def chart(data, path, mobile=False):
             x,y=radius*math.cos(theta),radius*math.sin(theta)
             if radius==23.75 and abs(x)>22: continue
             pts.append(','.join(map(str,point(x,y))))
-        s.parts.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="#93a7af"/>')
+        s.parts.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="#a5abae"/>')
     # Two/three-point sub-bins are offset slightly so their counts remain distinct.
     for b in data['bins']:
         x,y=point(b['x']+(0.8 if b['value']==3 else -0.8),b['y'])
         s.begin(bin_id(b),'pt',value=b['value'])
         enough=b['attempts']>=20 and b['rest_attempts']>=50 and b['fg_gap'] is not None
-        color=TEAL if enough and b['fg_gap']>=0 else ORANGE if enough else '#a5b1b6'
+        color=TEAL if enough and b['fg_gap']>=0 else ORANGE if enough else '#7c8791'
         radius=2.5*scale*math.sqrt(b['attempts']/max(row['attempts'] for row in data['bins']))
         s.circle(x,y,radius,color)
         s.parts[-1] = s.parts[-1].replace('/>', f'><title>{b["value"]}-point bin: {b["made"]}/{b["attempts"]} made; rest {b["rest_made"]}/{b["rest_attempts"]}</title></circle>')
@@ -129,7 +129,7 @@ def chart(data, path, mobile=False):
         s.end()
     s.circle(*point(0,0), .75*scale, INK)
     lx,ly=(18,455) if mobile else (680,120)
-    for i,(color,label) in enumerate([(TEAL,'Above rest-of-league FG%'),(ORANGE,'Below rest-of-league FG%'),('#a5b1b6','Small location sample')]):
+    for i,(color,label) in enumerate([(TEAL,'Above rest-of-league FG%'),(ORANGE,'Below rest-of-league FG%'),('#7c8791','Small location sample')]):
         s.circle(lx+5,ly+i*38,5,color);s.text(lx+20,ly+6+i*38,label,16,MUTED)
     s.text(lx,ly+133,'Circle area = attempt count',16,weight=700)
     s.text(lx,ly+161,'Counts labeled at ≥400 attempts',14,MUTED)

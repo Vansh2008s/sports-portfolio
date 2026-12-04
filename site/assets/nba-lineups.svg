@@ -1,135 +1,135 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 628" role="img" aria-labelledby="title desc">
 <title id="title">Boston’s five most-used lineups and quarter usage</title><desc id="desc">Bars split independently reconstructed playing time by quarter. The page table contains published minutes, possessions and observed ratings. This is not a causal lineup ranking.</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="940" height="628" fill="#fff"/>
 <g transform="translate(0,-52)">
-<rect x="18" y="80" width="12" height="12" rx="0" fill="#0f766e"/>
-<text x="36" y="92" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Q1</text>
-<rect x="123" y="80" width="12" height="12" rx="0" fill="#3f5f9e"/>
-<text x="141" y="92" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Q2</text>
-<rect x="228" y="80" width="12" height="12" rx="0" fill="#b26726"/>
-<text x="246" y="92" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Q3</text>
-<rect x="333" y="80" width="12" height="12" rx="0" fill="#81709c"/>
-<text x="351" y="92" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Q4</text>
-<rect x="438" y="80" width="12" height="12" rx="0" fill="#9babb0"/>
-<text x="456" y="92" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">OT</text>
+<rect x="18" y="80" width="12" height="12" rx="0" fill="#1a2330"/>
+<text x="36" y="92" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Q1</text>
+<rect x="123" y="80" width="12" height="12" rx="0" fill="#b9500e"/>
+<text x="141" y="92" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Q2</text>
+<rect x="228" y="80" width="12" height="12" rx="0" fill="#718095"/>
+<text x="246" y="92" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Q3</text>
+<rect x="333" y="80" width="12" height="12" rx="0" fill="#7c350c"/>
+<text x="351" y="92" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Q4</text>
+<rect x="438" y="80" width="12" height="12" rx="0" fill="#8b8e91"/>
+<text x="456" y="92" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">OT</text>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401" data-kind="bar">
 <rect x="0" y="118" width="450" height="52" fill="#000" fill-opacity="0"/>
-<text x="18" y="140" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">J. Holiday · K. Porzingis · J. Brown</text>
-<text x="18" y="164" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<text x="18" y="140" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">J. Holiday · K. Porzingis · J. Brown</text>
+<text x="18" y="164" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
 </g>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401-q1" data-kind="bar">
-<rect x="460" y="125" width="150.52753762407943" height="24" rx="0" fill="#0f766e"/>
+<rect x="460" y="125" width="150.52753762407943" height="24" rx="0" fill="#1a2330"/>
 </g>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401-q2" data-kind="bar">
-<rect x="610.5275376240794" y="125" width="55.46536449994663" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="610.5275376240794" y="125" width="55.46536449994663" height="24" rx="0" fill="#b9500e"/>
 </g>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401-q3" data-kind="bar">
-<rect x="665.992902124026" y="125" width="150.47016757391398" height="24" rx="0" fill="#b26726"/>
+<rect x="665.992902124026" y="125" width="150.47016757391398" height="24" rx="0" fill="#718095"/>
 </g>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401-q4" data-kind="bar">
-<rect x="816.46306969794" y="125" width="70.09472729213363" height="24" rx="0" fill="#81709c"/>
+<rect x="816.46306969794" y="125" width="70.09472729213363" height="24" rx="0" fill="#7c350c"/>
 </g>
 <g class="mk" data-mark="lu-201950-204001-1627759-1628369-1628401-q5" data-kind="bar">
-<rect x="886.5577969900736" y="125" width="3.4422030099263528" height="24" rx="0" fill="#9babb0"/>
+<rect x="886.5577969900736" y="125" width="3.4422030099263528" height="24" rx="0" fill="#8b8e91"/>
 <rect x="881.2788984950367" y="125" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
-<text x="460" y="174" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">624.6 reconstructed min · 37 games</text>
+<text x="460" y="174" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">624.6 reconstructed min · 37 games</text>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401" data-kind="bar">
 <rect x="0" y="210" width="450" height="52" fill="#000" fill-opacity="0"/>
-<text x="18" y="232" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Brown</text>
-<text x="18" y="256" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<text x="18" y="232" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Brown</text>
+<text x="18" y="256" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401-q1" data-kind="bar">
-<rect x="460" y="217" width="50.78396840644679" height="24" rx="0" fill="#0f766e"/>
+<rect x="460" y="217" width="50.78396840644679" height="24" rx="0" fill="#1a2330"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401-q2" data-kind="bar">
-<rect x="510.7839684064468" y="217" width="33.53853132671576" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="510.7839684064468" y="217" width="33.53853132671576" height="24" rx="0" fill="#b9500e"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401-q3" data-kind="bar">
-<rect x="544.3224997331625" y="217" width="67.50160102465578" height="24" rx="0" fill="#b26726"/>
+<rect x="544.3224997331625" y="217" width="67.50160102465578" height="24" rx="0" fill="#718095"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401-q4" data-kind="bar">
-<rect x="611.8241007578183" y="217" width="54.22617141637315" height="24" rx="0" fill="#81709c"/>
+<rect x="611.8241007578183" y="217" width="54.22617141637315" height="24" rx="0" fill="#7c350c"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1627759-1628369-1628401-q5" data-kind="bar">
-<rect x="666.0502721741915" y="217" width="6.8844060198527055" height="24" rx="0" fill="#9babb0"/>
+<rect x="666.0502721741915" y="217" width="6.8844060198527055" height="24" rx="0" fill="#8b8e91"/>
 <rect x="662.4924751841179" y="217" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
-<text x="460" y="266" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">309.3 reconstructed min · 32 games</text>
+<text x="460" y="266" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">309.3 reconstructed min · 32 games</text>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401" data-kind="bar">
 <rect x="0" y="302" width="450" height="52" fill="#000" fill-opacity="0"/>
-<text x="18" y="324" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · K. Porzingis · J. Brown</text>
-<text x="18" y="348" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
+<text x="18" y="324" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">A. Horford · K. Porzingis · J. Brown</text>
+<text x="18" y="348" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">J. Tatum · D. White</text>
 </g>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401-q1" data-kind="bar">
-<rect x="460" y="309" width="17.830611591418506" height="24" rx="0" fill="#0f766e"/>
+<rect x="460" y="309" width="17.830611591418506" height="24" rx="0" fill="#1a2330"/>
 </g>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401-q2" data-kind="bar">
-<rect x="477.8306115914185" y="309" width="31.473209520759955" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="477.8306115914185" y="309" width="31.473209520759955" height="24" rx="0" fill="#b9500e"/>
 </g>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401-q3" data-kind="bar">
-<rect x="509.30382111217847" y="309" width="20.549951969260327" height="24" rx="0" fill="#b26726"/>
+<rect x="509.30382111217847" y="309" width="20.549951969260327" height="24" rx="0" fill="#718095"/>
 </g>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401-q4" data-kind="bar">
-<rect x="529.8537730814388" y="309" width="10.751147401003308" height="24" rx="0" fill="#81709c"/>
+<rect x="529.8537730814388" y="309" width="10.751147401003308" height="24" rx="0" fill="#7c350c"/>
 <rect x="528.2293467819404" y="309" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
 <g class="mk" data-mark="lu-201143-204001-1627759-1628369-1628401-q5" data-kind="bar">
-<rect x="540.6049204824421" y="309" width="0.0" height="24" rx="0" fill="#9babb0"/>
+<rect x="540.6049204824421" y="309" width="0.0" height="24" rx="0" fill="#8b8e91"/>
 <rect x="533.6049204824421" y="309" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
-<text x="460" y="358" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">117.1 reconstructed min · 20 games</text>
+<text x="460" y="358" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">117.1 reconstructed min · 20 games</text>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573" data-kind="bar">
 <rect x="0" y="394" width="450" height="52" fill="#000" fill-opacity="0"/>
-<text x="18" y="416" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Tatum</text>
-<text x="18" y="440" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
+<text x="18" y="416" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">A. Horford · J. Holiday · J. Tatum</text>
+<text x="18" y="440" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573-q1" data-kind="bar">
-<rect x="460" y="401" width="25.42640623332266" height="24" rx="0" fill="#0f766e"/>
+<rect x="460" y="401" width="25.42640623332266" height="24" rx="0" fill="#1a2330"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573-q2" data-kind="bar">
-<rect x="485.42640623332267" y="401" width="26.826235457359378" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="485.42640623332267" y="401" width="26.826235457359378" height="24" rx="0" fill="#b9500e"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573-q3" data-kind="bar">
-<rect x="512.252641690682" y="401" width="13.045949407620878" height="24" rx="0" fill="#b26726"/>
+<rect x="512.252641690682" y="401" width="13.045949407620878" height="24" rx="0" fill="#718095"/>
 <rect x="511.77561639449243" y="401" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573-q4" data-kind="bar">
-<rect x="525.298591098303" y="401" width="7.2401003308784295" height="24" rx="0" fill="#81709c"/>
+<rect x="525.298591098303" y="401" width="7.2401003308784295" height="24" rx="0" fill="#7c350c"/>
 <rect x="521.9186412637422" y="401" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
 <g class="mk" data-mark="lu-201143-201950-1628369-1630202-1630573-q5" data-kind="bar">
-<rect x="532.5386914291814" y="401" width="0.0" height="24" rx="0" fill="#9babb0"/>
+<rect x="532.5386914291814" y="401" width="0.0" height="24" rx="0" fill="#8b8e91"/>
 <rect x="525.5386914291814" y="401" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
-<text x="460" y="450" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">105.4 reconstructed min · 32 games</text>
+<text x="460" y="450" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">105.4 reconstructed min · 32 games</text>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573" data-kind="bar">
 <rect x="0" y="486" width="450" height="52" fill="#000" fill-opacity="0"/>
-<text x="18" y="508" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">J. Holiday · J. Tatum · L. Kornet</text>
-<text x="18" y="532" font-size="14.3" fill="#1f2328" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
+<text x="18" y="508" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">J. Holiday · J. Tatum · L. Kornet</text>
+<text x="18" y="532" font-size="14.3" fill="#1a2330" font-weight="600" text-anchor="start">P. Pritchard · S. Hauser</text>
 </g>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573-q1" data-kind="bar">
-<rect x="460" y="493" width="16.419308357348704" height="24" rx="0" fill="#0f766e"/>
+<rect x="460" y="493" width="16.419308357348704" height="24" rx="0" fill="#1a2330"/>
 </g>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573-q2" data-kind="bar">
-<rect x="476.4193083573487" y="493" width="32.758298644465796" height="24" rx="0" fill="#3f5f9e"/>
+<rect x="476.4193083573487" y="493" width="32.758298644465796" height="24" rx="0" fill="#b9500e"/>
 </g>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573-q3" data-kind="bar">
-<rect x="509.1776070018145" y="493" width="9.68406446792614" height="24" rx="0" fill="#b26726"/>
+<rect x="509.1776070018145" y="493" width="9.68406446792614" height="24" rx="0" fill="#718095"/>
 <rect x="507.0196392357776" y="493" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573-q4" data-kind="bar">
-<rect x="518.8616714697407" y="493" width="7.481054541573274" height="24" rx="0" fill="#81709c"/>
+<rect x="518.8616714697407" y="493" width="7.481054541573274" height="24" rx="0" fill="#7c350c"/>
 <rect x="515.6021987405273" y="493" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
 <g class="mk" data-mark="lu-201950-1628369-1628436-1630202-1630573-q5" data-kind="bar">
-<rect x="526.342726011314" y="493" width="0.0" height="24" rx="0" fill="#9babb0"/>
+<rect x="526.342726011314" y="493" width="0.0" height="24" rx="0" fill="#8b8e91"/>
 <rect x="519.342726011314" y="493" width="14" height="24" fill="#000" fill-opacity="0"/>
 </g>
-<text x="460" y="542" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">96.4 reconstructed min · 22 games</text>
-<text x="18" y="615" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Timing = clock differences between recorded events.</text>
-<text x="18" y="641" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">12 seconds are unassigned; no lineup was guessed.</text>
-<text x="18" y="667" font-size="13.4" fill="#57606a" font-weight="400" text-anchor="start">Published minutes and ratings are shown separately.</text>
+<text x="460" y="542" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">96.4 reconstructed min · 22 games</text>
+<text x="18" y="615" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Timing = clock differences between recorded events.</text>
+<text x="18" y="641" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">12 seconds are unassigned; no lineup was guessed.</text>
+<text x="18" y="667" font-size="13.4" fill="#566173" font-weight="400" text-anchor="start">Published minutes and ratings are shown separately.</text>
 </g>
 </svg>

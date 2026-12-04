@@ -1,143 +1,143 @@
 <svg xmlns="http://www.w3.org/2000/svg" data-v="3" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
 <title id="title">England Women&#x27;s: open-play and set-piece shot creation</title><desc id="desc">Full-pitch shot locations, attacking to the right. Circle size reflects StatsBomb xG; dark outlines mark goals. Open-play and non-penalty set-piece passages shown separately. Penalties and Other are reported separately in the results table.</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="960" height="520" fill="#fff"/><g transform="translate(0,-60)">
 
 
 
-<g class="mk soccer-pn" data-mark="soc-open" data-kind="panel"><text x="28" y="134" font-size="18.5" fill="#0f766e" font-weight="600" text-anchor="start">Open play · 40 shots</text>
-<rect x="28" y="154" width="428" height="285.3333333333333" rx="3" fill="#f2f8f5"/>
-<line x1="28.0" y1="154.0" x2="456.0" y2="154.0" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="28.0" y1="439.3333333333333" x2="456.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="28.0" y1="154.0" x2="28.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="456.0" y1="154.0" x2="456.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="242.0" y1="154.0" x2="242.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="391.8" y1="218.2" x2="456.0" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="391.8" y1="375.1333333333333" x2="456.0" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="391.8" y1="218.2" x2="391.8" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="28.0" y1="218.2" x2="92.2" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="28.0" y1="375.1333333333333" x2="92.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="92.2" y1="218.2" x2="92.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="434.59999999999997" y1="261.0" x2="456.0" y2="261.0" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="434.59999999999997" y1="332.3333333333333" x2="456.0" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="434.59999999999997" y1="261.0" x2="434.59999999999997" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<circle cx="242.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#93b5a9"/>
-<text x="456" y="150" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="end">Opponent goal</text>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="436.383" cy="287.750" r="11.426" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="417.837" cy="350.167" r="8.878" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="397.150" cy="315.570" r="8.507" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="430.320" cy="285.967" r="7.134" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="429.607" cy="294.883" r="6.784" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="412.487" cy="305.227" r="6.409" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="401.073" cy="267.420" r="6.183" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="425.683" cy="299.877" r="6.128" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="424.970" cy="273.840" r="6.083" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="424.257" cy="281.687" r="5.937" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="424.970" cy="267.420" r="5.930" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="419.263" cy="284.183" r="5.909" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="419.620" cy="340.537" r="5.702" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="424.257" cy="259.930" r="5.502" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="433.530" cy="315.927" r="5.460" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="426.397" cy="303.087" r="5.335" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="410.703" cy="344.817" r="5.199" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.343" cy="292.743" r="5.065" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="404.640" cy="268.490" r="4.946" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="410.347" cy="304.513" r="4.897" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="1"><circle cx="377.177" cy="281.330" r="4.891" fill="#0f766e" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="421.760" cy="303.800" r="4.842" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="381.100" cy="310.933" r="4.797" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="395.010" cy="292.387" r="4.620" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="381.100" cy="315.570" r="4.617" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="375.750" cy="293.457" r="4.315" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="370.757" cy="310.577" r="4.292" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="423.900" cy="351.237" r="4.249" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="412.843" cy="254.937" r="3.999" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="358.630" cy="278.120" r="3.925" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="411.060" cy="309.863" r="3.890" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="358.630" cy="284.897" r="3.877" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.700" cy="275.267" r="3.841" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="355.063" cy="315.570" r="3.791" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="345.077" cy="337.683" r="3.472" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="367.547" cy="345.530" r="3.420" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="429.607" cy="241.027" r="3.396" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="418.907" cy="365.503" r="3.182" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="356.490" cy="356.587" r="3.137" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.343" cy="357.657" r="3.137" fill="#0f766e" fill-opacity="0.58" stroke="#0f766e" stroke-width="0.5"/></g>
-<text x="28" y="468.3333333333333" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">4.66 xG · 0.117 xG/shot</text>
-<text x="28" y="495.3333333333333" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="start">26/40 inside the penalty area</text>
-</g><g class="mk soccer-pn" data-mark="soc-set" data-kind="panel"><text x="504" y="134" font-size="18.5" fill="#b4541f" font-weight="600" text-anchor="start">Set piece · 53 shots</text>
-<rect x="504" y="154" width="428" height="285.3333333333333" rx="3" fill="#f2f8f5"/>
-<line x1="504.0" y1="154.0" x2="932.0" y2="154.0" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="504.0" y1="439.3333333333333" x2="932.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="504.0" y1="154.0" x2="504.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="932.0" y1="154.0" x2="932.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="718.0" y1="154.0" x2="718.0" y2="439.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="867.8" y1="218.2" x2="932.0" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="867.8" y1="375.1333333333333" x2="932.0" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="867.8" y1="218.2" x2="867.8" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="504.0" y1="218.2" x2="568.2" y2="218.2" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="504.0" y1="375.1333333333333" x2="568.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="568.2" y1="218.2" x2="568.2" y2="375.1333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="910.5999999999999" y1="261.0" x2="932.0" y2="261.0" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="910.5999999999999" y1="332.3333333333333" x2="932.0" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<line x1="910.5999999999999" y1="261.0" x2="910.5999999999999" y2="332.3333333333333" stroke="#93b5a9" stroke-dasharray=""/>
-<circle cx="718.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#93b5a9"/>
-<text x="932" y="150" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="end">Opponent goal</text>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="913.453" cy="294.170" r="8.300" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="913.097" cy="278.833" r="8.150" fill="#b4541f" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.103" cy="318.423" r="6.212" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="901.683" cy="336.613" r="6.161" fill="#b4541f" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="909.530" cy="303.800" r="5.838" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="900.257" cy="264.210" r="5.781" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="874.933" cy="280.260" r="5.649" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="885.990" cy="326.270" r="5.597" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="929.503" cy="278.120" r="5.557" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="918.090" cy="323.773" r="5.437" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="899.543" cy="290.247" r="5.418" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="904.537" cy="287.037" r="5.397" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="903.467" cy="289.890" r="5.277" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.047" cy="291.673" r="5.209" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.460" cy="285.253" r="5.196" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="907.747" cy="311.647" r="5.047" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.047" cy="302.017" r="5.043" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="906.320" cy="310.933" r="5.030" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="903.467" cy="314.143" r="5.030" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="882.423" cy="260.287" r="4.981" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="880.640" cy="339.467" r="4.974" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="888.487" cy="249.230" r="4.936" fill="#b4541f" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="894.907" cy="289.177" r="4.919" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.403" cy="310.933" r="4.903" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="893.837" cy="295.953" r="4.889" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.760" cy="302.017" r="4.859" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="904.537" cy="283.827" r="4.846" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="901.683" cy="283.113" r="4.685" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="907.390" cy="328.053" r="4.634" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="895.977" cy="301.303" r="4.628" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.103" cy="275.623" r="4.621" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="891.340" cy="335.900" r="4.571" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="852.107" cy="266.350" r="4.537" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="886.703" cy="277.050" r="4.385" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="895.263" cy="303.800" r="4.365" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="1"><circle cx="861.023" cy="314.143" r="4.357" fill="#b4541f" fill-opacity="0.58" stroke="#1f2328" stroke-width="2"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="260.287" r="4.321" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="871.010" cy="253.867" r="4.265" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="343.390" r="4.224" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="881.710" cy="299.163" r="4.191" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="883.137" cy="264.923" r="4.191" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="898.117" cy="321.277" r="4.164" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="354.803" r="4.157" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="864.590" cy="314.500" r="4.107" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.403" cy="316.283" r="4.088" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="900.613" cy="271.343" r="3.913" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.487" cy="255.650" r="3.835" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="850.323" cy="309.507" r="3.793" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="834.987" cy="279.903" r="3.789" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="845.330" cy="273.840" r="3.786" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="863.163" cy="242.097" r="3.428" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="915.237" cy="234.607" r="3.067" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="798.607" cy="334.830" r="3.020" fill="#b4541f" fill-opacity="0.58" stroke="#b4541f" stroke-width="0.5"/></g>
-<text x="504" y="468.3333333333333" font-size="16.0" fill="#1f2328" font-weight="600" text-anchor="start">4.16 xG · 0.078 xG/shot</text>
-<text x="504" y="495.3333333333333" font-size="15.1" fill="#57606a" font-weight="400" text-anchor="start">45/53 inside the penalty area</text>
-</g><text x="28" y="543" font-size="16.0" fill="#57606a" font-weight="400" text-anchor="start">Dark outline: goal · penalties excluded from maps</text>
-<text x="28" y="569" font-size="16.0" fill="#57606a" font-weight="400" text-anchor="start">Source: StatsBomb Open Data · WWC 2023</text>
+<g class="mk soccer-pn" data-mark="soc-open" data-kind="panel"><text x="28" y="134" font-size="18.5" fill="#1a2330" font-weight="600" text-anchor="start">Open play · 40 shots</text>
+<rect x="28" y="154" width="428" height="285.3333333333333" rx="3" fill="#f8f6f2"/>
+<line x1="28.0" y1="154.0" x2="456.0" y2="154.0" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="28.0" y1="439.3333333333333" x2="456.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="28.0" y1="154.0" x2="28.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="456.0" y1="154.0" x2="456.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="242.0" y1="154.0" x2="242.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="391.8" y1="218.2" x2="456.0" y2="218.2" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="391.8" y1="375.1333333333333" x2="456.0" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="391.8" y1="218.2" x2="391.8" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="28.0" y1="218.2" x2="92.2" y2="218.2" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="28.0" y1="375.1333333333333" x2="92.2" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="92.2" y1="218.2" x2="92.2" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="261.0" x2="456.0" y2="261.0" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="332.3333333333333" x2="456.0" y2="332.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="434.59999999999997" y1="261.0" x2="434.59999999999997" y2="332.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<circle cx="242.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#a5abae"/>
+<text x="456" y="150" font-size="12.6" fill="#566173" font-weight="400" text-anchor="end">Opponent goal</text>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="436.383" cy="287.750" r="11.426" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="417.837" cy="350.167" r="8.878" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="397.150" cy="315.570" r="8.507" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="430.320" cy="285.967" r="7.134" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="429.607" cy="294.883" r="6.784" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="412.487" cy="305.227" r="6.409" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="401.073" cy="267.420" r="6.183" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="425.683" cy="299.877" r="6.128" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="424.970" cy="273.840" r="6.083" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="424.257" cy="281.687" r="5.937" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="424.970" cy="267.420" r="5.930" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="419.263" cy="284.183" r="5.909" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="419.620" cy="340.537" r="5.702" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="424.257" cy="259.930" r="5.502" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="433.530" cy="315.927" r="5.460" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="426.397" cy="303.087" r="5.335" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="410.703" cy="344.817" r="5.199" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.343" cy="292.743" r="5.065" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="1"><circle cx="404.640" cy="268.490" r="4.946" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="410.347" cy="304.513" r="4.897" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="1"><circle cx="377.177" cy="281.330" r="4.891" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="421.760" cy="303.800" r="4.842" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="381.100" cy="310.933" r="4.797" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="395.010" cy="292.387" r="4.620" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="381.100" cy="315.570" r="4.617" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="375.750" cy="293.457" r="4.315" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="370.757" cy="310.577" r="4.292" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="423.900" cy="351.237" r="4.249" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="412.843" cy="254.937" r="3.999" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="358.630" cy="278.120" r="3.925" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="411.060" cy="309.863" r="3.890" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="358.630" cy="284.897" r="3.877" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.700" cy="275.267" r="3.841" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="355.063" cy="315.570" r="3.791" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="345.077" cy="337.683" r="3.472" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="367.547" cy="345.530" r="3.420" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="429.607" cy="241.027" r="3.396" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-in" data-kind="grp" data-goal="0"><circle cx="418.907" cy="365.503" r="3.182" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="356.490" cy="356.587" r="3.137" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-open-out" data-kind="grp" data-goal="0"><circle cx="359.343" cy="357.657" r="3.137" fill="#1a2330" fill-opacity="0.58" stroke="#1a2330" stroke-width="0.5"/></g>
+<text x="28" y="468.3333333333333" font-size="16.0" fill="#1a2330" font-weight="600" text-anchor="start">4.66 xG · 0.117 xG/shot</text>
+<text x="28" y="495.3333333333333" font-size="15.1" fill="#566173" font-weight="400" text-anchor="start">26/40 inside the penalty area</text>
+</g><g class="mk soccer-pn" data-mark="soc-set" data-kind="panel"><text x="504" y="134" font-size="18.5" fill="#b9500e" font-weight="600" text-anchor="start">Set piece · 53 shots</text>
+<rect x="504" y="154" width="428" height="285.3333333333333" rx="3" fill="#f8f6f2"/>
+<line x1="504.0" y1="154.0" x2="932.0" y2="154.0" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="504.0" y1="439.3333333333333" x2="932.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="504.0" y1="154.0" x2="504.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="932.0" y1="154.0" x2="932.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="718.0" y1="154.0" x2="718.0" y2="439.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="867.8" y1="218.2" x2="932.0" y2="218.2" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="867.8" y1="375.1333333333333" x2="932.0" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="867.8" y1="218.2" x2="867.8" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="504.0" y1="218.2" x2="568.2" y2="218.2" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="504.0" y1="375.1333333333333" x2="568.2" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="568.2" y1="218.2" x2="568.2" y2="375.1333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="261.0" x2="932.0" y2="261.0" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="332.3333333333333" x2="932.0" y2="332.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<line x1="910.5999999999999" y1="261.0" x2="910.5999999999999" y2="332.3333333333333" stroke="#a5abae" stroke-dasharray=""/>
+<circle cx="718.0" cy="296.66666666666663" r="32.635000000000005" fill="none" stroke="#a5abae"/>
+<text x="932" y="150" font-size="12.6" fill="#566173" font-weight="400" text-anchor="end">Opponent goal</text>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="913.453" cy="294.170" r="8.300" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="913.097" cy="278.833" r="8.150" fill="#b9500e" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.103" cy="318.423" r="6.212" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="901.683" cy="336.613" r="6.161" fill="#b9500e" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="909.530" cy="303.800" r="5.838" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="900.257" cy="264.210" r="5.781" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="874.933" cy="280.260" r="5.649" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="885.990" cy="326.270" r="5.597" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="929.503" cy="278.120" r="5.557" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="918.090" cy="323.773" r="5.437" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="899.543" cy="290.247" r="5.418" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="904.537" cy="287.037" r="5.397" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="903.467" cy="289.890" r="5.277" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.047" cy="291.673" r="5.209" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.460" cy="285.253" r="5.196" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="907.747" cy="311.647" r="5.047" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.047" cy="302.017" r="5.043" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="906.320" cy="310.933" r="5.030" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="903.467" cy="314.143" r="5.030" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="882.423" cy="260.287" r="4.981" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="880.640" cy="339.467" r="4.974" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="1"><circle cx="888.487" cy="249.230" r="4.936" fill="#b9500e" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="894.907" cy="289.177" r="4.919" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.403" cy="310.933" r="4.903" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="893.837" cy="295.953" r="4.889" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.760" cy="302.017" r="4.859" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="904.537" cy="283.827" r="4.846" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="901.683" cy="283.113" r="4.685" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="907.390" cy="328.053" r="4.634" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="895.977" cy="301.303" r="4.628" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="908.103" cy="275.623" r="4.621" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="891.340" cy="335.900" r="4.571" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="852.107" cy="266.350" r="4.537" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="886.703" cy="277.050" r="4.385" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="895.263" cy="303.800" r="4.365" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="1"><circle cx="861.023" cy="314.143" r="4.357" fill="#b9500e" fill-opacity="0.58" stroke="#1a2330" stroke-width="2"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="260.287" r="4.321" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="871.010" cy="253.867" r="4.265" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="343.390" r="4.224" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="881.710" cy="299.163" r="4.191" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="883.137" cy="264.923" r="4.191" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="898.117" cy="321.277" r="4.164" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.843" cy="354.803" r="4.157" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="864.590" cy="314.500" r="4.107" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="897.403" cy="316.283" r="4.088" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="900.613" cy="271.343" r="3.913" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="888.487" cy="255.650" r="3.835" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="850.323" cy="309.507" r="3.793" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="834.987" cy="279.903" r="3.789" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="845.330" cy="273.840" r="3.786" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="863.163" cy="242.097" r="3.428" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-in" data-kind="grp" data-goal="0"><circle cx="915.237" cy="234.607" r="3.067" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<g class="mk" data-mark="soc-set-out" data-kind="grp" data-goal="0"><circle cx="798.607" cy="334.830" r="3.020" fill="#b9500e" fill-opacity="0.58" stroke="#b9500e" stroke-width="0.5"/></g>
+<text x="504" y="468.3333333333333" font-size="16.0" fill="#1a2330" font-weight="600" text-anchor="start">4.16 xG · 0.078 xG/shot</text>
+<text x="504" y="495.3333333333333" font-size="15.1" fill="#566173" font-weight="400" text-anchor="start">45/53 inside the penalty area</text>
+</g><text x="28" y="543" font-size="16.0" fill="#566173" font-weight="400" text-anchor="start">Dark outline: goal · penalties excluded from maps</text>
+<text x="28" y="569" font-size="16.0" fill="#566173" font-weight="400" text-anchor="start">Source: StatsBomb Open Data · WWC 2023</text>
 </g></svg>

@@ -7,15 +7,16 @@ import re
 from html import escape
 from .cricket import PHASES, PHASE_OVERS, TSK
 
-INK = "#1f2328"
-MUTED = "#57606a"
-TEAL = "#0f766e"
-BLUE = "#3f5f9e"
-PALE = "#e6e8ea"
-ORANGE = "#b4541f"
+INK = "#1a2330"
+MUTED = "#566173"
+# Retain the exported names used by existing analyses; all marks use the editorial palette.
+TEAL = "#1a2330"
+BLUE = "#b9500e"
+PALE = "#d9dddf"
+ORANGE = "#b9500e"
 # System sans stack. SVGs loaded through <img>/<picture> cannot use page CSS or web fonts.
 HALO = ' stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke"'
-FONT = '"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif'
+FONT = 'Inter,Aptos,system-ui,-apple-system,Arial,sans-serif'
 SHORT = {"AF Milne": "A. Milne", "AJ Hosein": "A. Hosein", "AR Lamba": "A. Lamba",
          "Amshi de Silva": "A. de Silva", "D Ferreira": "D. Ferreira", "D Forrester": "D. Forrester",
          "GC Viljoen": "G. Viljoen", "Milind Kumar": "Milind Kumar", "Mohammad Mohsin": "M. Mohsin",
@@ -153,8 +154,8 @@ def bowling_chart(data, path, mobile=False):
             share = row["workload_share_pct"] if row else 0
             s.begin(slug("bow", bowler, phase), "cell", group=slug(bowler), missing="0" if row else "1")
             if share >= 20: fill, textcolor = TEAL, "#fff"
-            elif share >= 10: fill, textcolor = "#b5dcd5", INK
-            else: fill, textcolor = "#edf4f3", INK
+            elif share >= 10: fill, textcolor = "#d7c1aa", INK
+            else: fill, textcolor = "#f3efe9", INK
             s.rect(x + 2, y, cell - 5, rowheight - 4, fill, 4)
             s.text(x + cell / 2, y + (26 if mobile else 19), f'{share:.1f}%' if row else '—', 21 if mobile else 19, textcolor, 700, "middle")
             if row:
@@ -210,7 +211,7 @@ def scouting_chart(data, path, mobile=False):
         else:
             s.text(28, y + 19, label, 16)
             ly = y + 14
-        s.line(left, ly, x, ly, "#9ccfc8")
+        s.line(left, ly, x, ly, "#c4b3a2")
         s.circle(x, ly, 6, TEAL)
         s.text(x + 12, ly + 5, f"{value:.1f}%", 15, weight=700)
         s.end()

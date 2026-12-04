@@ -85,7 +85,7 @@ def chart(data,path,mobile=False):
     for i,g in enumerate(data['groups']):
         x=left+(i+.5)*(right-left)/4
         def y(value):return bottom-value/40*(bottom-top)
-        s.line(x,y(g['min_runs']),x,y(g['max_runs']),'#aebfc5')
+        s.line(x,y(g['min_runs']),x,y(g['max_runs']),'#7c8791')
         records=[r for r in data['matches'] if r['eligible'] and r['bucket']==g['bucket']]
         for j,r in enumerate(records):
             jitter=0 if len(records)==1 else (j/(len(records)-1)-.5)*(32 if mobile else 70)

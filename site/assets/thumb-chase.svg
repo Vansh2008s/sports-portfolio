@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
 <title id="title">chase</title><desc id="desc">Preview of the project visualization</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="320" height="240" fill="#fff"/>
-<line x1="40" y1="20" x2="290" y2="20" stroke="#e6e8ea" stroke-dasharray=""/>
-<line x1="40" y1="67.5" x2="290" y2="67.5" stroke="#e6e8ea" stroke-dasharray=""/>
-<line x1="40" y1="115.0" x2="290" y2="115.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<line x1="40" y1="162.5" x2="290" y2="162.5" stroke="#e6e8ea" stroke-dasharray=""/>
-<line x1="40" y1="210" x2="290" y2="210" stroke="#e6e8ea" stroke-dasharray=""/>
-<line x1="40" y1="210" x2="290" y2="20" stroke="#57606a" stroke-dasharray="5 5"/>
-<circle cx="66.9" cy="194.4" r="7" fill="#0f766e"/>
-<circle cx="115.6" cy="164.1" r="7" fill="#0f766e"/>
-<circle cx="165.4" cy="112.9" r="7" fill="#0f766e"/>
-<circle cx="215.8" cy="50.3" r="7" fill="#0f766e"/>
-<circle cx="257.1" cy="31.7" r="7" fill="#0f766e"/>
+<line x1="40" y1="20" x2="290" y2="20" stroke="#d9dddf" stroke-dasharray=""/>
+<line x1="40" y1="67.5" x2="290" y2="67.5" stroke="#d9dddf" stroke-dasharray=""/>
+<line x1="40" y1="115.0" x2="290" y2="115.0" stroke="#d9dddf" stroke-dasharray=""/>
+<line x1="40" y1="162.5" x2="290" y2="162.5" stroke="#d9dddf" stroke-dasharray=""/>
+<line x1="40" y1="210" x2="290" y2="210" stroke="#d9dddf" stroke-dasharray=""/>
+<line x1="40" y1="210" x2="290" y2="20" stroke="#566173" stroke-dasharray="5 5"/>
+<circle cx="66.9" cy="194.4" r="7" fill="#1a2330"/>
+<circle cx="115.6" cy="164.1" r="7" fill="#1a2330"/>
+<circle cx="165.4" cy="112.9" r="7" fill="#1a2330"/>
+<circle cx="215.8" cy="50.3" r="7" fill="#1a2330"/>
+<circle cx="257.1" cy="31.7" r="7" fill="#1a2330"/>
 </svg>

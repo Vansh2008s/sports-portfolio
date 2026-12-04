@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 416" role="img" aria-labelledby="title desc">
 <title id="title">IPL 2025 holdout calibration</title><desc id="desc">Coarse snapshot calibration bins; points compare mean predicted probability with observed chase-win frequency. Snapshots from the same match are correlated.</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="600" height="416" fill="#fff"/>
 <g transform="translate(0,-34)">
-<line x1="80" y1="370" x2="530" y2="370" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="376" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">0%</text>
-<text x="80" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">0%</text>
-<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="301.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">25%</text>
-<text x="192.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">25%</text>
-<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="226.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">50%</text>
-<text x="305.0" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">50%</text>
-<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="151.0" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">75%</text>
-<text x="417.5" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">75%</text>
-<line x1="80" y1="70" x2="530" y2="70" stroke="#e6e8ea" stroke-dasharray=""/>
-<text x="68" y="76" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="end">100%</text>
-<text x="530" y="398" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="middle">100%</text>
-<line x1="80" y1="370" x2="530" y2="70" stroke="#3f5f9e" stroke-dasharray="6 6"/>
+<line x1="80" y1="370" x2="530" y2="370" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="376" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">0%</text>
+<text x="80" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">0%</text>
+<line x1="80" y1="295.0" x2="530" y2="295.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="301.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">25%</text>
+<text x="192.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">25%</text>
+<line x1="80" y1="220.0" x2="530" y2="220.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="226.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">50%</text>
+<text x="305.0" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">50%</text>
+<line x1="80" y1="145.0" x2="530" y2="145.0" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="151.0" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">75%</text>
+<text x="417.5" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">75%</text>
+<line x1="80" y1="70" x2="530" y2="70" stroke="#d9dddf" stroke-dasharray=""/>
+<text x="68" y="76" font-size="14.3" fill="#566173" font-weight="400" text-anchor="end">100%</text>
+<text x="530" y="398" font-size="14.3" fill="#566173" font-weight="400" text-anchor="middle">100%</text>
+<line x1="80" y1="370" x2="530" y2="70" stroke="#b9500e" stroke-dasharray="6 6"/>
 <g class="mk" data-mark="cal-0" data-kind="pt">
-<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#0f766e"/>
-<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=232</text>
+<circle cx="128.38194969609017" cy="345.4310344827586" r="7" fill="#1a2330"/>
+<text x="139.38194969609017" y="336.4310344827586" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=232</text>
 </g>
 <g class="mk" data-mark="cal-0-2" data-kind="pt">
-<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#0f766e"/>
-<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=327</text>
+<circle cx="216.08091259100237" cy="297.5229357798165" r="7" fill="#1a2330"/>
+<text x="227.08091259100237" y="288.5229357798165" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=327</text>
 </g>
 <g class="mk" data-mark="cal-0-4" data-kind="pt">
-<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#0f766e"/>
-<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=270</text>
+<circle cx="305.6560899553742" cy="216.66666666666669" r="7" fill="#1a2330"/>
+<text x="316.6560899553742" y="207.66666666666669" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=270</text>
 </g>
 <g class="mk" data-mark="cal-0-6" data-kind="pt">
-<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#0f766e"/>
-<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=263</text>
+<circle cx="396.52845524478874" cy="117.90874524714829" r="7" fill="#1a2330"/>
+<text x="407.52845524478874" y="108.90874524714829" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=263</text>
 </g>
 <g class="mk" data-mark="cal-0-8" data-kind="pt">
-<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#0f766e"/>
-<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#57606a" font-weight="400" text-anchor="start">n=178</text>
+<circle cx="470.71707212689864" cy="88.53932584269664" r="7" fill="#1a2330"/>
+<text x="481.71707212689864" y="79.53932584269664" font-size="12.6" fill="#566173" font-weight="400" text-anchor="start">n=178</text>
 </g>
-<text x="80" y="429" font-size="14.3" fill="#57606a" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
+<text x="80" y="429" font-size="14.3" fill="#566173" font-weight="400" text-anchor="start">Predicted win chance; vertical axis = observed win fraction</text>
 </g>
 </svg>

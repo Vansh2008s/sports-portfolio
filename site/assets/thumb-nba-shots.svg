@@ -1,80 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
 <title id="title">nba-shots</title><desc id="desc">Preview of the project visualization</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="320" height="240" fill="#fff"/>
-<rect x="35" y="5" width="250.0" height="235.0" rx="0" fill="#f4f6f6"/>
+<rect x="35" y="5" width="250.0" height="235.0" rx="0" fill="#f8f6f2"/>
 <line x1="120.0" y1="5.0" x2="120.0" y2="100.0" stroke="#b6bec2" stroke-dasharray=""/>
 <line x1="200.0" y1="5.0" x2="200.0" y2="100.0" stroke="#b6bec2" stroke-dasharray=""/>
 <line x1="120.0" y1="100.0" x2="200.0" y2="100.0" stroke="#b6bec2" stroke-dasharray=""/>
 <circle cx="46.0" cy="20.0" r="0.8" fill="#a9b1b6"/>
-<circle cx="54.0" cy="20.0" r="3.5" fill="#b4541f"/>
+<circle cx="54.0" cy="20.0" r="3.5" fill="#b9500e"/>
 <circle cx="46.0" cy="50.0" r="0.8" fill="#a9b1b6"/>
-<circle cx="54.0" cy="50.0" r="5.4" fill="#0f766e"/>
+<circle cx="54.0" cy="50.0" r="5.4" fill="#1a2330"/>
 <circle cx="46.0" cy="80.0" r="0.6" fill="#a9b1b6"/>
-<circle cx="54.0" cy="80.0" r="3.2" fill="#0f766e"/>
-<circle cx="54.0" cy="110.0" r="4.1" fill="#b4541f"/>
-<circle cx="54.0" cy="140.0" r="1.8" fill="#0f766e"/>
+<circle cx="54.0" cy="80.0" r="3.2" fill="#1a2330"/>
+<circle cx="54.0" cy="110.0" r="4.1" fill="#b9500e"/>
+<circle cx="54.0" cy="140.0" r="1.8" fill="#1a2330"/>
 <circle cx="76.0" cy="20.0" r="1.1" fill="#a9b1b6"/>
-<circle cx="76.0" cy="50.0" r="2.4" fill="#0f766e"/>
+<circle cx="76.0" cy="50.0" r="2.4" fill="#1a2330"/>
 <circle cx="76.0" cy="80.0" r="1.3" fill="#a9b1b6"/>
 <circle cx="76.0" cy="110.0" r="1.2" fill="#a9b1b6"/>
-<circle cx="84.0" cy="110.0" r="2.7" fill="#0f766e"/>
-<circle cx="84.0" cy="140.0" r="7.6" fill="#0f766e"/>
-<circle cx="84.0" cy="170.0" r="2.1" fill="#0f766e"/>
+<circle cx="84.0" cy="110.0" r="2.7" fill="#1a2330"/>
+<circle cx="84.0" cy="140.0" r="7.6" fill="#1a2330"/>
+<circle cx="84.0" cy="170.0" r="2.1" fill="#1a2330"/>
 <circle cx="84.0" cy="200.0" r="0.5" fill="#a9b1b6"/>
 <circle cx="106.0" cy="20.0" r="1.0" fill="#a9b1b6"/>
-<circle cx="106.0" cy="50.0" r="2.7" fill="#b4541f"/>
-<circle cx="106.0" cy="80.0" r="3.0" fill="#b4541f"/>
-<circle cx="106.0" cy="110.0" r="2.8" fill="#b4541f"/>
+<circle cx="106.0" cy="50.0" r="2.7" fill="#b9500e"/>
+<circle cx="106.0" cy="80.0" r="3.0" fill="#b9500e"/>
+<circle cx="106.0" cy="110.0" r="2.8" fill="#b9500e"/>
 <circle cx="106.0" cy="140.0" r="1.1" fill="#a9b1b6"/>
-<circle cx="114.0" cy="140.0" r="5.0" fill="#0f766e"/>
-<circle cx="114.0" cy="170.0" r="4.2" fill="#0f766e"/>
-<circle cx="136.0" cy="20.0" r="3.4" fill="#0f766e"/>
-<circle cx="136.0" cy="50.0" r="8.5" fill="#b4541f"/>
-<circle cx="136.0" cy="80.0" r="4.1" fill="#0f766e"/>
-<circle cx="136.0" cy="110.0" r="3.0" fill="#0f766e"/>
+<circle cx="114.0" cy="140.0" r="5.0" fill="#1a2330"/>
+<circle cx="114.0" cy="170.0" r="4.2" fill="#1a2330"/>
+<circle cx="136.0" cy="20.0" r="3.4" fill="#1a2330"/>
+<circle cx="136.0" cy="50.0" r="8.5" fill="#b9500e"/>
+<circle cx="136.0" cy="80.0" r="4.1" fill="#1a2330"/>
+<circle cx="136.0" cy="110.0" r="3.0" fill="#1a2330"/>
 <circle cx="136.0" cy="140.0" r="1.2" fill="#a9b1b6"/>
-<circle cx="144.0" cy="140.0" r="1.6" fill="#0f766e"/>
-<circle cx="144.0" cy="170.0" r="4.6" fill="#b4541f"/>
+<circle cx="144.0" cy="140.0" r="1.6" fill="#1a2330"/>
+<circle cx="144.0" cy="170.0" r="4.6" fill="#b9500e"/>
 <circle cx="144.0" cy="200.0" r="0.6" fill="#a9b1b6"/>
-<circle cx="166.0" cy="20.0" r="8.5" fill="#0f766e"/>
-<circle cx="166.0" cy="50.0" r="12.5" fill="#0f766e"/>
-<circle cx="166.0" cy="80.0" r="4.6" fill="#b4541f"/>
-<circle cx="166.0" cy="110.0" r="3.3" fill="#0f766e"/>
+<circle cx="166.0" cy="20.0" r="8.5" fill="#1a2330"/>
+<circle cx="166.0" cy="50.0" r="12.5" fill="#1a2330"/>
+<circle cx="166.0" cy="80.0" r="4.6" fill="#b9500e"/>
+<circle cx="166.0" cy="110.0" r="3.3" fill="#1a2330"/>
 <circle cx="166.0" cy="140.0" r="1.0" fill="#a9b1b6"/>
 <circle cx="174.0" cy="140.0" r="1.4" fill="#a9b1b6"/>
-<circle cx="174.0" cy="170.0" r="5.2" fill="#0f766e"/>
+<circle cx="174.0" cy="170.0" r="5.2" fill="#1a2330"/>
 <circle cx="174.0" cy="200.0" r="0.7" fill="#a9b1b6"/>
 <circle cx="196.0" cy="20.0" r="1.0" fill="#a9b1b6"/>
-<circle cx="196.0" cy="50.0" r="3.6" fill="#b4541f"/>
-<circle cx="196.0" cy="80.0" r="3.4" fill="#0f766e"/>
-<circle cx="196.0" cy="110.0" r="3.4" fill="#b4541f"/>
+<circle cx="196.0" cy="50.0" r="3.6" fill="#b9500e"/>
+<circle cx="196.0" cy="80.0" r="3.4" fill="#1a2330"/>
+<circle cx="196.0" cy="110.0" r="3.4" fill="#b9500e"/>
 <circle cx="196.0" cy="140.0" r="0.9" fill="#a9b1b6"/>
-<circle cx="204.0" cy="140.0" r="3.7" fill="#b4541f"/>
-<circle cx="204.0" cy="170.0" r="4.1" fill="#0f766e"/>
+<circle cx="204.0" cy="140.0" r="3.7" fill="#b9500e"/>
+<circle cx="204.0" cy="170.0" r="4.1" fill="#1a2330"/>
 <circle cx="204.0" cy="200.0" r="0.3" fill="#a9b1b6"/>
 <circle cx="204.0" cy="230.0" r="0.3" fill="#a9b1b6"/>
 <circle cx="226.0" cy="20.0" r="1.0" fill="#a9b1b6"/>
-<circle cx="226.0" cy="50.0" r="2.7" fill="#b4541f"/>
-<circle cx="226.0" cy="80.0" r="2.2" fill="#0f766e"/>
-<circle cx="226.0" cy="110.0" r="1.9" fill="#0f766e"/>
+<circle cx="226.0" cy="50.0" r="2.7" fill="#b9500e"/>
+<circle cx="226.0" cy="80.0" r="2.2" fill="#1a2330"/>
+<circle cx="226.0" cy="110.0" r="1.9" fill="#1a2330"/>
 <circle cx="234.0" cy="110.0" r="0.7" fill="#a9b1b6"/>
 <circle cx="226.0" cy="140.0" r="0.3" fill="#a9b1b6"/>
-<circle cx="234.0" cy="140.0" r="7.6" fill="#0f766e"/>
-<circle cx="234.0" cy="170.0" r="2.1" fill="#0f766e"/>
+<circle cx="234.0" cy="140.0" r="7.6" fill="#1a2330"/>
+<circle cx="234.0" cy="170.0" r="2.1" fill="#1a2330"/>
 <circle cx="234.0" cy="200.0" r="0.5" fill="#a9b1b6"/>
 <circle cx="256.0" cy="20.0" r="0.8" fill="#a9b1b6"/>
-<circle cx="264.0" cy="20.0" r="2.6" fill="#b4541f"/>
+<circle cx="264.0" cy="20.0" r="2.6" fill="#b9500e"/>
 <circle cx="256.0" cy="50.0" r="1.1" fill="#a9b1b6"/>
-<circle cx="264.0" cy="50.0" r="3.0" fill="#0f766e"/>
+<circle cx="264.0" cy="50.0" r="3.0" fill="#1a2330"/>
 <circle cx="256.0" cy="80.0" r="0.8" fill="#a9b1b6"/>
-<circle cx="264.0" cy="80.0" r="2.9" fill="#0f766e"/>
+<circle cx="264.0" cy="80.0" r="2.9" fill="#1a2330"/>
 <circle cx="256.0" cy="110.0" r="0.5" fill="#a9b1b6"/>
-<circle cx="264.0" cy="110.0" r="4.6" fill="#0f766e"/>
-<circle cx="264.0" cy="140.0" r="3.0" fill="#0f766e"/>
+<circle cx="264.0" cy="110.0" r="4.6" fill="#1a2330"/>
+<circle cx="264.0" cy="140.0" r="3.0" fill="#1a2330"/>
 <circle cx="264.0" cy="170.0" r="0.7" fill="#a9b1b6"/>
 <circle cx="264.0" cy="230.0" r="0.3" fill="#a9b1b6"/>
-<circle cx="284.0" cy="20.0" r="2.2" fill="#0f766e"/>
-<circle cx="284.0" cy="50.0" r="4.3" fill="#0f766e"/>
-<circle cx="284.0" cy="80.0" r="2.5" fill="#0f766e"/>
+<circle cx="284.0" cy="20.0" r="2.2" fill="#1a2330"/>
+<circle cx="284.0" cy="50.0" r="4.3" fill="#1a2330"/>
+<circle cx="284.0" cy="80.0" r="2.5" fill="#1a2330"/>
 </svg>

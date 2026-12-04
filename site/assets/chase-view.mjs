@@ -57,30 +57,30 @@ try {
     plot.style.fontFamily = '"Segoe UI",system-ui,-apple-system,Arial,sans-serif';
     for (const p of [0, .25, .5, .75, 1]) {
       const y = fy(p);
-      plot.append(el('line', {x1: geo.X0, y1: y, x2: geo.X1, y2: y, stroke: '#e6e8ea'}), el('text', {x: geo.X0 - 8, y: y + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#57606a'}, `${p * 100}%`));
+      plot.append(el('line', {x1: geo.X0, y1: y, x2: geo.X1, y2: y, stroke: '#d9dddf'}), el('text', {x: geo.X0 - 8, y: y + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#566173'}, `${p * 100}%`));
     }
-    for (const over of [0, 5, 10, 15, 20]) plot.append(el('text', {x: fx(over * 6), y: geo.Y1 + 20, 'text-anchor': over === 20 ? 'end' : over === 0 ? 'start' : 'middle', 'font-size': 12, fill: '#57606a'}, `${over} ov`));
-    plot.append(el('text', {x: geo.X0, y: geo.Y1 + 42, 'font-size': 12, fill: '#57606a'}, 'Overs bowled (positions use legal balls)'), el('text', {x: geo.X0, y: 12, 'font-size': 12, fill: '#57606a'}, 'Estimated chase-win probability'));
+    for (const over of [0, 5, 10, 15, 20]) plot.append(el('text', {x: fx(over * 6), y: geo.Y1 + 20, 'text-anchor': over === 20 ? 'end' : over === 0 ? 'start' : 'middle', 'font-size': 12, fill: '#566173'}, `${over} ov`));
+    plot.append(el('text', {x: geo.X0, y: geo.Y1 + 42, 'font-size': 12, fill: '#566173'}, 'Overs bowled (positions use legal balls)'), el('text', {x: geo.X0, y: 12, 'font-size': 12, fill: '#566173'}, 'Estimated chase-win probability'));
     const by = fy(baseline);
-    plot.append(el('line', {x1: geo.X0, y1: by, x2: geo.X1, y2: by, stroke: '#3f5f9e', 'stroke-dasharray': '6 5'}), el('text', {x: geo.X1, y: by - 6, 'text-anchor': 'end', 'font-size': 12, fill: '#3f5f9e'}, `Constant baseline ${pct(baseline)}`));
+    plot.append(el('line', {x1: geo.X0, y1: by, x2: geo.X1, y2: by, stroke: '#b9500e', 'stroke-dasharray': '6 5'}), el('text', {x: geo.X1, y: by - 6, 'text-anchor': 'end', 'font-size': 12, fill: '#b9500e'}, `Constant baseline ${pct(baseline)}`));
     const live = m.states.filter(x => !x.terminal), final = m.states.find(x => x.terminal);
-    plot.append(el('polyline', {points: live.map(x => `${fx(x.balls_bowled)},${fy(x.probability)}`).join(' '), fill: 'none', stroke: '#0f766e', 'stroke-width': 2.5}));
+    plot.append(el('polyline', {points: live.map(x => `${fx(x.balls_bowled)},${fy(x.probability)}`).join(' '), fill: 'none', stroke: '#1a2330', 'stroke-width': 2.5}));
     if (final && live.length) {
       const last = live[live.length - 1];
-      plot.append(el('line', {x1: fx(last.balls_bowled), y1: fy(last.probability), x2: fx(final.balls_bowled), y2: fy(final.probability), stroke: '#6b7280', 'stroke-dasharray': '3 4'}));
+      plot.append(el('line', {x1: fx(last.balls_bowled), y1: fy(last.probability), x2: fx(final.balls_bowled), y2: fy(final.probability), stroke: '#566173', 'stroke-dasharray': '3 4'}));
     }
     m.states.forEach((x, i) => {
       const cx = fx(x.balls_bowled), cy = fy(x.probability);
-      if (x.terminal) plot.append(el('path', {d: `M${cx},${cy - 7} L${cx + 7},${cy} L${cx},${cy + 7} L${cx - 7},${cy} Z`, fill: '#6b7280', 'data-i': i}));
-      else plot.append(el('circle', {cx, cy, r: 3.5, fill: '#0f766e', 'data-i': i}));
+      if (x.terminal) plot.append(el('path', {d: `M${cx},${cy - 7} L${cx + 7},${cy} L${cx},${cy + 7} L${cx - 7},${cy} Z`, fill: '#566173', 'data-i': i}));
+      else plot.append(el('circle', {cx, cy, r: 3.5, fill: '#1a2330', 'data-i': i}));
     });
-    if (final) plot.append(el('text', {x: fx(final.balls_bowled) - 14, y: final.probability > .5 ? fy(final.probability) + 4 : fy(final.probability) - 10, 'text-anchor': 'end', 'font-size': 12, fill: '#4b535c'}, `${m.won ? 'Chase won' : 'Chase lost'} — final result`));
+    if (final) plot.append(el('text', {x: fx(final.balls_bowled) - 14, y: final.probability > .5 ? fy(final.probability) + 4 : fy(final.probability) - 10, 'text-anchor': 'end', 'font-size': 12, fill: '#566173'}, `${m.won ? 'Chase won' : 'Chase lost'} — final result`));
     const sx = fx(s.balls_bowled), sy = fy(s.probability);
-    plot.append(el('line', {x1: sx, y1: geo.Y0, x2: sx, y2: geo.Y1, stroke: '#b4541f', 'stroke-dasharray': '4 4'}));
-    if (s.terminal) plot.append(el('path', {d: `M${sx},${sy - 10} L${sx + 10},${sy} L${sx},${sy + 10} L${sx - 10},${sy} Z`, fill: '#b4541f', stroke: '#fff', 'stroke-width': 2}));
-    else plot.append(el('circle', {cx: sx, cy: sy, r: 7, fill: '#b4541f', stroke: '#fff', 'stroke-width': 2}));
-    plot.append(el('circle', {cx: sx, cy: sy, r: 12, fill: 'none', stroke: '#1f2328', 'stroke-width': 1.5, 'stroke-dasharray': '3 2'}));
-    const hover = el('circle', {r: 10, fill: 'none', stroke: '#1f2328', 'stroke-width': 1.5, visibility: 'hidden', 'pointer-events': 'none'});
+    plot.append(el('line', {x1: sx, y1: geo.Y0, x2: sx, y2: geo.Y1, stroke: '#b9500e', 'stroke-dasharray': '4 4'}));
+    if (s.terminal) plot.append(el('path', {d: `M${sx},${sy - 10} L${sx + 10},${sy} L${sx},${sy + 10} L${sx - 10},${sy} Z`, fill: '#b9500e', stroke: '#fff', 'stroke-width': 2}));
+    else plot.append(el('circle', {cx: sx, cy: sy, r: 7, fill: '#b9500e', stroke: '#fff', 'stroke-width': 2}));
+    plot.append(el('circle', {cx: sx, cy: sy, r: 12, fill: 'none', stroke: '#1a2330', 'stroke-width': 1.5, 'stroke-dasharray': '3 2'}));
+    const hover = el('circle', {r: 10, fill: 'none', stroke: '#1a2330', 'stroke-width': 1.5, visibility: 'hidden', 'pointer-events': 'none'});
     plot.append(hover);
     plot.hoverRing = hover;
     $('chase-plot').replaceChildren(plot);

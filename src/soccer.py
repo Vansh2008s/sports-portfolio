@@ -68,14 +68,14 @@ def shot_map(team, shots, summary, path, mobile=False):
         h = w * 80 / 120
         color = TEAL if j == 0 else ORANGE
         s.text(x0, y0 - 20, f'{cat} · {len(group)} shots', 22, color, 700)
-        s.rect(x0, y0, w, h, '#f2f8f5', 3)
+        s.rect(x0, y0, w, h, '#f8f6f2', 3)
         # Pitch boundaries and both penalty areas, with a consistent 120×80 grid.
         for a, b, c, d in [(0,0,120,0),(0,80,120,80),(0,0,0,80),(120,0,120,80),
                             (60,0,60,80),(102,18,120,18),(102,62,120,62),(102,18,102,62),
                             (0,18,18,18),(0,62,18,62),(18,18,18,62),
                             (114,30,120,30),(114,50,120,50),(114,30,114,50)]:
-            s.line(x0+a/120*w,y0+b/80*h,x0+c/120*w,y0+d/80*h,'#93b5a9')
-        s.parts.append(f'<circle cx="{x0+w/2}" cy="{y0+h/2}" r="{w/120*9.15}" fill="none" stroke="#93b5a9"/>')
+            s.line(x0+a/120*w,y0+b/80*h,x0+c/120*w,y0+d/80*h,'#a5abae')
+        s.parts.append(f'<circle cx="{x0+w/2}" cy="{y0+h/2}" r="{w/120*9.15}" fill="none" stroke="#a5abae"/>')
         s.text(x0+w, y0-4, 'Opponent goal', 15, MUTED, anchor='end')
         for shot in sorted(group, key=lambda v: -v['xg']):
             # One source corner-shot coordinate is x=120.5; clamp the figure only.

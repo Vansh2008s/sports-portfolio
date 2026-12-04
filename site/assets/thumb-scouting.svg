@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
 <title id="title">scouting</title><desc id="desc">Preview of the project visualization</desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="320" height="240" fill="#fff"/>
-<line x1="166.578125" y1="14" x2="166.578125" y2="226" stroke="#3f5f9e" stroke-dasharray="5 4"/>
-<line x1="24" y1="26.0" x2="164.6" y2="26.0" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="164.6" cy="26.0" r="5" fill="#0f766e"/>
-<line x1="24" y1="46.5" x2="89.6" y2="46.5" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="89.6" cy="46.5" r="5" fill="#0f766e"/>
-<line x1="24" y1="67.0" x2="183.4" y2="67.0" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="183.4" cy="67.0" r="5" fill="#0f766e"/>
-<line x1="24" y1="87.5" x2="108.4" y2="87.5" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="108.4" cy="87.5" r="5" fill="#0f766e"/>
-<line x1="24" y1="108.0" x2="108.4" y2="108.0" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="108.4" cy="108.0" r="5" fill="#0f766e"/>
-<line x1="24" y1="128.5" x2="239.6" y2="128.5" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="239.6" cy="128.5" r="5" fill="#0f766e"/>
-<line x1="24" y1="149.0" x2="183.4" y2="149.0" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="183.4" cy="149.0" r="5" fill="#0f766e"/>
-<line x1="24" y1="169.5" x2="239.6" y2="169.5" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="239.6" cy="169.5" r="5" fill="#0f766e"/>
-<line x1="24" y1="190.0" x2="127.1" y2="190.0" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="127.1" cy="190.0" r="5" fill="#0f766e"/>
-<line x1="24" y1="210.5" x2="136.5" y2="210.5" stroke="#9ccfc8" stroke-dasharray=""/>
-<circle cx="136.5" cy="210.5" r="5" fill="#0f766e"/>
+<line x1="166.578125" y1="14" x2="166.578125" y2="226" stroke="#b9500e" stroke-dasharray="5 4"/>
+<line x1="24" y1="26.0" x2="164.6" y2="26.0" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="164.6" cy="26.0" r="5" fill="#1a2330"/>
+<line x1="24" y1="46.5" x2="89.6" y2="46.5" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="89.6" cy="46.5" r="5" fill="#1a2330"/>
+<line x1="24" y1="67.0" x2="183.4" y2="67.0" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="183.4" cy="67.0" r="5" fill="#1a2330"/>
+<line x1="24" y1="87.5" x2="108.4" y2="87.5" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="108.4" cy="87.5" r="5" fill="#1a2330"/>
+<line x1="24" y1="108.0" x2="108.4" y2="108.0" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="108.4" cy="108.0" r="5" fill="#1a2330"/>
+<line x1="24" y1="128.5" x2="239.6" y2="128.5" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="239.6" cy="128.5" r="5" fill="#1a2330"/>
+<line x1="24" y1="149.0" x2="183.4" y2="149.0" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="183.4" cy="149.0" r="5" fill="#1a2330"/>
+<line x1="24" y1="169.5" x2="239.6" y2="169.5" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="239.6" cy="169.5" r="5" fill="#1a2330"/>
+<line x1="24" y1="190.0" x2="127.1" y2="190.0" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="127.1" cy="190.0" r="5" fill="#1a2330"/>
+<line x1="24" y1="210.5" x2="136.5" y2="210.5" stroke="#c4b3a2" stroke-dasharray=""/>
+<circle cx="136.5" cy="210.5" r="5" fill="#1a2330"/>
 </svg>

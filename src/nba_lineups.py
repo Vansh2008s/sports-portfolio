@@ -99,7 +99,7 @@ def chart(data,path,mobile=False):
     width,height=(400,1050) if mobile else (940,680)
     s=SVG(width,height,'Boston’s five most-used lineups and quarter usage',
           'Bars split independently reconstructed playing time by quarter. The page table contains published minutes, possessions and observed ratings. This is not a causal lineup ranking.')
-    colors=[TEAL,BLUE,'#b26726','#81709c','#9babb0']
+    colors=[TEAL,BLUE,'#718095','#7c350c','#8b8e91']
     for q,color in enumerate(colors,1):
         x=18+(q-1)*(72 if mobile else 105)
         s.rect(x,80,12,12,color);s.text(x+18,92,'OT' if q==5 else f'Q{q}',16,MUTED)

@@ -13,8 +13,8 @@ URL; project pages keep their own absolute canonical URLs. The existing root
 redirect and all visible page content remain unchanged.
 
 The committed `site/assets/social-preview.png` is 1200 × 630, about 79 KiB,
-with the portfolio's Segoe UI typography, white background, charcoal type,
-teal accent and an inset of the actual Boston shot-location bins. To regenerate
+with the portfolio's Aptos/system typography, warm paper background, navy type,
+burnt-orange accent and an inset of the actual Boston shot-location bins. To regenerate
 it on Windows, run `./scripts/build_social_image.ps1` from PowerShell. The
 renderer uses built-in System.Drawing; Pages/CI uses the committed image and
 requires no image-rendering dependency.

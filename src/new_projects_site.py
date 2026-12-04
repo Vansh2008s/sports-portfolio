@@ -15,9 +15,9 @@ def build_extensions():
         if lineup_path.exists():
             lineup_page(read_json(lineup_path))
         projects = [p for p in PROJECTS if p[0].startswith('nba-')]
-        body = intro('', 'NBA analytics',
-                     'Boston Celtics shot selection, shot-making and rotations, with explicit samples, comparisons and limitations.')
-        body += '<section class="wrap section"><div class="entry-list">' + ''.join(card(p) for p in projects) + '</div>'
+        body = intro('Basketball', 'Where the shots fall.<br>Who shares the floor.',
+                     'I start with Boston: the shots the Celtics take and the five-player groups that carry their rotation.')
+        body += '<section class="wrap section"><div class="entry-list">' + ''.join(card(p, i == 0) for i,p in enumerate(projects)) + '</div>'
         body += links([('analytics.html','All Sports Analytics')]) + '</section>'
         save('nba.html', 'NBA Analytics', body, section='analytics')
     recovery=ROOT/'results/sports/powerplay-recovery.json'
@@ -27,8 +27,8 @@ def build_extensions():
     if early.exists():
         early_page(read_json(early))
         projects=[p for p in PROJECTS if p[0] in ('nfl','nfl-early')]
-        body=intro('','NFL analytics','Fourth-down decisions and Baltimore early-down play calling, with the denominators and situations behind each rate.')
-        body+='<section class="wrap section"><div class="entry-list">'+''.join(card(p) for p in projects)+'</div>'+links([('analytics.html','All Sports Analytics')])+'</section>'
+        body=intro('Football','Before the snap.','I look at the decisions before the result: fourth-down choices around the league and Baltimore’s early-down play calling.')
+        body+='<section class="wrap section"><div class="entry-list">'+''.join(card(p, i == 0) for i,p in enumerate(projects))+'</div>'+links([('analytics.html','All Sports Analytics')])+'</section>'
         save('nfl-analytics.html','NFL Analytics',body,section='analytics')
 
 

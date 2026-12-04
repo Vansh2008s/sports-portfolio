@@ -11,6 +11,19 @@ from .pipeline import ROOT
 
 RESULTS = ROOT / 'results'
 COLOR_MAP = {'#142c3c': INK, '#4c6270': MUTED, '#08766c': TEAL, '#ab421c': ORANGE, '#4965a1': BLUE}
+COLOR_MAP.update({'#1f2328': INK, '#57606a': MUTED, '#0f766e': TEAL, '#3f5f9e': BLUE,
+                  '#b4541f': ORANGE, '#f2f8f5': '#f8f6f2', '#93b5a9': '#a5abae',
+                  '#f4f6f6': '#f8f6f2', '#f5f8f9': '#f8f6f2', '#b5dcd5': '#d7c1aa',
+                  '#edf4f3': '#f3efe9', '#9ccfc8': '#c4b3a2'})
+
+
+def brand_svg(path):
+    """Recolor preserved maps without changing geometry, labels or data marks."""
+    svg = path.read_text(encoding='utf-8')
+    for old, new in COLOR_MAP.items():
+        svg = svg.replace(old, new)
+    svg = re.sub(r'<style>.*?</style>', f'<style>text{{font-family:{FONT};font-variant-numeric:tabular-nums}}</style>', svg, count=1)
+    path.write_text(svg, encoding='utf-8')
 
 
 def restyle_soccer_map(path):
@@ -69,7 +82,7 @@ def thumb_nba_shots(data):
 
 def thumb_nba_lineups(data):
     s = thumb_canvas('nba-lineups')
-    colors = [TEAL, BLUE, '#b26726', '#81709c', '#9babb0']
+    colors = [TEAL, BLUE, '#718095', '#7c350c', '#8b8e91']
     top = max(r['reconstructed_minutes'] for r in data['top_lineups'])
     for i, r in enumerate(data['top_lineups']):
         x, y = 24, 24 + i * 40
@@ -118,22 +131,17 @@ def thumb_nfl_early(data):
 
 
 def thumb_nfl(data):
-    """Explorer-style preview: three filter controls, three metric tiles and decision bars."""
+    """Actual fourth-down rates, without a miniature dashboard interface."""
     s = thumb_canvas('nfl')
-    for i in range(3):
-        s.rect(20 + i * 100, 18, 88, 22, '#fff', 4)
-        s.parts[-1] = s.parts[-1].replace('fill="#fff"', f'fill="#fff" stroke="#b6bcc0"')
-        s.rect(26 + i * 100, 27, 40, 4, '#b6bcc0', 2)
     short, long_ = data['short_yardage'], data['seven_plus_yards']
-    for i, v in enumerate((short['go_rate'], short['conversion_rate'], long_['go_rate'])):
-        x = 20 + i * 100
-        s.rect(x, 56, 88, 56, '#f4f6f6', 4)
-        s.rect(x + 10, 68, round(68 * v, 1), 8, TEAL, 2)
-        s.rect(x + 10, 88, 40, 6, '#c9cfd2', 2)
-    for i, (v, color) in enumerate(((short['go_rate'], TEAL), (1 - short['go_rate'], '#86898d'),
-                                    (long_['go_rate'], TEAL), (1 - long_['go_rate'], '#86898d'))):
-        s.rect(20, 132 + i * 24, 280, 16, '#e4e6e8', 2)
-        s.rect(20, 132 + i * 24, round(280 * v, 1), 16, color, 2)
+    for i, (label, rate, color) in enumerate((('Go, fourth-and-1', short['go_rate'], TEAL),
+                                             ('Convert, fourth-and-1', short['conversion_rate'], BLUE),
+                                             ('Go, seven-plus yards', long_['go_rate'], TEAL))):
+        y = 25 + i * 72
+        s.text(20, y, label, 16, MUTED)
+        s.text(300, y, f'{rate:.1%}', 16, INK, 700, 'end')
+        s.rect(20, y+12, 280, 22, '#eee8e0')
+        s.rect(20, y+12, round(280*rate,1), 22, color)
     save_thumb(s, 'nfl')
 
 
@@ -154,7 +162,7 @@ def thumb_bowling(data):
     for i, b in enumerate(bowlers):
         for j, phase in enumerate(('Powerplay', 'Middle', 'Death')):
             share = lookup.get((b, phase), 0)
-            fill = TEAL if share >= 20 else '#b5dcd5' if share >= 10 else '#edf4f3'
+            fill = TEAL if share >= 20 else '#d7c1aa' if share >= 10 else '#f3efe9'
             s.rect(30 + j * 88, round(10 + i * row_h, 1), 82, round(row_h - 3, 1), fill, 3)
     save_thumb(s, 'bowling')
 
@@ -204,6 +212,8 @@ def build_figures():
     thumb_nba_shots(shots); thumb_nba_lineups(lineups); thumb_chase(chase); thumb_powerplay(recovery)
     thumb_nfl_early(early); thumb_nfl(nfl); thumb_batting(legacy); thumb_bowling(legacy); thumb_scouting(legacy)
     thumb_soccer()
+    for path in sorted(ASSETS.glob('*.svg')):
+        brand_svg(path)
 
 
 def annotate_soccer_map(path):

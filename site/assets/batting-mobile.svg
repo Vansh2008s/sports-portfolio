@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 612" role="img" aria-labelledby="title desc">
 <title id="title">TSK scoring by innings phase — MLC 2026</title><desc id="desc">Pooled team runs per six legal balls; TSK versus all other eligible teams. Powerplay: 8.73 versus 8.55. Middle: 7.02 versus 8.13. Death: 10.12 versus 9.86. </desc>
-<style>text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:Inter,Aptos,system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect width="400" height="612" fill="#fff"/>
 <g transform="translate(0,-28)">
-<rect x="16" y="49" width="14" height="14" rx="0" fill="#0f766e"/>
-<text x="38" y="63" font-size="18.4" fill="#1f2328" font-weight="400" text-anchor="start">TSK</text>
-<rect x="124" y="49" width="14" height="14" rx="0" fill="#3f5f9e"/>
-<text x="146" y="63" font-size="18.4" fill="#1f2328" font-weight="400" text-anchor="start">Other teams</text>
+<rect x="16" y="49" width="14" height="14" rx="0" fill="#1a2330"/>
+<text x="38" y="63" font-size="18.4" fill="#1a2330" font-weight="400" text-anchor="start">TSK</text>
+<rect x="124" y="49" width="14" height="14" rx="0" fill="#b9500e"/>
+<text x="146" y="63" font-size="18.4" fill="#1a2330" font-weight="400" text-anchor="start">Other teams</text>
 <g class="mk" data-mark="bat-Powerplay" data-kind="bar">
-<text x="16" y="110" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Powerplay · overs 1–6</text>
-<text x="16" y="221" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ +0.19 R/over · n=10 / 48</text>
+<text x="16" y="110" font-size="20.2" fill="#1a2330" font-weight="600" text-anchor="start">Powerplay · overs 1–6</text>
+<text x="16" y="221" font-size="17.5" fill="#566173" font-weight="400" text-anchor="start">Δ +0.19 R/over · n=10 / 48</text>
 </g>
 <g class="mk" data-mark="bat-Powerplay-tsk" data-kind="bar">
-<rect x="16" y="126" width="209.6" height="25" rx="3" fill="#0f766e"/>
-<text x="234.6" y="146" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.73</text>
+<rect x="16" y="126" width="209.6" height="25" rx="3" fill="#1a2330"/>
+<text x="234.6" y="146" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">8.73</text>
 </g>
 <g class="mk" data-mark="bat-Powerplay-rest" data-kind="bar">
-<rect x="16" y="163" width="205.08333333333334" height="25" rx="3" fill="#3f5f9e"/>
-<text x="230.08333333333334" y="183" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.55</text>
+<rect x="16" y="163" width="205.08333333333334" height="25" rx="3" fill="#b9500e"/>
+<text x="230.08333333333334" y="183" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">8.55</text>
 </g>
 <g class="mk" data-mark="bat-Middle" data-kind="bar">
-<text x="16" y="276" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Middle · overs 7–15</text>
-<text x="16" y="387" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ -1.11 R/over · n=10 / 48</text>
+<text x="16" y="276" font-size="20.2" fill="#1a2330" font-weight="600" text-anchor="start">Middle · overs 7–15</text>
+<text x="16" y="387" font-size="17.5" fill="#566173" font-weight="400" text-anchor="start">Δ -1.11 R/over · n=10 / 48</text>
 </g>
 <g class="mk" data-mark="bat-Middle-tsk" data-kind="bar">
-<rect x="16" y="292" width="168.53333333333333" height="25" rx="3" fill="#0f766e"/>
-<text x="193.53333333333333" y="312" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">7.02</text>
+<rect x="16" y="292" width="168.53333333333333" height="25" rx="3" fill="#1a2330"/>
+<text x="193.53333333333333" y="312" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">7.02</text>
 </g>
 <g class="mk" data-mark="bat-Middle-rest" data-kind="bar">
-<rect x="16" y="329" width="195.05555555555554" height="25" rx="3" fill="#3f5f9e"/>
-<text x="220.05555555555554" y="349" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">8.13</text>
+<rect x="16" y="329" width="195.05555555555554" height="25" rx="3" fill="#b9500e"/>
+<text x="220.05555555555554" y="349" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">8.13</text>
 </g>
 <g class="mk" data-mark="bat-Death" data-kind="bar">
-<text x="16" y="442" font-size="20.2" fill="#1f2328" font-weight="600" text-anchor="start">Death · overs 16–20</text>
-<text x="16" y="553" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">Δ +0.26 R/over · n=10 / 48</text>
+<text x="16" y="442" font-size="20.2" fill="#1a2330" font-weight="600" text-anchor="start">Death · overs 16–20</text>
+<text x="16" y="553" font-size="17.5" fill="#566173" font-weight="400" text-anchor="start">Δ +0.26 R/over · n=10 / 48</text>
 </g>
 <g class="mk" data-mark="bat-Death-tsk" data-kind="bar">
-<rect x="16" y="458" width="242.90391459074735" height="25" rx="3" fill="#0f766e"/>
-<text x="267.9039145907474" y="478" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">10.12</text>
+<rect x="16" y="458" width="242.90391459074735" height="25" rx="3" fill="#1a2330"/>
+<text x="267.9039145907474" y="478" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">10.12</text>
 </g>
 <g class="mk" data-mark="bat-Death-rest" data-kind="bar">
-<rect x="16" y="495" width="236.615649183147" height="25" rx="3" fill="#3f5f9e"/>
-<text x="261.615649183147" y="515" font-size="19.3" fill="#1f2328" font-weight="600" text-anchor="start">9.86</text>
+<rect x="16" y="495" width="236.615649183147" height="25" rx="3" fill="#b9500e"/>
+<text x="261.615649183147" y="515" font-size="19.3" fill="#1a2330" font-weight="600" text-anchor="start">9.86</text>
 </g>
-<text x="16" y="621" font-size="17.5" fill="#57606a" font-weight="400" text-anchor="start">n = innings reaching each phase</text>
+<text x="16" y="621" font-size="17.5" fill="#566173" font-weight="400" text-anchor="start">n = innings reaching each phase</text>
 </g>
 </svg>
